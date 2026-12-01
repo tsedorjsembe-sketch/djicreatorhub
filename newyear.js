@@ -37,6 +37,28 @@
   document.body.classList.add('ny');
   const daysLeft = () => Math.max(0, Math.ceil((NEW_YEAR - Date.now()) / 86400000));
 
+  /* ---------- 2а. Нүүрний баннер (Facebook cover-той ижил) ---------- */
+  const shell = document.querySelector('.holiday-shell');
+  if (shell && !shell.querySelector('.ny-banner')) {
+    document.body.classList.add('ny-has-banner');
+    shell.insertAdjacentHTML('afterbegin', `
+      <a class="ny-banner" href="#gift-finder" aria-label="Шинэ жилийн бэлгүүдээ сонгох">
+        <picture>
+          <source media="(max-width: 700px)" srcset="assets/holiday-20261201/banner-xmas-mobile.webp" width="1200" height="900">
+          <img src="assets/holiday-20261201/banner-xmas.webp" width="2400" height="888" alt="DJI Creator Hub — гацуур мод, бэлгүүд, VR нүдний шилтэй дино. Everything You Need, Right Here" fetchpriority="high">
+        </picture>
+      </a>`);
+    // Текстийг 2 баганад хуваана: зүүн — гарчиг, баруун — урамшуулал, товч, статистик
+    const copy = shell.querySelector('.holiday-copy');
+    if (copy && !copy.querySelector('.ny-copy-left')) {
+      const left = document.createElement('div'), right = document.createElement('div');
+      left.className = 'ny-copy-left'; right.className = 'ny-copy-right';
+      ['.holiday-kicker', '#holiday-title', '.holiday-lead'].forEach(s => { const el = copy.querySelector(s); if (el) left.appendChild(el); });
+      ['.holiday-offer', '.holiday-actions', '.holiday-official'].forEach(s => { const el = copy.querySelector(s); if (el) right.appendChild(el); });
+      copy.prepend(left, right);
+    }
+  }
+
   /* ---------- 2. Нүүр: 3 дино + шилэн статистик ---------- */
   const art = document.querySelector('.holiday-art');
   if (art && !art.querySelector('.ny-dinos')) {

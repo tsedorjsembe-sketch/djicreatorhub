@@ -161,8 +161,26 @@ body.ny #products .payment-note span{color:#e3e7f1!important}
 body.ny #products .sold-out-product{background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.03))!important;border:1px solid rgba(255,255,255,.16)!important;color:var(--ny-pearl)!important}
 body.ny #products .sold-out-product .sold-out-details{background:transparent!important;color:inherit!important}
 
+
+/* ---------- Нүүрний баннер (Facebook cover-той ижил) ---------- */
+body.ny.ny-has-banner .holiday-shell{display:block}
+body.ny.ny-has-banner .holiday-art{display:none}
+.ny-banner{position:relative;z-index:2;display:block;margin:6px 0 44px;padding:6px;border-radius:30px;background:var(--ny-glass);border:1px solid rgba(255,255,255,.2);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 30px 80px rgba(4,8,20,.6),0 0 70px rgba(45,128,255,.2);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);overflow:hidden;transition:box-shadow .4s}
+.ny-banner img{display:block;width:100%;height:auto;border-radius:24px;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.ny-banner::after{content:"";position:absolute;inset:6px;border-radius:24px;pointer-events:none;background:linear-gradient(160deg,rgba(255,255,255,.14),transparent 30%)}
+.ny-banner:hover img{transform:scale(1.015)}
+.ny-banner:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 34px 90px rgba(4,8,20,.65),0 0 90px rgba(45,128,255,.32)}
+body.ny.ny-has-banner .holiday-copy{display:grid;grid-template-columns:1.05fr 1fr;gap:28px 56px;align-items:end}
+.ny-copy-right .holiday-offer{margin-top:0}
+body.ny.ny-has-banner .holiday-copy>.ny-stats{grid-column:2;margin-top:0}
+
 /* ---------- Гар утас ---------- */
 @media (max-width:760px){
+  body.ny.ny-has-banner .holiday-copy{grid-template-columns:1fr;gap:18px}
+  body.ny.ny-has-banner .holiday-copy>.ny-stats{grid-column:1}
+  .ny-banner{margin:0 0 28px;border-radius:22px;padding:4px}
+  .ny-banner img,.ny-banner::after{border-radius:18px}
   body.ny .holiday-art{max-width:420px;margin:28px auto 64px}
   body.ny .holiday-art-note{right:50%;bottom:-12%;transform:translateX(50%);white-space:nowrap}
   .ny-card span{font-size:11px;padding:6px 10px}
@@ -177,5 +195,6 @@ body.ny #products .sold-out-product .sold-out-details{background:transparent!imp
 }
 @media (prefers-reduced-motion:reduce){
   .ny-ornament,.ny-snowfall i,.ny-star{animation:none}
+  .ny-banner img{transition:none}
   .ny-card,.gf-card,body.ny .family-grid a,body.ny main .button,body.ny main .holiday-button{transition:none}
 }
