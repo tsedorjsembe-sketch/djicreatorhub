@@ -1,0 +1,45 @@
+/* DJI Creator Hub payment section: chat orders and bank transfer. */
+#payment[data-dp] .pay-logo{display:block;height:44px;width:auto;max-width:100%;object-fit:contain;object-position:left;margin-top:18px;border-radius:10px}
+#payment[data-dp] .pay-logo-wide{height:30px;margin-top:24px;border-radius:0}
+#payment[data-dp] .pay-logo+h3{margin-top:14px}
+#payment[data-dp] .payment-grid p{font-size:1rem;line-height:1.6}
+#payment[data-dp] .payment-grid article>span{font-size:.875rem}
+#payment[data-dp] .payment-grid a{display:inline-flex;align-items:center;min-height:44px;font-size:.875rem}
+.direct-pay{margin-top:34px;padding:34px;border-radius:28px;background:#f1f6fa;border:1px solid #dcebf3}
+.direct-pay-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 30px;margin-bottom:24px}
+.direct-pay-head .eyebrow{color:#315d75;width:100%}
+.direct-pay-head h3{font-size:1.6875rem;margin:0}
+.direct-pay-head p{max-width:420px;margin:0;font-size:1rem;line-height:1.6;color:#4a6575}
+.direct-pay-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px}
+.dp-card{background:#fff;border-radius:22px;padding:26px;min-width:0}
+.dp-card>span{display:block;font-size:.875rem;letter-spacing:1px;font-weight:800;color:#6a7076;margin-bottom:16px}
+.dp-bank dl{margin:0;display:grid;gap:14px}
+.dp-bank dt{font-size:.875rem;color:#6a7076;margin-bottom:3px}
+.dp-bank dd{margin:0;font-size:1rem;font-weight:700;display:flex;flex-wrap:wrap;align-items:center;gap:10px;overflow-wrap:anywhere}
+.dp-bank dd b{font-size:1.375rem;letter-spacing:.5px}
+.dp-copy{font:inherit;font-size:.875rem;font-weight:700;min-height:44px;padding:7px 14px;border-radius:30px;border:1px solid #c9dbe6;background:#e2f4ff;color:#14364b;cursor:pointer}
+.dp-copy:hover{background:#c9eeff}
+.dp-copy:disabled{cursor:wait}
+.dp-next ol{margin:0 0 18px;padding-left:20px;font-size:1rem;line-height:1.9}
+.dp-next p{font-size:1rem;line-height:1.6;margin:0;color:#4a6575}
+.dp-chat{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:12px 18px;border-radius:30px;background:#14364b;color:#fff;font-size:.875rem;font-weight:700;text-decoration:none;margin-bottom:16px}
+.dp-chat:hover{background:#234f69}
+.dp-copy:focus-visible,.dp-chat:focus-visible{outline:3px solid #315d75;outline-offset:3px}
+@media(max-width:900px){.direct-pay{padding:22px}.direct-pay-grid{grid-template-columns:1fr}}
+@media(max-width:650px){.direct-pay{padding:18px;border-radius:24px}.dp-card{padding:20px}.direct-pay-head h3{font-size:1.5rem}}
+
+/* Product order buttons open bank instructions in the product dialog. */
+.product-order-actions{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.product-chat-order{display:inline-flex;align-items:center;min-height:44px;font-size:.875rem;color:#235b78;text-decoration:underline;text-underline-offset:4px}
+.product-order[hidden]{display:none}
+#product-order{margin:0 0 36px;scroll-margin-top:60px}
+.product-order-summary{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;padding:22px;margin-bottom:18px;border-radius:18px;background:#dff0fa}
+.product-order-summary>div{display:grid;gap:6px;min-width:0}
+.product-order-summary strong{font-size:1.125rem}
+.product-order-summary span{font-size:.875rem;line-height:1.6;color:#4a6575}
+.product-order-summary .product-order-total{font-size:1.5rem;white-space:nowrap}
+.product-order-installments{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:22px;padding-top:22px;border-top:1px solid #c9dbe6}
+.product-order-installments h4{margin:0 0 10px;font-size:1.125rem}
+.product-order-installments p{margin:8px 0;font-size:1rem;line-height:1.6}
+.product-order-installments .dp-chat{flex-shrink:0;margin:0}
+@media(max-width:750px){.product-order-summary,.product-order-installments{flex-direction:column}.product-order-installments{align-items:flex-start}.product-order-summary{padding:18px}#product-order{margin-top:8px;padding:16px}#product-order .dp-card{padding:18px}.product-order-actions>.button{width:100%;justify-content:center}}

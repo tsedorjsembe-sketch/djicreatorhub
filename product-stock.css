@@ -1,0 +1,14 @@
+/* Availability and preorder actions, scoped to sold-out products. */
+.stock-badge{display:inline-flex;align-items:center;gap:6px;width:max-content;max-width:100%;padding:7px 11px;border:1px solid #ead5d8;border-radius:100px;background:#fff3f4;color:#8b3043;font-size:.875rem;font-weight:700;line-height:1.25}
+.stock-badge svg{flex-shrink:0}
+.product-image>.stock-badge{position:absolute;top:12px;left:12px;z-index:2}
+.sold-out-details{display:flex;flex:1;flex-direction:column;align-items:stretch;width:100%;padding:0;border:0;background:transparent;color:inherit;text-align:left;font:inherit;cursor:pointer}
+.sold-out-details:focus-visible{outline:3px solid #245f7c;outline-offset:3px;border-radius:18px}
+.preorder-button{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:48px;max-width:100%;padding:13px 18px;text-align:center;font-size:.875rem;line-height:1.45;white-space:normal;overflow-wrap:break-word}
+.preorder-button>span:first-child{font-weight:700}
+.preorder-button>span:last-child{font-weight:500}
+.hub-v2 .catalog-preorder{margin:16px 10px 0;width:calc(100% - 20px);padding:12px 10px}
+.stock-preorder-note{font-size:.875rem;line-height:1.65;color:#596e7b;margin:14px 0 0}
+.detail-buy>.stock-badge{margin-bottom:4px}
+.banner-product-link .stock-badge{font-size:.875rem;line-height:1.25;color:#8b3043;margin-top:6px}
+@media(max-width:650px){.product-image>.stock-badge{top:8px;left:8px;padding:6px 9px}.hub-v2 .catalog-preorder{margin:14px 4px 0;width:calc(100% - 8px);padding:12px 8px}.product-order-actions>.preorder-button{width:100%}}

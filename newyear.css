@@ -1,0 +1,181 @@
+/* DJI Creator Hub — Шинэ жилийн шилэн загвар · 2026-12-01
+   Өнгө: Ink Navy #141B2D · Pearl White #F4F1EA · Creator Cobalt #2D80FF (брэндийн цэнхэр)
+   holiday.css-ийн дараа холбоно. body-д "ny" класс newyear.js нэмнэ. */
+:root{--ny-navy:#141b2d;--ny-navy-2:#1b2336;--ny-pearl:#f4f1ea;--ny-blue:#2d80ff;--ny-blue-2:#78b9ff;--ny-glass:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.04));--ny-glass-line:rgba(255,255,255,.22)}
+
+/* ---------- Шилэн товчнууд ---------- */
+body.ny main .button,body.ny main .holiday-button,body.ny header .contact,body.ny main .dp-chat,body.ny .tabs button,body.ny .gf-chip,body.ny .holiday-text-link,body.ny .tutorial-question{
+  background:var(--ny-glass)!important;color:var(--ny-pearl)!important;border:1px solid var(--ny-glass-line)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.32),inset 0 -1px 0 rgba(255,255,255,.04),0 8px 24px rgba(4,8,20,.28)!important;
+  -webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);
+  transition:transform .25s ease,box-shadow .25s ease,background .25s ease,border-color .25s ease}
+body.ny main .button:hover,body.ny main .holiday-button:hover,body.ny header .contact:hover,body.ny .tabs button:hover,body.ny .gf-chip:hover{
+  transform:translateY(-2px);border-color:rgba(255,255,255,.42)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 12px 30px rgba(4,8,20,.35)!important}
+body.ny .holiday-text-link,body.ny .tutorial-question{display:inline-flex;padding:10px 18px;border-radius:999px;text-decoration:none}
+/* Гол товч: Creator Cobalt шил */
+body.ny .holiday-hero .holiday-button:not(.holiday-button-outline),body.ny #holiday-gifts .holiday-button,body.ny .tabs button.active,body.ny .gf-chip[aria-pressed="true"]{
+  background:linear-gradient(135deg,rgba(45,128,255,.92),rgba(120,185,255,.70))!important;color:#fff!important;
+  border-color:rgba(185,215,255,.55)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -8px 16px rgba(10,40,120,.18),0 10px 30px rgba(45,128,255,.38)!important}
+body.ny .holiday-hero .holiday-button:not(.holiday-button-outline):hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 14px 40px rgba(45,128,255,.55)!important}
+
+/* Толгой цэс шил */
+body.ny header{-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);background:rgba(20,27,45,.55)!important;border:1px solid rgba(255,255,255,.1);box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
+
+/* ---------- Нүүр: шөнийн тэнгэр + цэнхэр туяа ---------- */
+body.ny .holiday-hero{background:
+  radial-gradient(ellipse 70% 38% at 72% 102%,rgba(45,128,255,.55),transparent 62%),
+  radial-gradient(ellipse 34% 22% at 72% 92%,rgba(150,205,255,.38),transparent 70%),
+  radial-gradient(ellipse 60% 50% at 15% 0%,rgba(70,92,150,.28),transparent 70%),
+  var(--ny-navy)!important;overflow:hidden}
+body.ny .holiday-hero::after{content:"";position:absolute;left:0;right:0;bottom:64px;height:1px;background:linear-gradient(90deg,transparent,rgba(120,185,255,.7),transparent);pointer-events:none}
+body.ny .holiday-kicker{display:inline-flex;align-items:center;gap:9px;padding:8px 15px;border-radius:999px;background:var(--ny-glass);border:1px solid var(--ny-glass-line);box-shadow:inset 0 1px 0 rgba(255,255,255,.25);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+body.ny .holiday-kicker>span{color:var(--ny-blue-2);text-shadow:0 0 10px rgba(120,185,255,.9)}
+body.ny #holiday-title span{background:linear-gradient(100deg,#e3f0ff 0%,var(--ny-blue-2) 45%,var(--ny-blue) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+body.ny .holiday-offer{background:var(--ny-glass)!important;border:1px solid var(--ny-glass-line)!important;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+body.ny .holiday-gift-icon{color:var(--ny-blue)}
+
+/* Нүүрний шилэн статистик (Tidewell загварын доод мөр) */
+.ny-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.ny-stat{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;background:var(--ny-glass);border:1px solid var(--ny-glass-line);box-shadow:inset 0 1px 0 rgba(255,255,255,.22);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font-size:12px;color:#c9ccd6;line-height:1.25}
+.ny-stat i{font-style:normal;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:rgba(45,128,255,.16);color:var(--ny-blue);font-size:15px}
+.ny-stat b{display:block;color:var(--ny-pearl);font-size:15px;font-variant-numeric:tabular-nums}
+
+/* Нүүрний 3 дино: шилэн чимэглэлтэй карт */
+body.ny .holiday-art{aspect-ratio:1/1;width:100%;justify-self:stretch}
+body.ny .holiday-art>img{display:none}
+.ny-dinos{position:absolute;inset:0}
+.ny-year{position:absolute;left:50%;top:6%;transform:translateX(-50%);font-size:clamp(70px,13vw,150px);font-weight:800;letter-spacing:-.04em;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(244,241,234,.22);pointer-events:none;user-select:none}
+.ny-glow{position:absolute;left:50%;bottom:4%;width:78%;height:40%;transform:translateX(-50%);background:radial-gradient(ellipse at center,rgba(45,128,255,.55),rgba(45,128,255,0) 70%);filter:blur(18px);pointer-events:none}
+.ny-horizon{position:absolute;left:6%;right:6%;bottom:9%;height:14px;border-radius:50%;pointer-events:none;background:radial-gradient(ellipse at center,rgba(255,255,255,.95),rgba(120,185,255,.5) 35%,rgba(120,185,255,0) 70%);filter:blur(3px)}
+.ny-horizon::after{content:"";position:absolute;left:-10%;right:-10%;top:50%;height:1px;background:linear-gradient(90deg,transparent,rgba(170,210,255,.85),transparent)}
+.ny-card{position:absolute;width:44%;aspect-ratio:4/5;padding:7px;border-radius:24px;background:var(--ny-glass);border:1px solid rgba(255,255,255,.28);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 24px 50px rgba(4,8,20,.55),0 0 40px rgba(45,128,255,.18);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  text-decoration:none;color:var(--ny-pearl);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+.ny-card img{width:100%;height:100%;object-fit:cover;border-radius:18px;display:block;background:#111}
+.ny-card::after{content:"";position:absolute;inset:7px;border-radius:18px;background:linear-gradient(160deg,rgba(255,255,255,.22),transparent 38%);pointer-events:none}
+.ny-card span{position:absolute;left:50%;bottom:-14px;transform:translateX(-50%);white-space:nowrap;padding:7px 13px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.06em;
+  background:linear-gradient(135deg,rgba(45,128,255,.95),rgba(120,185,255,.8));color:#fff;border:1px solid rgba(195,222,255,.6);box-shadow:0 8px 20px rgba(45,128,255,.4),inset 0 1px 0 rgba(255,255,255,.5)}
+.ny-card span{z-index:3}
+.ny-card.mom span,.ny-card.dad span{bottom:auto;top:-16px}
+.ny-card.mom{left:2%;top:22%;transform:rotate(-9deg)}
+.ny-card.dad{right:2%;top:20%;transform:rotate(8deg)}
+.ny-card.baby{left:50%;top:30%;width:48%;transform:translateX(-50%);z-index:2}
+.ny-card.mom:hover{transform:rotate(-6deg) translateY(-8px)}
+.ny-card.dad:hover{transform:rotate(5deg) translateY(-8px)}
+.ny-card.baby:hover{transform:translateX(-50%) translateY(-8px)}
+.ny-card:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 30px 60px rgba(4,8,20,.6),0 0 60px rgba(45,128,255,.35)}
+/* Өлгөөтэй шилэн бөмбөлгүүд */
+.ny-ornament{position:absolute;top:-2%;width:var(--s,26px);height:var(--s,26px);border-radius:50%;z-index:3;pointer-events:none;
+  background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.95),rgba(255,255,255,.15) 30%,var(--c,rgba(45,128,255,.75)) 70%);
+  box-shadow:inset 0 -4px 10px rgba(0,0,0,.25),0 0 18px var(--c,rgba(45,128,255,.6));animation:ny-sway 5s ease-in-out infinite;transform-origin:50% -120px}
+.ny-ornament::before{content:"";position:absolute;left:50%;bottom:100%;width:1px;height:var(--l,60px);background:linear-gradient(rgba(244,241,234,0),rgba(244,241,234,.5))}
+.ny-ornament::after{content:"";position:absolute;left:50%;top:-4px;width:8px;height:6px;transform:translateX(-50%);border-radius:2px;background:#d9d4c7}
+@keyframes ny-sway{0%,100%{rotate:-3deg}50%{rotate:3deg}}
+body.ny .holiday-art-note{z-index:4;left:auto;right:0;bottom:2%}
+
+/* ---------- Зул сарын уур амьсгал ---------- */
+/* Унах цас (3 давхар) */
+.ny-snowfall{position:absolute;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+.ny-snowfall i{position:absolute;inset:-100% 0 0;background-repeat:repeat;animation:ny-snow linear infinite}
+.ny-snowfall i:nth-child(1){background-image:radial-gradient(2px 2px at 20px 30px,#fff 50%,transparent 51%),radial-gradient(2px 2px at 140px 90px,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 260px 160px,#fff 50%,transparent 51%),radial-gradient(2px 2px at 330px 40px,#fff 50%,transparent 51%);background-size:380px 220px;opacity:.55;animation-duration:22s}
+.ny-snowfall i:nth-child(2){background-image:radial-gradient(3px 3px at 60px 120px,#fff 50%,transparent 51%),radial-gradient(2.5px 2.5px at 210px 20px,#fff 50%,transparent 51%),radial-gradient(3px 3px at 300px 200px,#fff 50%,transparent 51%);background-size:420px 260px;opacity:.4;animation-duration:15s;filter:blur(.4px)}
+.ny-snowfall i:nth-child(3){background-image:radial-gradient(4px 4px at 100px 60px,#fff 50%,transparent 51%),radial-gradient(5px 5px at 330px 230px,#fff 50%,transparent 51%);background-size:520px 320px;opacity:.22;animation-duration:11s;filter:blur(1.2px)}
+@keyframes ny-snow{to{transform:translateY(50%)}}
+/* Гялалзах одод */
+.ny-star{position:absolute;width:var(--s,10px);height:var(--s,10px);pointer-events:none;z-index:2;background:radial-gradient(circle,#fff 0 18%,transparent 20%),conic-gradient(from 45deg,transparent 0 22%,rgba(255,255,255,.9) 25%,transparent 28% 47%,rgba(255,255,255,.9) 50%,transparent 53% 72%,rgba(255,255,255,.9) 75%,transparent 78% 97%,rgba(255,255,255,.9) 100%);filter:drop-shadow(0 0 6px rgba(120,185,255,.9));animation:ny-twinkle 3.2s ease-in-out infinite}
+@keyframes ny-twinkle{0%,100%{opacity:.25;transform:scale(.7) rotate(0)}50%{opacity:1;transform:scale(1.1) rotate(25deg)}}
+/* Дино картын дээрх цасан малгай */
+.ny-card::before{content:"";position:absolute;left:-5px;right:-5px;top:-10px;height:26px;z-index:2;pointer-events:none;border-radius:14px 14px 0 0;
+  background:radial-gradient(circle at 11px 12px,#fff 8px,transparent 8.6px) 0 0/22px 26px repeat-x,
+             radial-gradient(circle at 6px 15px,#f1f6ff 6px,transparent 6.6px) 9px 0/31px 26px repeat-x,
+             linear-gradient(180deg,#fff,#f3f7ff) 0 0/100% 13px no-repeat;
+  filter:drop-shadow(0 3px 4px rgba(4,8,20,.35))}
+/* Доод мөрийн баярын бичиг */
+body.ny .holiday-bottomline span:last-child{color:var(--ny-blue-2);letter-spacing:.14em}
+
+/* ---------- Creator Family: шинэ жилийн урамшуулал ---------- */
+body.ny .creator-family{background:radial-gradient(ellipse 60% 40% at 50% 100%,rgba(45,128,255,.16),transparent 70%),var(--ny-navy-2)!important;position:relative}
+body.ny .family-heading .eyebrow{color:var(--ny-blue)}
+body.ny .family-grid a{background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.02))!important;border:1px solid rgba(255,255,255,.16)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 20px 40px rgba(4,8,20,.3);transition:transform .35s ease,box-shadow .35s ease,border-color .35s}
+body.ny .family-grid a:hover{transform:translateY(-6px);border-color:rgba(120,185,255,.55)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 24px 50px rgba(4,8,20,.4),0 0 50px rgba(45,128,255,.25)}
+body.ny .family-art{position:relative}
+body.ny .family-art::after{content:"";position:absolute;left:0;right:0;bottom:0;height:45%;background:linear-gradient(transparent,rgba(45,128,255,.22));pointer-events:none}
+.ny-gift-badge{position:absolute;top:12px;right:12px;z-index:3;padding:7px 12px;border-radius:999px;font-size:12px;font-weight:700;color:#fff;
+  background:linear-gradient(135deg,rgba(45,128,255,.95),rgba(120,185,255,.8));border:1px solid rgba(195,222,255,.6);box-shadow:0 6px 16px rgba(45,128,255,.4),inset 0 1px 0 rgba(255,255,255,.5)}
+.ny-from{display:block;margin:2px 0 12px;font-size:14px;color:#c9ccd6}
+.ny-from strong{color:var(--ny-pearl)}
+body.ny .family-grid a b{display:inline-flex;padding:9px 16px;border-radius:999px;background:var(--ny-glass);border:1px solid var(--ny-glass-line);box-shadow:inset 0 1px 0 rgba(255,255,255,.28);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+
+/* ---------- Бэлэг сонгогч ---------- */
+.gift-finder{background:radial-gradient(ellipse 50% 40% at 85% 0%,rgba(45,128,255,.14),transparent 70%),var(--ny-navy);color:var(--ny-pearl);padding:80px clamp(20px,4vw,52px);border-top:1px solid #ffffff14}
+.gift-finder .gf-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.gift-finder .eyebrow{color:var(--ny-blue)}
+.gift-finder h2{font-size:clamp(32px,4.2vw,44px);line-height:1.05;margin:16px 0 0;letter-spacing:-.02em}
+.gift-finder h2 em{font-style:normal;color:#b8bfd0}
+.gift-finder .gf-head p{max-width:360px;color:#b7bac5;margin:0;line-height:1.55}
+.gf-step{margin:0 0 22px}
+.gf-step-label{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#bbbfc9;margin-bottom:12px}
+.gf-chips{display:flex;flex-wrap:wrap;gap:10px}
+.gf-chip{font:inherit;font-size:15px;padding:12px 20px;border-radius:25px;cursor:pointer}
+.gf-chip:focus-visible,.gf-card:focus-visible{outline:2px solid var(--ny-blue);outline-offset:3px}
+.gf-results{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:30px}
+.gf-card{font:inherit;text-align:left;background:var(--ny-pearl);color:var(--ny-navy);border:0;border-radius:22px;padding:12px 12px 18px;cursor:pointer;display:flex;flex-direction:column;gap:4px;transition:transform .25s,box-shadow .25s}
+.gf-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(45,128,255,.25)}
+.gf-card .gf-img{background:#fff;border-radius:16px;aspect-ratio:4/3;display:grid;place-items:center;margin-bottom:10px;overflow:hidden}
+.gf-card img{max-width:86%;max-height:86%;object-fit:contain}
+.gf-card strong{font-size:17px}
+.gf-card span{font-size:14px;color:#5b6170}
+.gf-card b{font-size:17px;margin-top:6px}
+.gf-why{font-size:13px!important;color:#1f5fd6!important;margin-top:4px}
+.gf-empty{margin-top:28px;padding:22px;border:1px dashed #f4f1ea40;border-radius:18px;color:#b7bac5}
+.gf-empty a,.gf-more a{color:var(--ny-pearl)}
+.gf-more{margin-top:22px;color:#b7bac5;font-size:15px}
+
+
+/* ---------- Бүтээгдэхүүний шилэн картууд (каталог, онцлох, бэлэг сонгогч) ---------- */
+body.ny #products .product,body.ny .gf-card,body.ny .banner-product-link{
+  background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.03))!important;color:var(--ny-pearl)!important;
+  border:1px solid rgba(255,255,255,.18)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 18px 40px rgba(4,8,20,.35)!important;
+  -webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%);
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+body.ny #products .product:hover,body.ny .gf-card:hover,body.ny .banner-product-link:hover{
+  transform:translateY(-5px);border-color:rgba(120,185,255,.5)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 24px 50px rgba(4,8,20,.45),0 0 40px rgba(45,128,255,.22)!important}
+/* Нүүрэн сойз: хар өнгийн камер ч тод харагдахаар цайвар хөлдүү шил */
+body.ny #products .product-image,body.ny .gf-card .gf-img,body.ny .featured-image{
+  background:radial-gradient(circle at 50% 42%,rgba(255,255,255,.92),rgba(226,234,248,.62) 58%,rgba(200,215,240,.32) 100%)!important;
+  border:1px solid rgba(255,255,255,.35);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),inset 0 -12px 24px rgba(45,128,255,.10)}
+body.ny #products .product-image img,body.ny .gf-card .gf-img img,body.ny .featured-image img{mix-blend-mode:multiply} /* цагаан дэвсгэртэй зургийг шилтэй уусгана */
+body.ny #products .product h3,body.ny #products .product .price,body.ny .gf-card strong,body.ny .gf-card b{color:var(--ny-pearl)!important}
+body.ny #products .product .product-category{color:var(--ny-blue-2)!important}
+body.ny #products .product .combo,body.ny .gf-card span{color:#b7bccb!important}
+body.ny .gf-card .gf-why{color:var(--ny-blue-2)!important}
+body.ny #products .product .price del{color:#8d93a5!important}
+body.ny #products .product .arrow{background:linear-gradient(135deg,rgba(45,128,255,.95),rgba(120,185,255,.8))!important;color:#fff!important;box-shadow:0 6px 16px rgba(45,128,255,.4),inset 0 1px 0 rgba(255,255,255,.5)}
+body.ny #products .payment-note{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.14)!important;color:#c3c8d6!important}
+body.ny #products .payment-note span{color:#e3e7f1!important}
+body.ny #products .sold-out-product{background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.03))!important;border:1px solid rgba(255,255,255,.16)!important;color:var(--ny-pearl)!important}
+body.ny #products .sold-out-product .sold-out-details{background:transparent!important;color:inherit!important}
+
+/* ---------- Гар утас ---------- */
+@media (max-width:760px){
+  body.ny .holiday-art{max-width:420px;margin:28px auto 64px}
+  body.ny .holiday-art-note{right:50%;bottom:-12%;transform:translateX(50%);white-space:nowrap}
+  .ny-card span{font-size:11px;padding:6px 10px}
+  .ny-stat{flex:1 1 140px}
+  .gift-finder{padding:60px 18px}
+  .gf-results{grid-template-columns:1fr 1fr;gap:10px}
+  .gf-card strong{font-size:15px}
+}
+/* Backdrop-filter дэмжихгүй хөтөчид арай тод дэвсгэр */
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  body.ny main .button,body.ny main .holiday-button,body.ny header .contact,body.ny .tabs button,body.ny .gf-chip{background:rgba(255,255,255,.14)!important}
+}
+@media (prefers-reduced-motion:reduce){
+  .ny-ornament,.ny-snowfall i,.ny-star{animation:none}
+  .ny-card,.gf-card,body.ny .family-grid a,body.ny main .button,body.ny main .holiday-button{transition:none}
+}

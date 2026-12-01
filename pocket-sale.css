@@ -1,0 +1,202 @@
+#pocket-sale-copy[hidden],
+#winter-copy[hidden] {
+  display: none;
+}
+
+.hub-v2 .pocket-sale-active {
+  background: radial-gradient(ellipse at 75% 50%, #773a83 0, transparent 62%),
+    linear-gradient(135deg, #20142e, #3a255b 55%, #ab527a);
+}
+
+.hub-v2 .pocket-sale-active .hero-copy {
+  padding: 40px;
+  background: #1d142ddd;
+  border-color: #e7caff42;
+  box-shadow: 0 24px 60px #130b2526;
+}
+
+.hub-v2 .pocket-sale-active .eyebrow {
+  font-size: .875rem;
+  letter-spacing: .08em;
+  color: #ddc9eb;
+}
+
+.hub-v2 .pocket-sale-active .pocket-sale-label {
+  display: inline-block;
+  margin: 30px 0 0;
+  padding: 10px 16px;
+  border: 1px solid #ffb3da70;
+  border-radius: 24px;
+  background: #ffb3da14;
+  font-size: .875rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  color: #ffc6e4;
+}
+
+.hub-v2 .pocket-sale-active h1 {
+  max-width: 540px;
+  margin: 26px 0 14px;
+  font-size: clamp(2.5rem, 4.5vw, 4.25rem);
+  line-height: 1.07;
+  letter-spacing: -.045em;
+  color: #fff;
+}
+
+.hub-v2 .pocket-sale-active .pocket-sale-combo {
+  margin: 0 0 24px;
+  font-size: 1.5rem;
+  color: #f0dffb;
+}
+
+.pocket-sale-stock {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #f6edf9;
+}
+
+.pocket-sale-price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 28px 0 24px;
+  font-variant-numeric: tabular-nums;
+}
+
+.pocket-sale-price del {
+  font-size: 1.375rem;
+  color: #c5adc9;
+  text-decoration-thickness: 1px;
+}
+
+.pocket-sale-price strong {
+  font-size: clamp(2.5rem, 3.5vw, 3.5rem);
+  letter-spacing: -.04em;
+  line-height: 1.15;
+  color: #ffc6e4;
+}
+
+.pocket-sale-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hub-v2 .pocket-sale-active .pocket-sale-actions .button {
+  margin: 0;
+  padding: 15px 20px;
+  min-height: 48px;
+  font-size: 1rem;
+  border: 1px solid #f4e9f7;
+  background: #f4e9f7;
+  color: #301d40;
+  cursor: pointer;
+}
+
+.hub-v2 .pocket-sale-active .pocket-sale-actions .button:first-child {
+  background: #31213f;
+  color: #fff;
+  border-color: #bda6cc;
+}
+
+.hub-v2 .pocket-sale-active .pocket-sale-actions .button:hover {
+  background: #ffc6e4;
+  color: #301d40;
+}
+
+.hub-v2 .pocket-sale-active .pocket-sale-payment {
+  margin: 24px 0 0;
+  font-size: .875rem;
+  line-height: 1.6;
+  color: #dfcde6;
+}
+
+.pocket-sale-active .winter-banner-tabs {
+  padding-top: 24px;
+  border-top: 1px solid #e7caff2e;
+}
+
+.pocket-sale-active .winter-banner-tabs button {
+  font-size: .875rem;
+  color: #eee3f4;
+  background: #ffffff0d;
+  border-color: #c0a3d35c;
+}
+
+.pocket-sale-active .winter-banner-tabs button[aria-pressed="true"] {
+  color: #301d40;
+  background: #f3d3e8;
+  border-color: #f3d3e8;
+}
+
+.original-price {
+  display: block;
+  margin-bottom: 5px;
+  font-size: .875rem;
+  font-weight: 500;
+  color: #64717d;
+  text-decoration-thickness: 1px;
+}
+
+.sale-price {
+  color: #9c2458;
+}
+
+.stock-note {
+  display: block;
+  width: fit-content;
+  margin-top: 10px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: #fbe9f1;
+  color: #81224a;
+  font-size: .875rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: normal;
+}
+
+#detail .original-price {
+  font-size: 1.125rem;
+}
+
+@media (max-width: 1000px) {
+  .hub-v2 .pocket-sale-active .hero-copy {
+    padding: 30px 26px;
+  }
+}
+
+@media (max-width: 650px) {
+  .hub-v2 .pocket-sale-active .hero-copy {
+    padding: 28px 24px;
+  }
+
+  .hub-v2 .pocket-sale-active h1 {
+    font-size: clamp(2.5rem, 10vw, 3.5rem);
+  }
+
+  .hub-v2 .pocket-sale-active .eyebrow {
+    line-height: 1.6;
+  }
+
+  .pocket-sale-price {
+    margin: 24px 0;
+  }
+
+  .pocket-sale-actions {
+    flex-direction: column;
+  }
+
+  .hub-v2 .pocket-sale-active .pocket-sale-actions .button {
+    align-self: stretch;
+    justify-content: center;
+  }
+
+  .pocket-sale-active .winter-banner-tabs {
+    gap: 8px;
+  }
+}

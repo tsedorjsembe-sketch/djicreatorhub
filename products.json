@@ -1,0 +1,5041 @@
+[
+  {
+    "id": 1,
+    "family": "osmo-pocket-3",
+    "name": "Osmo Pocket 3",
+    "combo": "Creator Combo",
+    "price": 1980000,
+    "category": "camera",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Pocket 3",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/b3b0f4696270c7a6ddc2.png",
+          "remark": ""
+        },
+        {
+          "name": "Type-C to Type-C PD Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/3ec6822c27fecad7df22.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo Pocket 3 Protective Cover",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/4c1529158aea0611289b.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Wrist Strap",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/92604fd8174ca57a610d.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo Pocket 3 Handle With 1/4″ Thread",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/389b1d6aba90e89edf4d.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo Pocket 3 Wide-Angle Lens",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/1616fe3b10314614bd4a.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 2 Transmitter (Shadow Black)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/0795dcd93bb581ab0159.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 2 Windscreen",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/304a67add860d7cb96c7.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 2 Clip Magnet",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/0641c528b72e061334ea.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Pocket 3 Battery Handle",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/9b23a0fffc947ec92ca8.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Mini Tripod",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/edd44d9f69efb6582b79.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Pocket 3 Carrying Bag",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/a187e2b4950f5f1fb408.png",
+          "remark": null
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-pocket-3-creator-combo?set_region=GB&vid=153321",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Pocket 3 Creator Combo",
+      "variantId": 153321,
+      "note": "Logo on the carrying bag may vary due to version updates. Please refer to the actual product."
+    },
+    "officialUrl": "https://store.dji.com/uk/product/osmo-pocket-3-creator-combo?set_region=GB&vid=153321",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-pocket-3-creator-combo?set_region=GB&vid=153321",
+      "descriptionOriginal": "Record epically, instantly, with a powerful 1-inch CMOS sensor, 2-inch rotatable touchscreen, 4K/120fps, and three-axis mechanical stabilization.",
+      "features": [
+        {
+          "image": "assets/official/cd650fa812046ee1b555.jpg",
+          "original": "Powerful 1-Inch Sensor   A large CMOS sensor and 4K/120fps  [1]  UHD footage capture experiences in dynamic, buttery smooth detail.",
+          "title": "1 инчийн мэдрэгчтэй авсаархан камер",
+          "text": "1 инчийн CMOS мэдрэгч, 4K/120fps удаашруулсан бичлэгээр аялал, өдөр тутмын мөчөө тод дүрсэлнэ."
+        },
+        {
+          "image": "assets/official/383850109010ae1884cf.jpg",
+          "original": "Three-Axis Stabilization  Shoot smooth, stable hand-held footage. Cater to your scene by adjusting Osmo Pocket 3's Rotational Speed to track different-paced scenarios.",
+          "title": "Алхаж байхдаа ч тогтвортой",
+          "text": "3 тэнхлэгийн механик тогтворжуулалт нь гарын хөдөлгөөнөөс үүдэх доргилтыг багасгана."
+        }
+      ],
+      "gallery": [
+        "assets/official/ce2af194fe151abe9559.jpg",
+        "assets/official/cd95aab9a9de067250ce.jpg",
+        "assets/official/a5edafb8c3d0a3a0c831.jpg",
+        "assets/official/6037b560fc0a6b686f0b.jpg"
+      ],
+      "compatibility": "",
+      "intro": "1 инчийн CMOS мэдрэгч, 4K/120fps удаашруулсан бичлэгээр аялал, өдөр тутмын мөчөө тод дүрсэлнэ."
+    }
+  },
+  {
+    "id": 2,
+    "family": "osmo-pocket-4",
+    "name": "Osmo Pocket 4",
+    "combo": "Creator Combo",
+    "price": 2650000,
+    "category": "camera",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Pocket 4",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/e0a5b63221c9fc02196d.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mic 3 Transmitter Magnetic Charging Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/f6d4571ff95086abd980.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo Pocket 4 Carrying Bag",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/efdec58ca34440e5cca7.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo Mini Tripod",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/662943d903ce48989363.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo Pocket 4 Fill Light",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/29ec0778bc9691c2cb2a.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mic 3 Magnet",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/4215eb96ab25da365bde.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo Pocket 3 Wide-Angle Lens",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/1ad2f8ddc39d2cb358cc.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mic 3 Transmitter",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/5f01ce1c213ea16c4c84.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mic 3 Magnetic Clip",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/c694f4867c4d7fec9d3d.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mic 3 Windscreen (Black)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/70eb7fbaeb20b5e57603.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mic 3 Windscreen (Black/Gray)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/4df538ac8fcc6d7f5395.png",
+          "remark": ""
+        },
+        {
+          "name": "USB-C to USB-C PD Cable (USB 3.1)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/cc0e4f16b2e48cc1b06a.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo Pocket 4 Gimbal Clamp",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/e9d6cf1b528f8a022ea3.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Wrist Strap",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/92a989db2f85f1ba9908.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo Pocket 4 Handle With 1/4\" Thread",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/e539f63759a7359b8ccd.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo Pocket 4 Portable Carrying Pouch",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/896451dc98ad31c35ea8.png",
+          "remark": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-pocket-4-creator-combo?set_region=GB&vid=218481",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Pocket 4 Creator Combo",
+      "variantId": 218481,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/osmo-pocket-4-creator-combo?set_region=GB&vid=218481",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-pocket-4-creator-combo?set_region=GB&vid=218481",
+      "descriptionOriginal": "Includes a DJI Mic 3 Transmitter, Fill Light, Wide-Angle Lens, Osmo Mini Tripod, and more, unlocking effortless creativity across any scenario.",
+      "features": [
+        {
+          "image": "assets/official/7057d61d55e5047b9e14.jpg",
+          "original": "Better Portraits & Landscapes  Osmo Pocket 4’s 1-inch CMOS sensor and f/2.0 aperture ensure natural, clear portraits even in low light.",
+          "title": "Хөрөг ба байгалийн зураг",
+          "text": "1 инчийн CMOS мэдрэгч, f/2.0 өрц нь гэрэл багатай үед ч хөрөг болон орчныг тод буулгахад тусална."
+        },
+        {
+          "image": "assets/official/8931307b39b216b4b824.jpg",
+          "original": "Ultra HD Slow Motion  Record in 4K/240fps  [1]  to slow down life’s joyful moments, capturing every frame with smooth, sharp clarity.",
+          "title": "4K/240fps удаашруулсан бичлэг",
+          "text": "Хурдан хөдөлгөөнийг удаашруулж, мөч бүрийн жижиг деталиудыг харуулна."
+        }
+      ],
+      "gallery": [
+        "assets/official/16f241bb23d595a84ebe.jpg",
+        "assets/official/0013da829bed074259be.jpg",
+        "assets/official/9ffb62741edc21e7f35e.jpg",
+        "assets/official/16e0cd321d99cca3018c.jpg"
+      ],
+      "compatibility": "",
+      "intro": "1 инчийн CMOS мэдрэгч, f/2.0 өрц нь гэрэл багатай үед ч хөрөг болон орчныг тод буулгахад тусална."
+    }
+  },
+  {
+    "id": 3,
+    "family": "osmo-pocket-4",
+    "name": "Osmo Pocket 4",
+    "combo": "Standard Combo",
+    "price": 2080000,
+    "category": "camera",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Pocket 4",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/a1837262fb689601576b.png",
+          "remark": ""
+        },
+        {
+          "name": "USB-C to USB-C PD Cable (USB 3.1)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/ad820234d3533fc3d365.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo Pocket 4 Gimbal Clamp",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/a288215ce2a91d17f263.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Wrist Strap",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/75c1a67041ca118c8f7c.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo Pocket 4 Handle With 1/4\" Thread",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/62161306f928a9de4c98.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo Pocket 4 Portable Carrying Pouch",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/ecefd4d91785815d79a3.png",
+          "remark": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-pocket-4?set_region=GB&vid=218422",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Pocket 4 Standard Combo",
+      "variantId": 218422,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/osmo-pocket-4?set_region=GB&vid=218422",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-pocket-4?set_region=GB&vid=218422",
+      "descriptionOriginal": "Powered by a 1-inch CMOS sensor, Osmo Pocket 4 captures stunning 4K/240fps footage and clear low-light shots. It delivers cinematic depth via 14 stops of dynamic range and 10-bit D-Log.",
+      "features": [
+        {
+          "image": "assets/official/7057d61d55e5047b9e14.jpg",
+          "original": "Better Portraits & Landscapes  Osmo Pocket 4’s 1-inch CMOS sensor and f/2.0 aperture ensure natural, clear portraits even in low light.",
+          "title": "Хөрөг ба байгалийн зураг",
+          "text": "1 инчийн CMOS мэдрэгч, f/2.0 өрц нь гэрэл багатай үед ч хөрөг болон орчныг тод буулгахад тусална."
+        },
+        {
+          "image": "assets/official/8931307b39b216b4b824.jpg",
+          "original": "Ultra HD Slow Motion  Record in 4K/240fps  [1]  to slow down life’s joyful moments, capturing every frame with smooth, sharp clarity.",
+          "title": "4K/240fps удаашруулсан бичлэг",
+          "text": "Хурдан хөдөлгөөнийг удаашруулж, мөч бүрийн жижиг деталиудыг харуулна."
+        }
+      ],
+      "gallery": [
+        "assets/official/f1e4ada59481566baa79.jpg",
+        "assets/official/eb7f90f682cdbc15fd0a.jpg",
+        "assets/official/f232bcba0fa0b023d19e.jpg",
+        "assets/official/a83452c960031eaf5593.jpg"
+      ],
+      "compatibility": "",
+      "intro": "1 инчийн CMOS мэдрэгч, f/2.0 өрц нь гэрэл багатай үед ч хөрөг болон орчныг тод буулгахад тусална."
+    }
+  },
+  {
+    "id": 4,
+    "family": "osmo-pocket-4p",
+    "name": "Osmo Pocket 4P",
+    "combo": "Standard Combo",
+    "price": 2650000,
+    "category": "camera",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Pocket 4P",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/3d850af9f5322b6e6fd6.png",
+          "remark": null
+        },
+        {
+          "name": "USB-C to USB-C PD Cable (USB 3.1)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/ab14a456a6a61dd2d6b3.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Pocket 4 Fill Light",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/8cbf71d3073efb4da177.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Wrist Strap",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/6d37cb27bc1988cda060.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Pocket 4 Handle With 1/4″ Thread",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/b304be3db86b586f071d.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Pocket Pro Portable Carrying Pouch",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/96828cf484d61b3b51e5.png",
+          "remark": null
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-pocket-4p?set_region=GB&vid=241282",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Pocket 4P Standard Combo",
+      "variantId": 241282,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/osmo-pocket-4p?set_region=GB&vid=241282",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-pocket-4p?set_region=GB&vid=241282",
+      "descriptionOriginal": "1-inch wide-angle and 60mm f/1.8 med-tele lenses pair with 3-axis stabilization, ActiveTrack 8.0, and 8× slow-mo for cinematic 4K footage.",
+      "features": [
+        {
+          "image": "assets/official/cc3be6d7ced1b06b7f38.jpg",
+          "original": "Dual Cameras for Cinematic Vlogging from Near to Far  The wide-angle camera delivers 17-stop dynamic range  [1]  and D-Log 2  [6] , while the new 60mm med-tele lens offers 3× optical zoom, up to 12× zoom  [8] , and natural bokeh  for standout portraits.",
+          "title": "Өргөн өнцөг ба 60 мм-ийн хос камер",
+          "text": "Өргөн өнцгийн камераар орчноо бүхэлд нь, 3× оптик томруулалттай 60 мм-ийн камераар хөрөг болон алсын деталиа буулгана."
+        },
+        {
+          "image": "assets/official/90f1c29d01d3faba2e82.jpg",
+          "original": "1-Inch CMOS Sensor With 17-Stop Dynamic Range [1]  for Stunning 4K Video   Powered by a new 1-inch sensor and LOFIC technology, the wide-angle camera delivers 17 stops of dynamic range  [1] , balancing highlights and shadows even in challenging lighting conditions.",
+          "title": "Гэрэл, сүүдрийн нарийн ялгарал",
+          "text": "1 инчийн мэдрэгч, LOFIC технологи нь гэрэл ихтэй болон сүүдэртэй хэсгийн деталиудыг хадгалахад тусална."
+        }
+      ],
+      "gallery": [
+        "assets/official/6ca094f64ae982cc4b7d.jpg",
+        "assets/official/0cc81e8151669c0c476c.jpg",
+        "assets/official/6523833660a85b0280bd.jpg",
+        "assets/official/84c2cb28c98ea6bcfcb2.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Өргөн өнцгийн камераар орчноо бүхэлд нь, 3× оптик томруулалттай 60 мм-ийн камераар хөрөг болон алсын деталиа буулгана."
+    }
+  },
+  {
+    "id": 5,
+    "family": "osmo-pocket-4p",
+    "name": "Osmo Pocket 4P",
+    "combo": "Standard Combo · Pearl White",
+    "price": 2650000,
+    "category": "camera",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Pocket 4P (Pearl White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/ad861267a5aaac12670a.png",
+          "remark": null
+        },
+        {
+          "name": "USB-C to USB-C PD Cable (USB 3.1)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/ab14a456a6a61dd2d6b3.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Pocket 4 Fill Light (White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/e6c4fef04c3a055dd3cf.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Wrist Strap (White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/472cd264bd0a7c095db4.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Pocket 4 Handle With 1/4″ Thread (White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/1ba13be96a243f5b8529.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Pocket Pro Portable Carrying Pouch (White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/aae66b72d71448c4584b.png",
+          "remark": null
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-pocket-4p?set_region=GB&vid=241283",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Pocket 4P Standard Combo (Pearl White)",
+      "variantId": 241283,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/osmo-pocket-4p?set_region=GB&vid=241283",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-pocket-4p?set_region=GB&vid=241283",
+      "descriptionOriginal": "1-inch wide-angle and 60mm f/1.8 med-tele lenses pair with 3-axis stabilization, ActiveTrack 8.0, and 8× slow-mo for cinematic 4K footage.",
+      "features": [
+        {
+          "image": "assets/official/cc3be6d7ced1b06b7f38.jpg",
+          "original": "Dual Cameras for Cinematic Vlogging from Near to Far  The wide-angle camera delivers 17-stop dynamic range  [1]  and D-Log 2  [6] , while the new 60mm med-tele lens offers 3× optical zoom, up to 12× zoom  [8] , and natural bokeh  for standout portraits.",
+          "title": "Өргөн өнцөг ба 60 мм-ийн хос камер",
+          "text": "Өргөн өнцгийн камераар орчноо бүхэлд нь, 3× оптик томруулалттай 60 мм-ийн камераар хөрөг болон алсын деталиа буулгана."
+        },
+        {
+          "image": "assets/official/90f1c29d01d3faba2e82.jpg",
+          "original": "1-Inch CMOS Sensor With 17-Stop Dynamic Range [1]  for Stunning 4K Video   Powered by a new 1-inch sensor and LOFIC technology, the wide-angle camera delivers 17 stops of dynamic range  [1] , balancing highlights and shadows even in challenging lighting conditions.",
+          "title": "Гэрэл, сүүдрийн нарийн ялгарал",
+          "text": "1 инчийн мэдрэгч, LOFIC технологи нь гэрэл ихтэй болон сүүдэртэй хэсгийн деталиудыг хадгалахад тусална."
+        }
+      ],
+      "gallery": [
+        "assets/official/2c42acbf26465c16e0f2.jpg",
+        "assets/official/0eb92a873b44c144af9e.jpg",
+        "assets/official/df73c98502e49fac7f27.jpg",
+        "assets/official/b9fbb3aeacc11bcb59de.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Өргөн өнцгийн камераар орчноо бүхэлд нь, 3× оптик томруулалттай 60 мм-ийн камераар хөрөг болон алсын деталиа буулгана."
+    }
+  },
+  {
+    "id": 6,
+    "family": "osmo-pocket-4p",
+    "name": "Osmo Pocket 4P",
+    "combo": "Vlog Combo",
+    "price": 3050000,
+    "category": "camera",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Pocket 4P",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/338918a4c23d1427fc00.png",
+          "remark": null
+        },
+        {
+          "name": "USB-C to USB-C PD Cable (USB 3.1)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/99a412f11a3746529338.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Pocket 4 Handle With 1/4″ Thread",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/5126ffb203c87c19cd2a.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo FrameTap",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/6763aa317c4238d8a1bc.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo FrameTap Magnetic Charging Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/f333c2a6fe23bec8e7f7.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Wrist Strap",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/f294026a7cac04fc94a3.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Pocket 4 Fill Light",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/7ca5f92d22b3bbe63fc7.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Transmitter",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/6b291d86da325be13471.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Transmitter Magnetic Charging Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/2b9cc779128f1ba083a0.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Windscreen (Black/Gray)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/b7b5a601fef2cdad5f35.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Glaze White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/923bbc89b08a156315de.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Obsidian Black)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/0b997c07467f6a68a202.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Clip",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/7c3356289252984a1375.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Magnet",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/142b51a1bf6e5cdcbad7.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Mini Tripod",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/5849f6ad76aa705db259.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Pocket Pro Portable Carrying Pouch",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/febf50d5fd80e9994ba4.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Pocket Pro Carrying Bag",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/01bd8984dc65f58b06e3.png",
+          "remark": null
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-pocket-4p-vlog-combo?set_region=GB&vid=241311",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Pocket 4P Vlog Combo",
+      "variantId": 241311,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/osmo-pocket-4p-vlog-combo?set_region=GB&vid=241311",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-pocket-4p-vlog-combo?set_region=GB&vid=241311",
+      "descriptionOriginal": "Includes all Standard Combo items, plus DJI Mic Mini 2 Transmitter, Osmo FrameTap, Mini Tripod, Carrying Bag, and more for efficient vlog creation.",
+      "features": [
+        {
+          "image": "assets/official/cc3be6d7ced1b06b7f38.jpg",
+          "original": "Dual Cameras for Cinematic Vlogging from Near to Far  The wide-angle camera delivers 17-stop dynamic range  [1]  and D-Log 2  [6] , while the new 60mm med-tele lens offers 3× optical zoom, up to 12× zoom  [8] , and natural bokeh  for standout portraits.",
+          "title": "Өргөн өнцөг ба 60 мм-ийн хос камер",
+          "text": "Өргөн өнцгийн камераар орчноо бүхэлд нь, 3× оптик томруулалттай 60 мм-ийн камераар хөрөг болон алсын деталиа буулгана."
+        },
+        {
+          "image": "assets/official/90f1c29d01d3faba2e82.jpg",
+          "original": "1-Inch CMOS Sensor With 17-Stop Dynamic Range [1]  for Stunning 4K Video   Powered by a new 1-inch sensor and LOFIC technology, the wide-angle camera delivers 17 stops of dynamic range  [1] , balancing highlights and shadows even in challenging lighting conditions.",
+          "title": "Гэрэл, сүүдрийн нарийн ялгарал",
+          "text": "1 инчийн мэдрэгч, LOFIC технологи нь гэрэл ихтэй болон сүүдэртэй хэсгийн деталиудыг хадгалахад тусална."
+        }
+      ],
+      "gallery": [
+        "assets/official/0498fcd9cf5ef23cf9ad.jpg",
+        "assets/official/f3b3a02d71d5283ff942.jpg",
+        "assets/official/a2df97ae890b64c29c77.jpg",
+        "assets/official/af092a256ed3db8db0e6.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Өргөн өнцгийн камераар орчноо бүхэлд нь, 3× оптик томруулалттай 60 мм-ийн камераар хөрөг болон алсын деталиа буулгана."
+    },
+    "availability": "in_stock"
+  },
+  {
+    "id": 51,
+    "family": "osmo-pocket-4p",
+    "name": "Osmo Pocket 4P",
+    "combo": "Vlog Combo · Pearl White",
+    "price": 3050000,
+    "category": "camera",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Pocket 4P (Pearl White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/5b5546f4c11ac25bfc96.png",
+          "remark": null
+        },
+        {
+          "name": "USB-C to USB-C PD Cable (USB 3.1)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/44ff6290c3261939a0b4.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Pocket 4 Handle With 1/4″ Thread (White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/b42fd27188457f37edbe.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo FrameTap",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/60ea607ea96da0433254.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo FrameTap Magnetic Charging Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/1570073c19a6d2a8c729.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Wrist Strap",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/3f8137715aec0aab8e47.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Wrist Strap (White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/2d136c97b0209dd9788f.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Pocket 4 Fill Light (White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/0c6653d645f2de38950a.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Transmitter",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/5d9ffeffa2dd7b5a6cc1.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Transmitter Magnetic Charging Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/4774caeb36c1b41b2012.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Windscreen (Black/Gray)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/4f24f44ca3feeea6cbe6.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Glaze White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/2bceb73b8eb8209cd401.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Obsidian Black)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/4b0cb2a3ad45ed4fb3ee.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Clip",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/dd4cd3b195fca93fff10.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Magnet",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/a20f334ef7b2018d768d.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Mini Tripod (White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/f0216775abc208d22c4b.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Pocket Pro Portable Carrying Pouch (White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/4a9e9feb1f9db98d7ea7.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Pocket Pro Carrying Bag (White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/46d54df7564788de294d.png",
+          "remark": null
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-pocket-4p-vlog-combo?set_region=GB&vid=241372",
+      "status": "verified",
+      "checkedAt": "2026-11-17",
+      "sourceTitle": "Osmo Pocket 4P Vlog Combo (Pearl White)",
+      "variantId": 241372,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/osmo-pocket-4p-vlog-combo?set_region=GB&vid=241372",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-pocket-4p-vlog-combo?set_region=GB&vid=241372",
+      "descriptionOriginal": "Includes all Standard Combo items, plus DJI Mic Mini 2 Transmitter, Osmo FrameTap, Mini Tripod, Carrying Bag, and more for efficient vlog creation.",
+      "features": [
+        {
+          "image": "assets/official/cc3be6d7ced1b06b7f38.jpg",
+          "original": "Dual Cameras for Cinematic Vlogging from Near to Far  The wide-angle camera delivers 17-stop dynamic range  [1]  and D-Log 2  [6] , while the new 60mm med-tele lens offers 3× optical zoom, up to 12× zoom  [8] , and natural bokeh  for standout portraits.",
+          "title": "Өргөн өнцөг ба 60 мм-ийн хос камер",
+          "text": "Өргөн өнцгийн камераар орчноо бүхэлд нь, 3× оптик томруулалттай 60 мм-ийн камераар хөрөг болон алсын деталиа буулгана."
+        },
+        {
+          "image": "assets/official/90f1c29d01d3faba2e82.jpg",
+          "original": "1-Inch CMOS Sensor With 17-Stop Dynamic Range [1]  for Stunning 4K Video   Powered by a new 1-inch sensor and LOFIC technology, the wide-angle camera delivers 17 stops of dynamic range  [1] , balancing highlights and shadows even in challenging lighting conditions.",
+          "title": "Гэрэл, сүүдрийн нарийн ялгарал",
+          "text": "1 инчийн мэдрэгч, LOFIC технологи нь гэрэл ихтэй болон сүүдэртэй хэсгийн деталиудыг хадгалахад тусална."
+        }
+      ],
+      "gallery": [
+        "assets/official/e2d9228ad94d1e65e8b7.png",
+        "assets/official/f16b3f1b07fc01d21b12.jpg",
+        "assets/official/3f823db72e3adefa44db.jpg",
+        "assets/official/4865653bf9279e2c4ca7.jpg",
+        "assets/official/2d0c80b3cae2f12d9af3.jpg",
+        "assets/official/2a442fc06dd0843100a1.jpg",
+        "assets/official/d39412cf545d1d73d6df.jpg",
+        "assets/official/01f4a29c9635b4b453e7.jpg",
+        "assets/official/dc1877d5fe5d5cb1cc0f.jpg",
+        "assets/official/7a331417f41f0d8f3778.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Өргөн өнцгийн камераар орчноо бүхэлд нь, 3× оптик томруулалттай 60 мм-ийн камераар хөрөг болон алсын деталиа буулгана."
+    },
+    "image": "assets/pocket4p-pearl-product.png",
+    "availability": "in_stock"
+  },
+  {
+    "id": 7,
+    "family": "osmo-action-6",
+    "name": "Osmo Action 6",
+    "combo": "Adventure Combo",
+    "price": 2168000,
+    "category": "camera",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Action 6",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/7d0445c2e069f4ff96c0.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo Action Extreme Battery Plus (1950 mAh)",
+          "quantity": 3,
+          "unit": "ш",
+          "image": "assets/official/77762169a4142ce46e44.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo Dual-Direction Quick-Release Adapter Mount",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/3f8a5a0a9082be43f314.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo Action Curved Adhesive Base",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/5d0e0b62f4212dd1214f.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo Locking Screw",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/2147532fc05b0612b59e.png",
+          "remark": ""
+        },
+        {
+          "name": "USB-C to USB-C PD Cable (USB 3.1)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/dab888869b1986cd8e66.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo Multifunctional Battery Case 3",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/a11f28e2db9a0c055b97.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo 1.5m Extension Rod",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/252fd987bc9e141e3da7.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo Action Anti-Slip Pad",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/9145225c5add6103f764.png",
+          "remark": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-action-6-adventure-combo?set_region=GB&vid=207381",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Action 6 Adventure Combo",
+      "variantId": 207381,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/osmo-action-6-adventure-combo?set_region=GB&vid=207381",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-action-6-adventure-combo?set_region=GB&vid=207381",
+      "descriptionOriginal": "Additionally includes two Extreme Battery Plus (1950 mAh), a Dual-Direction Quick-Release Adapter Mount, a Multifunctional Battery Case 3, and a 1.5m Extension Rod, making long outdoor shoots effortless.",
+      "features": [
+        {
+          "image": "assets/official/468f0ee918f533d58691.jpg",
+          "original": "DJI's First Variable Aperture Action Camera  As DJI's first action camera with a variable aperture of f/2.0  [1] -f/4.0, Osmo Action 6 breaks away from the traditional fixed‑aperture design and offers aperture modes that suit a wide range of scenarios  [1] .",
+          "title": "Нөхцөлдөө тааруулах хувьсах өрц",
+          "text": "f/2.0–f/4.0 хувьсах өрцийн горимуудыг зураг авах нөхцөлдөө тохируулан ашиглана."
+        },
+        {
+          "image": "assets/official/13fde97449b29314340b.jpg",
+          "original": "OsmoAudio™ Direct Microphone Connection  [2]   DJI OsmoAudio™ ecosystem supports direct connection to two DJI microphone transmitters  [2] , allowing for high-quality stereo recording without a receiver.",
+          "title": "OsmoAudio шууд холболт",
+          "text": "Тохирох DJI микрофоны хоёр дамжуулагчийг тусдаа хүлээн авагчгүйгээр шууд холбох боломжтой. Микрофон багтсан эсэхийг багцын бүрдлээс харна уу."
+        }
+      ],
+      "gallery": [
+        "assets/official/29952e6a7774313f4ea1.jpg",
+        "assets/official/02f8b711e88fc9179258.jpg",
+        "assets/official/68791e257b91e0d2586f.jpg",
+        "assets/official/feb58b1235abe6b88fe8.jpg"
+      ],
+      "compatibility": "",
+      "intro": "f/2.0–f/4.0 хувьсах өрцийн горимуудыг зураг авах нөхцөлдөө тохируулан ашиглана."
+    }
+  },
+  {
+    "id": 8,
+    "family": "osmo-360-2",
+    "name": "Osmo 360 II",
+    "combo": "Standard Combo",
+    "price": 2299000,
+    "category": "camera",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo 360 II",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/0ef13cf5fa4b90bd4a40.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo 360 Camera Protective Pouch",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/fbb8c8678dd48bfa0d58.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Lens Cleaning Cloth",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/822fba831945018f1e23.png",
+          "remark": null
+        },
+        {
+          "name": "USB-C to USB-C PD Cable (USB 3.1)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/dd0c9c1977f35ce4b747.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo 360 Silicone Lens Cap 2",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/8a2a8fed9fb17c619b27.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Extreme Battery Plus (2150 mAh)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/84ce904509d6d1fa913a.png",
+          "remark": null
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-360-2?set_region=GB&vid=261772",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo 360 II Standard Combo",
+      "variantId": 261772,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/osmo-360-2?set_region=GB&vid=261772",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-360-2?set_region=GB&vid=261772",
+      "descriptionOriginal": "Features 1-inch 360° imaging with native 8K/60fps, 14.5-stop dynamic range, and AI SuperNight 2.0. With replaceable lenses, 105GB built-in storage, and smart editing features, you can create effortlessly.",
+      "features": [
+        {
+          "image": "assets/official/e5b097c3ae1e7a0cbb38.jpg",
+          "original": "8K/60fps 360° Video for Epic Shots  With 1″ 360° imaging  [2]  and a high-performance chip, it delivers native 8K/60fps video with stunning clarity. Capture the whole scene at once in professional quality, preserving every detail and spatial depth for a truly immersive experience.",
+          "title": "Бүх өнцгийг 8K/60fps-ээр",
+          "text": "360° дүрсээ нэг дор бичээд, дараа нь хүссэн өнцгөөрөө кадрлах боломжтой."
+        },
+        {
+          "image": "assets/official/82a8c97c49bd691b1024.jpg",
+          "original": "AI SuperNight 2.0: Striking Details in Light and Shadow  With an f/1.9 aperture and an all-new AI image noise reduction algorithm, it captures exceptionally clean and bright low-light shots. Even as you speed through high-contrast environments, the new 14.5-stop dynamic range  [4]  accurately preserves highlight and shadow details.",
+          "title": "AI SuperNight 2.0",
+          "text": "f/1.9 өрц, AI дүрсний шуугиан бууруулалт нь гэрэл багатай орчны дүрсийг илүү цэвэр буулгахад тусална."
+        }
+      ],
+      "gallery": [
+        "assets/official/44671755afef29420b7a.jpg",
+        "assets/official/07897d951444a8829ee0.jpg",
+        "assets/official/831f6bd6d44e53962f98.jpg",
+        "assets/official/c3bb7cc041a41c6e5405.jpg"
+      ],
+      "compatibility": "",
+      "intro": "360° дүрсээ нэг дор бичээд, дараа нь хүссэн өнцгөөрөө кадрлах боломжтой."
+    }
+  },
+  {
+    "id": 9,
+    "family": "osmo-360-2",
+    "name": "Osmo 360 II",
+    "combo": "Adventure Combo",
+    "price": 2639000,
+    "category": "camera",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo 360 II",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/2d84b4df7f586d5b2888.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Adjustable Dual-Direction Quick-Release Adapter Mount",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/84f46479c7ed256941d2.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo 1.2m Invisible Selfie Stick Kit",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/e77f52ae42c97161311b.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Multifunctional Battery Case 3",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/6ce163b67f130238566e.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo 360 Camera Protective Pouch",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/8d78cd85773c494473f2.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Lens Cleaning Cloth",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/2b20182c3a338aabd569.png",
+          "remark": null
+        },
+        {
+          "name": "USB-C to USB-C PD Cable (USB 3.1)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/4721291b399698189db8.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo 360 Silicone Lens Cap 2",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/d6cb0d89baa6bbc6eeb8.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Extreme Battery Plus (2150 mAh)",
+          "quantity": 3,
+          "unit": "ш",
+          "image": "assets/official/b3426100131803e5097b.png",
+          "remark": null
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-360-2-adventure-combo?set_region=GB&vid=261561",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo 360 II Adventure Combo",
+      "variantId": 261561,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/osmo-360-2-adventure-combo?set_region=GB&vid=261561",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-360-2-adventure-combo?set_region=GB&vid=261561",
+      "descriptionOriginal": "Additionally includes 2 Extreme Battery Plus batteries, 1.2m Invisible Selfie Stick, Multifunctional Battery Case 3, and more for a complete 360° creation setup. Record longer and travel with confidence.",
+      "features": [
+        {
+          "image": "assets/official/e5b097c3ae1e7a0cbb38.jpg",
+          "original": "8K/60fps 360° Video for Epic Shots  With 1″ 360° imaging  [2]  and a high-performance chip, it delivers native 8K/60fps video with stunning clarity. Capture the whole scene at once in professional quality, preserving every detail and spatial depth for a truly immersive experience.",
+          "title": "Бүх өнцгийг 8K/60fps-ээр",
+          "text": "360° дүрсээ нэг дор бичээд, дараа нь хүссэн өнцгөөрөө кадрлах боломжтой."
+        },
+        {
+          "image": "assets/official/82a8c97c49bd691b1024.jpg",
+          "original": "AI SuperNight 2.0: Striking Details in Light and Shadow  With an f/1.9 aperture and an all-new AI image noise reduction algorithm, it captures exceptionally clean and bright low-light shots. Even as you speed through high-contrast environments, the new 14.5-stop dynamic range  [4]  accurately preserves highlight and shadow details.",
+          "title": "AI SuperNight 2.0",
+          "text": "f/1.9 өрц, AI дүрсний шуугиан бууруулалт нь гэрэл багатай орчны дүрсийг илүү цэвэр буулгахад тусална."
+        }
+      ],
+      "gallery": [
+        "assets/official/313faaa22d2dc6cf9809.jpg",
+        "assets/official/134ef77467be0335ee93.jpg",
+        "assets/official/af38bc2955d2a5e86135.jpg",
+        "assets/official/abefa27eae30d9a482a7.jpg"
+      ],
+      "compatibility": "",
+      "intro": "360° дүрсээ нэг дор бичээд, дараа нь хүссэн өнцгөөрөө кадрлах боломжтой."
+    }
+  },
+  {
+    "id": 10,
+    "family": "osmo-nano",
+    "name": "Osmo Nano",
+    "combo": "128GB",
+    "price": 1450000,
+    "category": "camera",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Nano Camera (128GB)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/b210ebfb517e02746453.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Nano Multifunctional Vision Dock",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/45249db07de93b51f234.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Nano Magnetic Hat Clip",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/3e485652d0ab51f6fe69.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Nano Magnetic Lanyard",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/161552cb8787d50ad136.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Nano Protective Case",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/22b4345c489a85af2230.png",
+          "remark": null
+        },
+        {
+          "name": "USB-C to USB-C PD Cable (USB 3.1)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/ab48ad7c8664f723e28b.png",
+          "remark": null
+        },
+        {
+          "name": "Osmo Nano Dual-Direction Magnetic Ball-Joint Adapter Mount",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/d3ad483128bf2ec19227.png",
+          "remark": null
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-nano?set_region=GB&vid=198892",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Nano Standard Combo (128GB)",
+      "variantId": 198892,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/osmo-nano?set_region=GB&vid=198892",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-nano?set_region=GB&vid=198892",
+      "descriptionOriginal": "Includes the Camera, Vision Dock, Magnetic Hat Clip, Lanyard, Ball-Joint Adapter Mount, and more—so you can capture great moments anytime.",
+      "features": [
+        {
+          "image": "assets/official/afb89fbea658defb7cd6.jpg",
+          "original": "Compact Body, Powerful Performance  Equipped with a 1/1.3-inch sensor, Osmo Nano offers 2.4μm pixels and up to 13.5 stops of dynamic range  [6] , capturing visuals on par with professional cameras.",
+          "title": "Жижиг биед багтсан 1/1.3 инчийн мэдрэгч",
+          "text": "Биедээ зүүж эсвэл янз бүрийн өнцөгт бэхлэн өдөр тутмын мөчөө өөрийн харах өнцгөөс бичээрэй."
+        },
+        {
+          "image": "assets/official/092dd082d80229edb06b.jpg",
+          "original": "4K Cinematic Shots  Record smooth 4K/60fps video or vivid 4K/120fps slow motion. The 143° ultra-wide lens captures group shots and sweeping views, ideal for travel and adventure.",
+          "title": "4K дүрс, өргөн өнцөг",
+          "text": "4K/60fps бичлэг, 4K/120fps удаашруулсан горим болон 143° өргөн өнцгөөр аялал, хөдөлгөөнөө буулгана."
+        }
+      ],
+      "gallery": [
+        "assets/official/6ae6ed5e73bc334b7522.jpg",
+        "assets/official/e47cf31097e8df72dcff.jpg",
+        "assets/official/d72be08e8ada3139a555.jpg",
+        "assets/official/a0b853579787c846b70b.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Биедээ зүүж эсвэл янз бүрийн өнцөгт бэхлэн өдөр тутмын мөчөө өөрийн харах өнцгөөс бичээрэй."
+    }
+  },
+  {
+    "id": 11,
+    "family": "osmo-mobile-8p",
+    "name": "Osmo Mobile 8P",
+    "combo": "Creator Combo",
+    "price": 777000,
+    "category": "gimbal",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Mobile 8P",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/71ea334aa3b089f2556a.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI OM Magnetic Phone Clamp 5",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/e1138bcbff0f31c76f53.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI OM Multifunctional Module 2",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/05c84faf8a8a5a48f098.png",
+          "remark": ""
+        },
+        {
+          "name": "Osmo FrameTap",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/255f03def98eada1bee9.png",
+          "remark": ""
+        },
+        {
+          "name": "Power Cable (USB-C to USB-C, 50 cm)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/680a958ca9fe29b7eef6.png",
+          "remark": ""
+        },
+        {
+          "name": "Phone Charging Cable (USB-C to USB-C, 15 cm)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/aa4bc76eaa0fa095743e.png",
+          "remark": ""
+        },
+        {
+          "name": "Storage Pouch",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/33facc9c3d6641484bc5.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mic Series Mobile Receiver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/d1e33957c1d7cb4cb0d2.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mic Mini 2 Transmitter",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/4645ca6e770b7cbccfe4.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mic Mini 2 Windscreen (Black/Gray)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/8f4af5ce9b80f81040f5.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Clip",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/962b64aa6526c5730024.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Glaze White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/3648a878048498b26881.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Obsidian Black)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/2406f65495fb58318f36.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mic 3 Magnet",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/6b763430ba64ff4a50e0.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mic Mini 2 Transmitter Magnetic Charging Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/0a24fe99b6df82c25a8c.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mic Mini Compact Carrying Pouch",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/fd9f9f8037075e0e2717.png",
+          "remark": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-mobile-8p-creator-combo?set_region=GB&vid=219171",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Mobile 8P Creator Combo",
+      "variantId": 219171,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/osmo-mobile-8p-creator-combo?set_region=GB&vid=219171",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-mobile-8p-creator-combo?set_region=GB&vid=219171",
+      "descriptionOriginal": "Additionally includes a transmitter and a Mobile Receiver. Enjoy high-quality audio.",
+      "features": [
+        {
+          "image": "assets/official/ffde602352b9fa775da5.jpg",
+          "original": "Remote Control Selfies, Precise Framing  The new Osmo FrameTap mirrors the view from your phone or the Multifunctional Module 2  [2] . Frame rear-camera selfies or shoot from afar with your composition fully under control.",
+          "title": "Osmo FrameTap удирдлага",
+          "text": "Утас эсвэл Multifunctional Module 2-ын дүрсийг харан, алсаас кадраа тохируулахад тусална."
+        },
+        {
+          "image": "assets/official/8403edbc8c9a5bef4485.jpg",
+          "original": "Expanded & Enhanced Subject Tracking    The new Multifunctional Module 2  [2]  now tracks people, cats, dogs, and objects  [5] . Upgraded ActiveTrack 8.0  [1]  delivers steadier tracking in crowded venues like exhibitions  [6] .",
+          "title": "ActiveTrack 8.0 дагалт",
+          "text": "Шинэчилсэн дагалт болон Multifunctional Module 2 нь хүн, муур, нохой, объект дагах боломжтой. Дэмжих горим, төхөөрөмжөөс хамаарна."
+        }
+      ],
+      "gallery": [
+        "assets/official/43f8b4cc825f56788254.jpg",
+        "assets/official/811f2df18cf711cade8e.jpg",
+        "assets/official/d1179ef16c0bf25f8064.jpg",
+        "assets/official/8476ae72953ae059742a.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Утас эсвэл Multifunctional Module 2-ын дүрсийг харан, алсаас кадраа тохируулахад тусална."
+    }
+  },
+  {
+    "id": 12,
+    "family": "mic-3",
+    "name": "DJI Mic 3",
+    "combo": "1 TX + 1 RX",
+    "price": 720000,
+    "category": "mic",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Mic 3 Transmitter",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/853ed6ecf2840505997a.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Receiver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/a1b30e76449a814f93ab.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Transmitter Magnetic Charging Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/8dba209a51ced770e998.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Mobile Phone Adapter (USB-C)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/98e64bc1f0ae47765fc3.png",
+          "remark": null
+        },
+        {
+          "name": "USB-C to USB-C Data Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/f5abdce43d8b225c5baa.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Locking Audio Adapter Cable (3.5mm TRS to TRS)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/b5fea09a7d44adb52041.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Windscreen (Black/Gray)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/d831c91baf0a90829c15.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Windscreen (Black)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/3781aef34258ecdfcc2c.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Magnet",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/4fa8751ca63e62fa981e.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Magnetic Clip",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/f8eda272702bcdc07695.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Compact Carrying Pouch",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/78b562f0a5834f28cb4c.png",
+          "remark": null
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-mic-3-tx-rx?set_region=GB&vid=197751",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Mic 3 (1 TX + 1 RX)",
+      "variantId": 197751,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-mic-3-tx-rx?set_region=GB&vid=197751",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-mic-3-tx-rx?set_region=GB&vid=197751",
+      "descriptionOriginal": "Includes one transmitter and one receiver, with up to 10-hour operating time. Compact and portable, ideal for daily recording.",
+      "features": [
+        {
+          "image": "assets/official/4b6010ff64d8f84ea3cf.jpg",
+          "original": "All-In-One, Ready To Go  [1]   Lightweight and compact, DJI Mic 3 supports both magnetic and clip-on use for flexible wearing. The charging case keeps transmitters, receiver, and accessories together for easy carrying and instant setup  [1] .",
+          "title": "Авсаархан, зүүхэд хялбар",
+          "text": "Соронз болон хавчаараар бэхэлж ашиглана. Цэнэглэгч хайрцаг дагалдах эсэх нь сонгосон багцаас хамаарна."
+        },
+        {
+          "image": "assets/official/c05c124bd94d7df1e1c7.jpg",
+          "original": "4TX + 8RX Capability & Four-Channel Output  [2]   Use up to four transmitters and eight receivers at once for effortless multi-person and multi-camera setups. With select cameras or software, you can record four separate audio tracks, making post-production easier.",
+          "title": "Олон хүн, олон камераар бичих",
+          "text": "Тохирох төхөөрөмжтэй үед дөрөв хүртэлх TX, найм хүртэлх RX бүхий систем болгон өргөжүүлж болно. Нэмэлт төхөөрөмжүүд тусдаа."
+        }
+      ],
+      "gallery": [
+        "assets/official/d0f60e397a2ef76dac93.jpg",
+        "assets/official/474d9608a62bd7427ea3.jpg",
+        "assets/official/067635d7ce634791feb7.jpg",
+        "assets/official/eb2b2b70e5badf8ba31f.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Соронз болон хавчаараар бэхэлж ашиглана. Цэнэглэгч хайрцаг дагалдах эсэх нь сонгосон багцаас хамаарна."
+    }
+  },
+  {
+    "id": 13,
+    "family": "mic-3",
+    "name": "DJI Mic 3",
+    "combo": "2 TX + 1 RX + Charging Case",
+    "price": 1240000,
+    "category": "mic",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Mic 3 Transmitter",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/a25e0a4b26a50ae4f2ba.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Receiver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/c1aef61043cb1c741c25.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Charging Case",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/a49104b45354aca37f85.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Mobile Phone Adapter (USB-C)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/6ca584d33a9322530ac6.png",
+          "remark": null
+        },
+        {
+          "name": "USB-C to USB-C Data Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/0abdc0702be401d7dfa4.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Locking Audio Adapter Cable (3.5mm TRS to TRS)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/42fcf06e69c2197483f8.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Windscreen (Black/Gray)",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/1e797452a22ce537b8b6.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Windscreen (Black)",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/3d25c5a5d5db63e5bff5.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Magnet",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/40dd989f74af761aad70.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Magnetic Clip",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/31d2efb1207af35e90ec.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Carrying Pouch",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/457f4902f496c5dc6a5b.png",
+          "remark": null
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-mic-3?set_region=GB&vid=197721",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Mic 3 (2 TX + 1 RX + Charging Case)",
+      "variantId": 197721,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-mic-3?set_region=GB&vid=197721",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-mic-3?set_region=GB&vid=197721",
+      "descriptionOriginal": "Experience rich, detailed audio with DJI Mic 3's compact design. Enjoy 4TX + 8RX capability, four-channel output, adaptive gain control, and three voice tone presets. Perfect for any recording scenario!",
+      "features": [
+        {
+          "image": "assets/official/4b6010ff64d8f84ea3cf.jpg",
+          "original": "All-In-One, Ready To Go  [1]   Lightweight and compact, DJI Mic 3 supports both magnetic and clip-on use for flexible wearing. The charging case keeps transmitters, receiver, and accessories together for easy carrying and instant setup  [1] .",
+          "title": "Авсаархан, зүүхэд хялбар",
+          "text": "Соронз болон хавчаараар бэхэлж ашиглана. Цэнэглэгч хайрцаг дагалдах эсэх нь сонгосон багцаас хамаарна."
+        },
+        {
+          "image": "assets/official/c05c124bd94d7df1e1c7.jpg",
+          "original": "4TX + 8RX Capability & Four-Channel Output  [2]   Use up to four transmitters and eight receivers at once for effortless multi-person and multi-camera setups. With select cameras or software, you can record four separate audio tracks, making post-production easier.",
+          "title": "Олон хүн, олон камераар бичих",
+          "text": "Тохирох төхөөрөмжтэй үед дөрөв хүртэлх TX, найм хүртэлх RX бүхий систем болгон өргөжүүлж болно. Нэмэлт төхөөрөмжүүд тусдаа."
+        }
+      ],
+      "gallery": [
+        "assets/official/dc96e36c8bb8b0e4c816.jpg",
+        "assets/official/03cb199e06798a6dbd0f.jpg",
+        "assets/official/3ea829bdf480387d9f65.jpg",
+        "assets/official/f1c6117a17c6beac2f09.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Соронз болон хавчаараар бэхэлж ашиглана. Цэнэглэгч хайрцаг дагалдах эсэх нь сонгосон багцаас хамаарна."
+    }
+  },
+  {
+    "id": 14,
+    "family": "mic-mini-2s",
+    "name": "DJI Mic Mini 2S",
+    "combo": "2 TX + 1 RX + Charging Case",
+    "price": 695000,
+    "category": "mic",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Mic Mini 2S Transmitter",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/dbdd131ac68402bf0e0b.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2S Receiver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/4bf60b4031987366f4d7.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2S Magnetic Clip",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/d31b0f6bf6852f6dbd1c.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2S Multi-Color Magnetic Front Cover Set",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/f9012b2e79d512429a05.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2S Camera Audio Cable (3.5mm TRS)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/0c845511bd958af7416c.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2S Magnetic Front Cover (Obsidian Black)",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/73c44c324373276b3dd0.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2S Magnetic Front Cover (Glaze White)",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/58d1447701c3cabedbd2.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Windscreen (Black/Gray)",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/63a79d23af2b4b4c96da.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini Carrying Pouch",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/7aa7e34e668c2158f866.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic USB-C Charging Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/b5b285f29216b5604f58.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Magnet",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/b0e5968b6a7554abe675.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini Mobile Phone Adapter (USB-C)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/dfb67c021e7f2f531cd6.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2S Charging Case",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/64fbcce19b26ea904b63.png",
+          "remark": null
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-mic-mini-2s?set_region=GB&vid=241731",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Mic Mini 2S (2 TX + 1 RX + Charging Case)",
+      "variantId": 241731,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-mic-mini-2s?set_region=GB&vid=241731",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-mic-mini-2s?set_region=GB&vid=241731",
+      "descriptionOriginal": "Secure your audio with 32-bit float internal recording and up to 28 hours of storage. Upgraded AI noise canceling precisely isolates your voice. Furthermore, expand your setup with 4TX + 1RX cross-gen connectivity.",
+      "features": [
+        {
+          "image": "assets/official/7655853cdcca333ba7e1.jpg",
+          "original": "28-Hour Internal Storage  [2] , 32-bit Float Internal Recording  [1]   Capture a wide dynamic range with 32-bit float internal recording  [1]  and recover clipped audio more easily in post-production. With approximately 14.5 GB of internal storage, enjoy up to 28 hours of loop recording  [2]  as a reliable backup against signal drops. For greater flexibility, save internal recordings as either the original track or an algorithm-enhanced version  [16] .",
+          "title": "32-bit float дотоод бичлэг",
+          "text": "Дамжуулагч дээрээ дууны нөөц бичлэг хадгалж, чанга дууны деталиудыг засварын үед сэргээх боломжийг нэмэгдүүлнэ."
+        },
+        {
+          "image": "assets/official/78afc26addbff9406991.jpg",
+          "original": "4TX + 1RX Cross-Gen Connectivity  [3]   A single receiver pairs up to 4 transmitters simultaneously  [3] , making it ideal for multi-person content creation, interviews, and group recordings. Build a flexible, cost-effective setup by seamlessly mixing and matching Mic Mini, Mini 2, and Mini 2S  [3] . The Mini 2S Transmitter also pairs with the Mic Series Mobile Receiver  [3] .",
+          "title": "Олон үеийн микрофонтой холболт",
+          "text": "Тохирох хүлээн авагчид Mic Mini, Mini 2, Mini 2S дамжуулагчдыг хослуулан холбож болно. Холболтын боломж нь RX болон горимоос хамаарна."
+        }
+      ],
+      "gallery": [
+        "assets/official/5d28eef4abbac6b1ce3d.jpg",
+        "assets/official/3e5fa6c3b132bbd3993f.jpg",
+        "assets/official/3c36e2a91525936a3ee3.jpg",
+        "assets/official/4a2a30c26cb28ee7e699.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Дамжуулагч дээрээ дууны нөөц бичлэг хадгалж, чанга дууны деталиудыг засварын үед сэргээх боломжийг нэмэгдүүлнэ."
+    }
+  },
+  {
+    "id": 15,
+    "family": "mic-mini-2s",
+    "name": "DJI Mic Mini 2S",
+    "combo": "1 TX + 1 RX",
+    "price": 390000,
+    "category": "mic",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Mic Mini 2S Transmitter",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/77d5eb85394847ac888a.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Transmitter Magnetic Charging Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/5d0069b17671c558ada9.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini Compact Carrying Pouch",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/c25761d656a8eeb0f6d5.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2S Magnetic Clip",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/924bba385fefa5708e3d.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2S Magnetic Front Cover (Glaze White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/b1eb7ee2d1beff9990cd.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2S Magnetic Front Cover (Obsidian Black)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/c70f06329fad9b9574db.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Windscreen (Black/Gray)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/3162724cfefb32ebc0b4.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Magnet",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/bd7745a1a0f70b084e82.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2S Receiver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/dd8ccaf747c1b31bf658.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini Mobile Phone Adapter (USB-C)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/02068ff91f637ba36a61.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2S Camera Audio Cable (3.5mm TRS)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/b0e548cf6bd88fc44257.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic USB-C Charging Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/2c958c2579b25bd34199.png",
+          "remark": null
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-mic-mini-2s-tx-rx?set_region=GB&vid=241761",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Mic Mini 2S (1 TX + 1 RX)",
+      "variantId": 241761,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-mic-mini-2s-tx-rx?set_region=GB&vid=241761",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-mic-mini-2s-tx-rx?set_region=GB&vid=241761",
+      "descriptionOriginal": "Includes 1 transmitter and 1 Mini 2S receiver. Compact and portable, ideal for daily recording.",
+      "features": [
+        {
+          "image": "assets/official/7655853cdcca333ba7e1.jpg",
+          "original": "28-Hour Internal Storage  [2] , 32-bit Float Internal Recording  [1]   Capture a wide dynamic range with 32-bit float internal recording  [1]  and recover clipped audio more easily in post-production. With approximately 14.5 GB of internal storage, enjoy up to 28 hours of loop recording  [2]  as a reliable backup against signal drops. For greater flexibility, save internal recordings as either the original track or an algorithm-enhanced version  [16] .",
+          "title": "32-bit float дотоод бичлэг",
+          "text": "Дамжуулагч дээрээ дууны нөөц бичлэг хадгалж, чанга дууны деталиудыг засварын үед сэргээх боломжийг нэмэгдүүлнэ."
+        },
+        {
+          "image": "assets/official/78afc26addbff9406991.jpg",
+          "original": "4TX + 1RX Cross-Gen Connectivity  [3]   A single receiver pairs up to 4 transmitters simultaneously  [3] , making it ideal for multi-person content creation, interviews, and group recordings. Build a flexible, cost-effective setup by seamlessly mixing and matching Mic Mini, Mini 2, and Mini 2S  [3] . The Mini 2S Transmitter also pairs with the Mic Series Mobile Receiver  [3] .",
+          "title": "Олон үеийн микрофонтой холболт",
+          "text": "Тохирох хүлээн авагчид Mic Mini, Mini 2, Mini 2S дамжуулагчдыг хослуулан холбож болно. Холболтын боломж нь RX болон горимоос хамаарна."
+        }
+      ],
+      "gallery": [
+        "assets/official/c7ec166fc7fe1f6c34bd.jpg",
+        "assets/official/477a5448cc5bfa6288dc.jpg",
+        "assets/official/1c4a4d404d995b668472.jpg",
+        "assets/official/a4bd010495ca4c15bab4.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Дамжуулагч дээрээ дууны нөөц бичлэг хадгалж, чанга дууны деталиудыг засварын үед сэргээх боломжийг нэмэгдүүлнэ."
+    }
+  },
+  {
+    "id": 16,
+    "family": "mic-mini-2s",
+    "name": "DJI Mic Mini 2S",
+    "combo": "1 TX + 1 Mobile RX + Charging Case",
+    "price": 400000,
+    "category": "mic",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Mic Mini 2S Transmitter",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/fdfd919cbd458493c078.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Charging Case (1 TX + 1 Mobile RX)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/184e445a35fbf8467c33.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Series Mobile Receiver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/b63734f1de4374832f04.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2S Magnetic Clip",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/bf99bff2356bd66a79fe.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2S Magnetic Front Cover (Glaze White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/4c760f5ed6b5084a5cc8.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2S Magnetic Front Cover (Obsidian Black)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/c63b1245a51ddf9d13e5.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Windscreen (Black/Gray)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/86f6f2378050e15bc526.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Magnet",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/2404b812aeddea65fe7d.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Transmitter Magnetic Charging Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/4faef53cb4e0657b6354.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic USB-C Charging Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/b38f71053927295be51a.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini Compact Carrying Pouch",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/f11f3eeff8d864837458.png",
+          "remark": null
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-mic-mini-2s-1tx-1-mobile-1rx-charging-case?set_region=GB&vid=241821",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Mic Mini 2S (1 TX + 1 Mobile RX + Charging Case)",
+      "variantId": 241821,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-mic-mini-2s-1tx-1-mobile-1rx-charging-case?set_region=GB&vid=241821",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-mic-mini-2s-1tx-1-mobile-1rx-charging-case?set_region=GB&vid=241821",
+      "descriptionOriginal": "Includes 1 transmitter, 1 mobile receiver, and 1 charging case. Compact plug-and-play, ideal for solo smartphone creation.",
+      "features": [
+        {
+          "image": "assets/official/7655853cdcca333ba7e1.jpg",
+          "original": "28-Hour Internal Storage  [2] , 32-bit Float Internal Recording  [1]   Capture a wide dynamic range with 32-bit float internal recording  [1]  and recover clipped audio more easily in post-production. With approximately 14.5 GB of internal storage, enjoy up to 28 hours of loop recording  [2]  as a reliable backup against signal drops. For greater flexibility, save internal recordings as either the original track or an algorithm-enhanced version  [16] .",
+          "title": "32-bit float дотоод бичлэг",
+          "text": "Дамжуулагч дээрээ дууны нөөц бичлэг хадгалж, чанга дууны деталиудыг засварын үед сэргээх боломжийг нэмэгдүүлнэ."
+        },
+        {
+          "image": "assets/official/78afc26addbff9406991.jpg",
+          "original": "4TX + 1RX Cross-Gen Connectivity  [3]   A single receiver pairs up to 4 transmitters simultaneously  [3] , making it ideal for multi-person content creation, interviews, and group recordings. Build a flexible, cost-effective setup by seamlessly mixing and matching Mic Mini, Mini 2, and Mini 2S  [3] . The Mini 2S Transmitter also pairs with the Mic Series Mobile Receiver  [3] .",
+          "title": "Олон үеийн микрофонтой холболт",
+          "text": "Тохирох хүлээн авагчид Mic Mini, Mini 2, Mini 2S дамжуулагчдыг хослуулан холбож болно. Холболтын боломж нь RX болон горимоос хамаарна."
+        }
+      ],
+      "gallery": [
+        "assets/official/06804643fefe8cb4f258.jpg",
+        "assets/official/12c0d14c4606ff0e561d.jpg",
+        "assets/official/42ff90e8943487f05979.jpg",
+        "assets/official/5cc87d9ea7933fca9857.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Дамжуулагч дээрээ дууны нөөц бичлэг хадгалж, чанга дууны деталиудыг засварын үед сэргээх боломжийг нэмэгдүүлнэ."
+    }
+  },
+  {
+    "id": 17,
+    "family": "mic-mini-2",
+    "name": "DJI Mic Mini 2",
+    "combo": "2 TX + 1 RX + Charging Case",
+    "price": 450000,
+    "category": "mic",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Mic Mini 2 Transmitter",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/496537f3668ec106d126.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini Receiver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/761375f34f8ddb3a4b0e.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Charging Case",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/86bf7f3dc9aa0bce629b.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Windscreen (Black/Gray)",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/d66a31790b860c4ea668.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Obsidian Black)",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/81d025d5b171bd29cb02.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Glaze White)",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/d3e71679bd3b0503736c.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Multi-Color Magnetic Front Cover ",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/16e1dc4e5879a527cb46.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Clip",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/9a74f220c80bc7b8c10d.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Magnet",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/12f4e3e356d488cd7138.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini Carrying Pouch",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/a9339b64af0259ecfad0.jpg",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini Mobile Phone Adapter (USB-C)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/963495af6a98c0783e6f.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini Camera Audio Cable (3.5mm TRS)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/7443202ebde193d269c0.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Splitter Charging Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/b0619bbb17a0611c2f09.png",
+          "remark": null
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-mic-mini-2?set_region=GB&vid=218901",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Mic Mini 2 (2 TX + 1 RX + Charging Case)",
+      "variantId": 218901,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-mic-mini-2?set_region=GB&vid=218901",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-mic-mini-2?set_region=GB&vid=218901",
+      "descriptionOriginal": "Compact and versatile. Swap covers to match your style and choose from three sound presets. Features OsmoAudio, mixed-device connection, and a plug-and-play mobile receiver. Enjoy long-lasting power and reliable pro audio in a sleek package.",
+      "features": [
+        {
+          "image": "assets/official/38960f277e142c426419.jpg",
+          "original": "Lightweight & Versatile, Compact Storage  [1]   The 11g  [8]  transmitter is ultralight and stylish with colorful covers  [9] . The standard case (2 TX + 1 RX) organizes all essentials, while the mobile case (1 TX + 1 mobile RX) is perfect for efficient, on-the-go recording.",
+          "title": "Хөнгөн, өдөр тутмын хэрэглээнд",
+          "text": "Авсаархан дамжуулагчийг хувцсандаа бэхэлж, влог болон ярилцлагын дуугаа бичнэ. Хайрцаг, RX-ийн төрөл нь багцаас хамаарна."
+        },
+        {
+          "image": "assets/official/fc9ccc0934c82f38bc40.jpg",
+          "original": "3 Voice Tone Presets  [3]  To Match Your Style  Three distinct voice presets are supported. Regular delivers natural and balanced sound for daily recording. Rich for fuller lows, and Bright for extra clarity in streaming or teaching.",
+          "title": "Дууны гурван тохиргоо",
+          "text": "Regular, Rich, Bright тохиргооноос дуу хоолой болон бичлэгийн нөхцөлдөө тохируулан сонгоно."
+        }
+      ],
+      "gallery": [
+        "assets/official/cb6862c5d84b23950e62.jpg",
+        "assets/official/f93daf0ca27c5596fe02.jpg",
+        "assets/official/8f5c814873558cb6a7e4.jpg",
+        "assets/official/d89eda71535ac6b949f0.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Авсаархан дамжуулагчийг хувцсандаа бэхэлж, влог болон ярилцлагын дуугаа бичнэ. Хайрцаг, RX-ийн төрөл нь багцаас хамаарна."
+    }
+  },
+  {
+    "id": 52,
+    "family": "mic-mini-2",
+    "name": "DJI Mic Mini 2",
+    "combo": "2 TX + 1 Mobile RX + Charging Case",
+    "price": 350000,
+    "category": "mic",
+    "image": "assets/mic-mini-2-mobile/cover.webp",
+    "specs": [
+      "Утсанд зориулсан хоёр хүний микрофоны багц",
+      "2 дамжуулагч · Mobile RX · Цэнэглэгч хайрцаг"
+    ],
+    "box": {
+      "items": [
+        {
+          "name": "DJI Mic Mini 2 Transmitter",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/mic-mini-2-mobile/box-1.webp",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Splitter Charging Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/mic-mini-2-mobile/box-2.webp",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Series Mobile Receiver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/mic-mini-2-mobile/box-3.webp",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Charging Case",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/mic-mini-2-mobile/box-4.webp",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Windscreen (Black/Gray)",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/mic-mini-2-mobile/box-5.webp",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Obsidian Black)",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/mic-mini-2-mobile/box-6.webp",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Glaze White)",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/mic-mini-2-mobile/box-7.webp",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Clip",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/mic-mini-2-mobile/box-8.webp",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Magnet",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/mic-mini-2-mobile/box-9.webp",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini Carrying Pouch",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/mic-mini-2-mobile/box-10.webp",
+          "remark": null
+        }
+      ],
+      "source": "https://store.dji.com/mt/product/dji-mic-mini-2-2tx-1-mobile-rx-charging-case?from=site-nav&set_region=MT&vid=218991",
+      "status": "verified",
+      "checkedAt": "2026-11-23",
+      "sourceTitle": "DJI Mic Mini 2 (2 TX + 1 Mobile RX + Charging Case)",
+      "variantId": 218991,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/mt/product/dji-mic-mini-2-2tx-1-mobile-rx-charging-case?from=site-nav&set_region=MT&vid=218991",
+    "detail": {
+      "source": "https://store.dji.com/mt/product/dji-mic-mini-2-2tx-1-mobile-rx-charging-case?from=site-nav&set_region=MT&vid=218991",
+      "intro": "Утсаараа хоёр хүний ярилцлага, хамтарсан влог бичихэд зориулсан багц. Хоёр дамжуулагч, Mobile RX болон цэнэглэгч хайрцагтай.",
+      "features": [
+        {
+          "image": "assets/official/38960f277e142c426419.jpg",
+          "original": "Lightweight & Versatile, Compact Storage  [1]   The 11g  [8]  transmitter is ultralight and stylish with colorful covers  [9] . The standard case (2 TX + 1 RX) organizes all essentials, while the mobile case (1 TX + 1 mobile RX) is perfect for efficient, on-the-go recording.",
+          "title": "Хөнгөн, өдөр тутмын хэрэглээнд",
+          "text": "Авсаархан дамжуулагчийг хувцсандаа бэхэлж, влог болон ярилцлагын дуугаа бичнэ. Хайрцаг, RX-ийн төрөл нь багцаас хамаарна."
+        },
+        {
+          "image": "assets/official/fc9ccc0934c82f38bc40.jpg",
+          "original": "3 Voice Tone Presets  [3]  To Match Your Style  Three distinct voice presets are supported. Regular delivers natural and balanced sound for daily recording. Rich for fuller lows, and Bright for extra clarity in streaming or teaching.",
+          "title": "Дууны гурван тохиргоо",
+          "text": "Regular, Rich, Bright тохиргооноос дуу хоолой болон бичлэгийн нөхцөлдөө тохируулан сонгоно."
+        }
+      ],
+      "gallery": [
+        "assets/mic-mini-2-mobile/cover.webp",
+        "assets/mic-mini-2-mobile/gallery-1.webp",
+        "assets/mic-mini-2-mobile/gallery-2.webp",
+        "assets/mic-mini-2-mobile/gallery-3.webp",
+        "assets/mic-mini-2-mobile/gallery-4.webp"
+      ],
+      "compatibility": "USB-C холболттой утсанд ашиглана. Lightning оролттой iPhone-д тусдаа Lightning адаптер шаардлагатай."
+    }
+  },
+  {
+    "id": 18,
+    "family": "mic-mini-2",
+    "name": "DJI Mic Mini 2",
+    "combo": "1 TX + 1 Mobile RX + Charging Case",
+    "price": 230000,
+    "category": "mic",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Mic Mini 2 Transmitter",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/b593a53bc4a33f4d008c.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Splitter Charging Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/1d50511964d959de6fe5.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Series Mobile Receiver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/ea53836651820488d94a.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Charging Case (1 TX + 1 Mobile RX)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/41702f46a84e5fb03668.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Windscreen (Black/Gray)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/abe6ffef2d70efae71ce.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Obsidian Black)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/f47c885eac474beb00a6.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Glaze White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/40048985ed5a04c1bdb1.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Clip",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/f396ef4fe4073781b50a.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Magnet",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/22bed355bd5569b7b6ae.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini Compact Carrying Pouch",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/0ca9c6391a135a8cb1c8.png",
+          "remark": null
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-mic-mini-2-1tx-1-mobile-rx-charging-case?set_region=GB&vid=219021",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Mic Mini 2 (1 TX + 1 Mobile RX + Charging Case)",
+      "variantId": 219021,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-mic-mini-2-1tx-1-mobile-rx-charging-case?set_region=GB&vid=219021",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-mic-mini-2-1tx-1-mobile-rx-charging-case?set_region=GB&vid=219021",
+      "descriptionOriginal": "Includes a transmitter, a mobile receiver, and a charging case that provides up to 48 hours of operating time. Plug-and-play, lightweight, and portable for efficient solo mobile creation.",
+      "features": [
+        {
+          "image": "assets/official/38960f277e142c426419.jpg",
+          "original": "Lightweight & Versatile, Compact Storage  [1]   The 11g  [8]  transmitter is ultralight and stylish with colorful covers  [9] . The standard case (2 TX + 1 RX) organizes all essentials, while the mobile case (1 TX + 1 mobile RX) is perfect for efficient, on-the-go recording.",
+          "title": "Хөнгөн, өдөр тутмын хэрэглээнд",
+          "text": "Авсаархан дамжуулагчийг хувцсандаа бэхэлж, влог болон ярилцлагын дуугаа бичнэ. Хайрцаг, RX-ийн төрөл нь багцаас хамаарна."
+        },
+        {
+          "image": "assets/official/fc9ccc0934c82f38bc40.jpg",
+          "original": "3 Voice Tone Presets  [3]  To Match Your Style  Three distinct voice presets are supported. Regular delivers natural and balanced sound for daily recording. Rich for fuller lows, and Bright for extra clarity in streaming or teaching.",
+          "title": "Дууны гурван тохиргоо",
+          "text": "Regular, Rich, Bright тохиргооноос дуу хоолой болон бичлэгийн нөхцөлдөө тохируулан сонгоно."
+        }
+      ],
+      "gallery": [
+        "assets/official/5fc223d2a018a895eed6.jpg",
+        "assets/official/b04cea5c592997b577e9.jpg",
+        "assets/official/eec94b2b300cd953c228.jpg",
+        "assets/official/38b20cf3948f61f4b733.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Авсаархан дамжуулагчийг хувцсандаа бэхэлж, влог болон ярилцлагын дуугаа бичнэ. Хайрцаг, RX-ийн төрөл нь багцаас хамаарна."
+    }
+  },
+  {
+    "id": 53,
+    "family": "mic-mini-2",
+    "name": "DJI Mic Mini 2",
+    "combo": "1 TX + 1 RX",
+    "price": 240000,
+    "category": "mic",
+    "image": "assets/catalog-20261130/mic-mini-2-single-cover.png",
+    "officialUrl": "https://store.dji.com/ca/product/dji-mic-mini-2-tx-rx?set_region=CA&vid=218931",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Mic Mini 2 Transmitter",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/b593a53bc4a33f4d008c.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Splitter Charging Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/1d50511964d959de6fe5.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini Receiver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/761375f34f8ddb3a4b0e.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Windscreen (Black/Gray)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/abe6ffef2d70efae71ce.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Obsidian Black)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/f47c885eac474beb00a6.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Glaze White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/40048985ed5a04c1bdb1.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Clip",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/f396ef4fe4073781b50a.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic 3 Magnet",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/22bed355bd5569b7b6ae.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini Compact Carrying Pouch",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/0ca9c6391a135a8cb1c8.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini Mobile Phone Adapter (USB-C)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/963495af6a98c0783e6f.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini Camera Audio Cable (3.5mm TRS)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/7443202ebde193d269c0.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mic Mini 2 Transmitter Magnetic Charging Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/4faef53cb4e0657b6354.png",
+          "remark": null
+        }
+      ],
+      "source": "https://store.dji.com/ca/product/dji-mic-mini-2-tx-rx?set_region=CA&vid=218931",
+      "status": "verified",
+      "checkedAt": "2026-11-30",
+      "sourceTitle": "DJI Mic Mini 2 (1 TX + 1 RX)",
+      "variantId": 218931,
+      "note": "Энэ багцад цэнэглэх кейс дагалдахгүй."
+    },
+    "detail": {
+      "source": "https://store.dji.com/ca/product/dji-mic-mini-2-tx-rx?set_region=CA&vid=218931",
+      "features": [
+        {
+          "image": "assets/official/38960f277e142c426419.jpg",
+          "original": "Lightweight & Versatile, Compact Storage  [1]   The 11g  [8]  transmitter is ultralight and stylish with colorful covers  [9] . The standard case (2 TX + 1 RX) organizes all essentials, while the mobile case (1 TX + 1 mobile RX) is perfect for efficient, on-the-go recording.",
+          "title": "Хөнгөн, өдөр тутмын хэрэглээнд",
+          "text": "Авсаархан дамжуулагчийг хувцсандаа бэхэлж, влог болон ярилцлагын дуугаа бичнэ. Хайрцаг, RX-ийн төрөл нь багцаас хамаарна."
+        },
+        {
+          "image": "assets/official/fc9ccc0934c82f38bc40.jpg",
+          "original": "3 Voice Tone Presets  [3]  To Match Your Style  Three distinct voice presets are supported. Regular delivers natural and balanced sound for daily recording. Rich for fuller lows, and Bright for extra clarity in streaming or teaching.",
+          "title": "Дууны гурван тохиргоо",
+          "text": "Regular, Rich, Bright тохиргооноос дуу хоолой болон бичлэгийн нөхцөлдөө тохируулан сонгоно."
+        }
+      ],
+      "gallery": [
+        "assets/catalog-20261130/mic-mini-2-single-cover.png"
+      ],
+      "compatibility": "Камер, ухаалаг утас, таблет, компьютерт тохирох холболтоор ашиглана. Төхөөрөмжийн нийцэл болон шаардлагатай адаптерыг DJI-ийн жагсаалтаас шалгана.",
+      "intro": "Нэг дамжуулагч, нэг хүлээн авагчтай багц. Ганцаарчилсан влог, танилцуулга, сургалтын бичлэгийн дууг ойроос авахад тохиромжтой."
+    }
+  },
+  {
+    "id": 19,
+    "family": "mavic-4-pro",
+    "name": "DJI Mavic 4 Pro",
+    "combo": "Fly More Combo · DJI RC 2",
+    "price": 9580000,
+    "category": "drone",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Mavic 4 Pro",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/6884a62ffb23ae472e80.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI RC 2",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/4b50a13f8d843f98d975.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mavic 4 Pro Intelligent Flight Battery",
+          "quantity": 3,
+          "unit": "ш",
+          "image": "assets/official/f52bc485a5e716892aff.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mavic 4 Pro Spare Propellers (Pair)",
+          "quantity": 4,
+          "unit": "ш",
+          "image": "assets/official/984a1e20231b710cfed3.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mavic 4 Pro Storage Cover",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/56a4eee7bdf110b253fd.png",
+          "remark": ""
+        },
+        {
+          "name": "USB-C to USB-C Data Cable",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/8c5cb67f62e6320fbfaa.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI 100W USB-C Power Adapter",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/2a170673399d4a4f98a4.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mavic Shoulder Bag",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/f432ec0c3dd1fd9b075c.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mavic 4 Pro Parallel Charging Hub",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/bbeeda0e903ed19c607d.png",
+          "remark": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-mavic-4-pro-fly-more-combo-dji-rc-2?set_region=GB&vid=189321",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Mavic 4 Pro Fly More Combo (DJI RC 2)",
+      "variantId": 189321,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-mavic-4-pro-fly-more-combo-dji-rc-2?set_region=GB&vid=189321",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-mavic-4-pro-fly-more-combo-dji-rc-2?set_region=GB&vid=189321",
+      "descriptionOriginal": "With 100MP Hasselblad main camera, large CMOS dual tele cameras, Infinity Gimbal, Mavic 4 Pro is set to transform how you create.",
+      "features": [
+        {
+          "image": "assets/official/24d7faf8645aee7e28ea.jpg",
+          "original": "Tri-Camera Imaging System, Master Every Angle  Excels from wide-angle to tele. Features Dual Native ISO Fusion, RAW stacking of up to 5 frames, Free Panoramas, and Subject Focusing across all lenses.",
+          "title": "Гурван камераар өөр өөр өнцөг",
+          "text": "Өргөн өнцгөөс телефото хүртэлх системээр нэг газраас төрөл бүрийн кадр бүтээнэ."
+        },
+        {
+          "image": "assets/official/7e5fb9ff82bc6dd06cd8.jpg",
+          "original": "100MP Hasselblad Camera: Epic Imagery  The 4/3 CMOS Hasselblad camera features 100MP photos,  6K/60fps HDR videos and 15.5 stops of dynamic range  [1]  that captures exquisite detail.",
+          "title": "100MP Hasselblad камер",
+          "text": "4/3 CMOS үндсэн камер нь 100MP зураг, 6K/60fps HDR бичлэгээр байгаль, хотын нарийн деталиудыг буулгана."
+        }
+      ],
+      "gallery": [
+        "assets/official/5f22eda100a704fd6f3e.jpg",
+        "assets/official/58478360bd98aadfdfe7.jpg",
+        "assets/official/e265dc7b361ae00bcf39.jpg",
+        "assets/official/f7106a43bb79e625c2bd.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Өргөн өнцгөөс телефото хүртэлх системээр нэг газраас төрөл бүрийн кадр бүтээнэ."
+    }
+  },
+  {
+    "id": 20,
+    "family": "mavic-4-pro",
+    "name": "DJI Mavic 4 Pro",
+    "combo": "512GB Creator Combo · DJI RC Pro 2",
+    "price": 12280000,
+    "category": "drone",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Mavic 4 Pro 512GB",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/ef6f73725a9b6f2d7f6c.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI RC Pro 2",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/44ca6fc498b0f217ffa1.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Mavic 4 Pro Intelligent Flight Battery",
+          "quantity": 3,
+          "unit": "ш",
+          "image": "assets/official/31c887ddeb25be32774a.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mavic 4 Pro Spare Propellers (Pair)",
+          "quantity": 4,
+          "unit": "ш",
+          "image": "assets/official/e4054ff228ad569ff389.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mavic 4 Pro Storage Cover",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/fb11eb9982c0db45a19f.png",
+          "remark": ""
+        },
+        {
+          "name": "USB-C to USB-C High-Speed Data Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/19c48b840c2a4e1502f1.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mavic 240W Power Adapter",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/698971770ac83763634b.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mavic Shoulder Bag",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/f9960e91cd1ad3e63a06.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mavic 4 Pro Parallel Charging Hub",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/d49ddb6390c01b4b130e.png",
+          "remark": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-mavic-4-pro-512gb-creator-combo-dji-rc-pro-2?set_region=GB&vid=189381",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Mavic 4 Pro 512GB Creator Combo (DJI RC Pro 2)",
+      "variantId": 189381,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-mavic-4-pro-512gb-creator-combo-dji-rc-pro-2?set_region=GB&vid=189381",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-mavic-4-pro-512gb-creator-combo-dji-rc-pro-2?set_region=GB&vid=189381",
+      "descriptionOriginal": "With 100MP Hasselblad main camera, large CMOS dual tele cameras, Infinity Gimbal, Mavic 4 Pro is set to transform how you create.",
+      "features": [
+        {
+          "image": "assets/official/24d7faf8645aee7e28ea.jpg",
+          "original": "Tri-Camera Imaging System, Master Every Angle  Excels from wide-angle to tele. Features Dual Native ISO Fusion, RAW stacking of up to 5 frames, Free Panoramas, and Subject Focusing across all lenses.",
+          "title": "Гурван камераар өөр өөр өнцөг",
+          "text": "Өргөн өнцгөөс телефото хүртэлх системээр нэг газраас төрөл бүрийн кадр бүтээнэ."
+        },
+        {
+          "image": "assets/official/7e5fb9ff82bc6dd06cd8.jpg",
+          "original": "100MP Hasselblad Camera: Epic Imagery  The 4/3 CMOS Hasselblad camera features 100MP photos,  6K/60fps HDR videos and 15.5 stops of dynamic range  [1]  that captures exquisite detail.",
+          "title": "100MP Hasselblad камер",
+          "text": "4/3 CMOS үндсэн камер нь 100MP зураг, 6K/60fps HDR бичлэгээр байгаль, хотын нарийн деталиудыг буулгана."
+        }
+      ],
+      "gallery": [
+        "assets/official/34d423209138afe90d31.jpg",
+        "assets/official/b46f533bc9cc16c3bf22.jpg",
+        "assets/official/7bca1fb2f9dca817c0f2.jpg",
+        "assets/official/3e642f6839d7e65c9d71.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Өргөн өнцгөөс телефото хүртэлх системээр нэг газраас төрөл бүрийн кадр бүтээнэ."
+    }
+  },
+  {
+    "id": 21,
+    "family": "air-3s",
+    "name": "DJI Air 3S",
+    "combo": "Fly More Combo · DJI RC 2",
+    "price": 5880000,
+    "category": "drone",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Air 3S",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/271f932bad7d63c3cb9c.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI RC 2 Remote Controller",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/2d5147c346aaaf8ccd8b.png",
+          "remark": ""
+        },
+        {
+          "name": "Intelligent Flight Battery",
+          "quantity": 3,
+          "unit": "ш",
+          "image": "assets/official/9311ac5d5e69148dcd88.png",
+          "remark": ""
+        },
+        {
+          "name": "Battery Charging Hub",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/c1a970eab4d3e525d4b7.png",
+          "remark": null
+        },
+        {
+          "name": "ND Filter Set (ND8/32/128)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/250c5e28e0490bf34564.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Shoulder Bag",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/934a404166ddfa91436c.png",
+          "remark": ""
+        },
+        {
+          "name": "Spare Propellers (Pair)",
+          "quantity": 3,
+          "unit": "ш",
+          "image": "assets/official/13542d15f16026a1b9f4.png",
+          "remark": ""
+        },
+        {
+          "name": "Type-C to Type-C PD Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/a806c114329d6a97c68a.png",
+          "remark": ""
+        },
+        {
+          "name": "Gimbal Protector",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/8ff2cfb9ac5faf5416e3.png",
+          "remark": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-air-3s-fly-more-combo-rc-2?set_region=GB&vid=173571",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Air 3S Fly More Combo (DJI RC 2)",
+      "variantId": 173571,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-air-3s-fly-more-combo-rc-2?set_region=GB&vid=173571",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-air-3s-fly-more-combo-rc-2?set_region=GB&vid=173571",
+      "descriptionOriginal": "DJI Air 3S is a dual camera drone designed for travel photography, featuring an enhanced 1-inch CMOS primary camera.",
+      "features": [
+        {
+          "image": "assets/official/13b335f651e60447d572.jpg",
+          "original": "1″ CMOS Primary Camera  14 stops of dynamic range,  [1]  3.2μm large pixel size,  [2]  24mm format equivalent, and 50MP resolution, capture vast landscapes day and night.",
+          "title": "1 инчийн үндсэн камер",
+          "text": "50MP үндсэн камераар өргөн уудам байгаль болон хотын дүр төрхийг өдөр, шөнө буулгана."
+        },
+        {
+          "image": "assets/official/c38f3e0e9cec6a0c6ac8.jpg",
+          "original": "70mm Medium Tele Camera  48MP 1/1.3\" CMOS sensor, matching the primary camera's video specs and color modes while offering 3x optical zoom for expressive portrait shots.",
+          "title": "70 мм-ийн дунд телефото камер",
+          "text": "48MP камераар 3× оптик томруулалт ашиглан алсын деталиуд болон хөргийн кадрыг ялгаруулна."
+        }
+      ],
+      "gallery": [
+        "assets/official/489a890167db7b87c112.jpg",
+        "assets/official/cf15febfe7347f0ab13d.jpg",
+        "assets/official/1afcf4be018a054788cd.jpg",
+        "assets/official/b972e4e0b3fb6995f011.jpg"
+      ],
+      "compatibility": "",
+      "intro": "50MP үндсэн камераар өргөн уудам байгаль болон хотын дүр төрхийг өдөр, шөнө буулгана."
+    }
+  },
+  {
+    "id": 22,
+    "family": "avata-2",
+    "name": "DJI Avata 2",
+    "combo": "Fly More Combo · Three Batteries",
+    "price": 3415000,
+    "category": "drone",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Avata 2",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/73e219a454a76f9621ec.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Goggles 3 Additional Forehead Pad",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/e07e05c1176421a83ca9.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Goggles 3 Foam Padding",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/dea304d9e864e79964fb.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Goggles 3",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/327e7d0ef309fac45f13.png",
+          "remark": null
+        },
+        {
+          "name": "DJI RC Motion 3",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/9065bd0fb3b977ae61f9.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Avata 2 Intelligent Flight Battery",
+          "quantity": 3,
+          "unit": "ш",
+          "image": "assets/official/bc85578ae94e01fa0f6a.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Avata 2 Two-Way Charging Hub",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/1f77efa17dfbf3f99d90.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Sling Bag",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/be8ce70b95d1433f2a63.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Avata 2 Propellers (Pair)",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/1ade0277a4575240f8a6.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Avata 2 Propeller Screw",
+          "quantity": 8,
+          "unit": "ш",
+          "image": "assets/official/32a4215f1f723de09bc7.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Avata 2 Gimbal Protector",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/f6ee4bc134f0fa3bd085.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Goggles 3 -2.0D Corrective Lenses (Pair)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/fc6e9b7917c03e8261b8.png",
+          "remark": ""
+        },
+        {
+          "name": "USB-C OTG Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/817c92af054480ceff7e.png",
+          "remark": ""
+        },
+        {
+          "name": "Type-C to Type-C PD Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/e9250bdc27869be53ba9.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI RC Motion 3 Lanyard",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/f4d36716e0c47494f75a.png",
+          "remark": ""
+        },
+        {
+          "name": "Screwdriver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/b79f9332f409389cb44c.png",
+          "remark": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-avata-2-three-batteries?set_region=GB&vid=164751",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Avata 2 Fly More Combo (Three Batteries)",
+      "variantId": 164751,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-avata-2-three-batteries?set_region=GB&vid=164751",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-avata-2-three-batteries?set_region=GB&vid=164751",
+      "descriptionOriginal": "Experience FPV flight with DJI Avata 2, the upgraded FPV drone featuring intuitive control and enhanced image quality.",
+      "features": [
+        {
+          "title": "Өргөн өнцгийн 4K бичлэг",
+          "text": "155° өргөн өнцөг, 4K/60fps HDR бичлэгээр нислэгийн хөдөлгөөн болон орчноо багтаан буулгана.",
+          "image": "assets/official/d2a6b4052d12f5985a3e.jpg",
+          "original": "<h4>Tight Shots in Super-Wide 4K</h4><p>Capture the thrill of flight with crisp 4K/60fps HDR video. <sup>[1]</sup> Enjoy a 155° ultra-wide-angle FOV that enhances low-altitude, high-speed flying.</p>"
+        },
+        {
+          "title": "1/1.3 инчийн мэдрэгч",
+          "text": "Шинэчилсэн мэдрэгч нь гэрэл багатай орчны дүрс, гэрэл сүүдрийн деталиудыг буулгахад тусална.",
+          "image": "assets/official/e8f24198696cc32e3232.jpg",
+          "original": "<h4>1/1.3-inch Image Sensor</h4><p>The upgraded 1/1.3-inch image sensor <sup>[2]</sup> expands the dynamic range, handling low-light more effectively to get great footage.</p>"
+        }
+      ],
+      "gallery": [
+        "assets/official/c98c7c58f079695e5c83.jpg",
+        "assets/official/e8a2edff1da1977c08fd.jpg",
+        "assets/official/2e2660421074fdf20bd4.jpg",
+        "assets/official/145a16715d96c277d479.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Авсаархан FPV дрон — нислэгийн өнцгөөс аялал, хөдөлгөөнөө 4K дүрсээр буулгана. Багцын нүдний шил, удирдлага болон батарейн бүрдлийг доороос харна уу."
+    }
+  },
+  {
+    "id": 23,
+    "family": "avata-2",
+    "name": "DJI Avata 2",
+    "combo": "Fly Smart Combo · Three Batteries",
+    "price": 2580000,
+    "category": "drone",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Avata 2",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/a6b8749978c0abf645ad.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI RC Motion 3 Lanyard",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/193ce83393f1e2c7dea0.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Goggles N3",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/64742dd06cc534690236.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Avata 2 Intelligent Flight Battery",
+          "quantity": 3,
+          "unit": "ш",
+          "image": "assets/official/033aaf7b08c13f23adef.png",
+          "remark": null
+        },
+        {
+          "name": "DJI RC Motion 3",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/82bfa5a4eb9d777e607a.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Avata 2 Two-Way Charging Hub",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/780f4eec35e9952bda2a.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Avata 2 Propellers (Pair)",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/c2f45ce09ca7085e94b9.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Avata 2 Propeller Screw",
+          "quantity": 8,
+          "unit": "ш",
+          "image": "assets/official/0eb8588fb40c1a00c18f.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Avata 2 Gimbal Protector",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/a3e1df0ebd75b4f3eac1.png",
+          "remark": ""
+        },
+        {
+          "name": "Type-C to Type-C PD Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/7d2538198cfdece340c6.png",
+          "remark": ""
+        },
+        {
+          "name": "Screwdriver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/e4887ec5079eb9397974.png",
+          "remark": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-avata-2-fly-smart-combo-three-battery?set_region=GB&vid=203601",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Avata 2 Fly Smart Combo (Three Batteries)",
+      "variantId": 203601,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-avata-2-fly-smart-combo-three-battery?set_region=GB&vid=203601",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-avata-2-fly-smart-combo-three-battery?set_region=GB&vid=203601",
+      "descriptionOriginal": "Includes Goggles N3, RC Motion 3, three Intelligent Flight Batteries, Two-Way Charging Hub, and more.",
+      "features": [
+        {
+          "title": "Өргөн өнцгийн 4K бичлэг",
+          "text": "155° өргөн өнцөг, 4K/60fps HDR бичлэгээр нислэгийн хөдөлгөөн болон орчноо багтаан буулгана.",
+          "image": "assets/official/d2a6b4052d12f5985a3e.jpg",
+          "original": "<h4>Tight Shots in Super-Wide 4K</h4><p>Capture the thrill of flight with crisp 4K/60fps HDR video. <sup>[1]</sup> Enjoy a 155° ultra-wide-angle FOV that enhances low-altitude, high-speed flying.</p>"
+        },
+        {
+          "title": "1/1.3 инчийн мэдрэгч",
+          "text": "Шинэчилсэн мэдрэгч нь гэрэл багатай орчны дүрс, гэрэл сүүдрийн деталиудыг буулгахад тусална.",
+          "image": "assets/official/e8f24198696cc32e3232.jpg",
+          "original": "<h4>1/1.3-inch Image Sensor</h4><p>The upgraded 1/1.3-inch image sensor <sup>[2]</sup> expands the dynamic range, handling low-light more effectively to get great footage.</p>"
+        }
+      ],
+      "gallery": [
+        "assets/official/c32dee96bd012d5bec82.jpg",
+        "assets/official/19c0b830489c4f57075a.jpg",
+        "assets/official/ee98332f7ac501ef0fba.jpg",
+        "assets/official/bf6e752fd351d6953ef0.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Авсаархан FPV дрон — нислэгийн өнцгөөс аялал, хөдөлгөөнөө 4K дүрсээр буулгана. Багцын нүдний шил, удирдлага болон батарейн бүрдлийг доороос харна уу."
+    }
+  },
+  {
+    "id": 24,
+    "family": "avata-360",
+    "name": "DJI Avata 360",
+    "combo": "Fly More Combo · DJI RC 2",
+    "price": 3280000,
+    "category": "drone",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Avata 360",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/cc92afaea2e36eb1bbdb.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI RC 2",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/13fb081da4c7881aae48.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Avata 360 Intelligent Flight Battery",
+          "quantity": 3,
+          "unit": "ш",
+          "image": "assets/official/51e9cb433e75fa6f19b6.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Avata 360 Charging Hub",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/02a5e62ad8f90f9ad6c7.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Avata 360 Sling Bag",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/1b43a828b4a9bc9f9bf2.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Avata 360 Gimbal Protector",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/09036c3cb1ef91188e52.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Avata 360 Spare Propellers (Pair)",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/c43a0740a36c8f73fc66.png",
+          "remark": ""
+        },
+        {
+          "name": "Screwdriver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/5aaba12da75f2ea7650a.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Avata 360 Foldable Landing Pad",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/6241bbb74327bac45b47.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Avata 360 Lens Cleaning Cloth",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/bc10e84029a33534d836.png",
+          "remark": ""
+        },
+        {
+          "name": "USB-C to USB-C Data Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/7c47aa716b2c48238cc6.png",
+          "remark": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-avata-360-fly-more-combo-dji-rc-2?set_region=GB&vid=215091",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Avata 360 Fly More Combo (DJI RC 2)",
+      "variantId": 215091,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-avata-360-fly-more-combo-dji-rc-2?set_region=GB&vid=215091",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-avata-360-fly-more-combo-dji-rc-2?set_region=GB&vid=215091",
+      "descriptionOriginal": "Includes DJI RC 2 remote controller with screen, Charging Hub, Sling Bag, three Intelligent Flight Batteries, and more.",
+      "features": [
+        {
+          "image": "assets/official/a8f4f47976f2378eb73d.jpg",
+          "original": "1-Inch Flagship Imaging  [1] , 8K/60fps HDR Video  [2]   1-inch-equivalent sensors  [1] , large 2.4 μm pixels, and high dynamic range deliver exquisite clarity. 8K/60fps HDR 360° video provides sufficient resolution for sharp cropped shots.",
+          "title": "8K/60fps HDR 360° бичлэг",
+          "text": "Бүх өнцгийг нэг нислэгээр бичээд, дараа нь кадраа сонгож өөр өөр дүрслэл бүтээнэ."
+        },
+        {
+          "image": "assets/official/646d3fe11a88e9c98a4e.jpg",
+          "original": "Powerful Video Transmission, Immersive Flight  DJI O4+ video transmission system features strong anti-interference capabilities, delivers high-definition, high-frame-rate transmission at 1080p/60fps, and supports a range of up to 20 km  [5] .",
+          "title": "DJI O4+ дүрс дамжуулалт",
+          "text": "Дэмжигдэх төхөөрөмжтэй 1080p/60fps дүрс дамжуулна. Дамжуулалтын чанар, зай нь орчны нөхцөлөөс хамаарна."
+        }
+      ],
+      "gallery": [
+        "assets/official/96c250b59b58bc554de1.jpg",
+        "assets/official/48c25d6b5e91df86f7c7.jpg",
+        "assets/official/febe78c8de673f85d520.jpg",
+        "assets/official/88cb2664ad544deb82fa.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Бүх өнцгийг нэг нислэгээр бичээд, дараа нь кадраа сонгож өөр өөр дүрслэл бүтээнэ."
+    }
+  },
+  {
+    "id": 25,
+    "family": "avata-360",
+    "name": "DJI Avata 360",
+    "combo": "Motion Fly More Combo · DJI Goggles N3",
+    "price": 3280000,
+    "category": "drone",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Avata 360",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/24e25ef75971b6e8d3a7.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI RC Motion 3",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/70444a37642dd14a4e80.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Goggles N3",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/90217926b960da633541.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Avata 360 Intelligent Flight Battery",
+          "quantity": 3,
+          "unit": "ш",
+          "image": "assets/official/4a486bd3f42141cd9f6a.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Avata 360 Charging Hub",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/ee39f5b65bc7b04bc89f.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Avata 360 Sling Bag",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/6239228f140aa468fed6.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Avata 360 Gimbal Protector",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/3d5294eb2d9efa46cd02.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Avata 360 Spare Propellers (Pair)",
+          "quantity": 2,
+          "unit": "ш",
+          "image": "assets/official/d6edacdee98431a5b2ec.png",
+          "remark": ""
+        },
+        {
+          "name": "Screwdriver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/52f7a577a3fcbceb6c5c.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Avata 360 Foldable Landing Pad",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/2346c00ba647f7964a46.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Avata 360 Lens Cleaning Cloth",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/dedd3999273903f2e19f.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI RC Motion 3 Lanyard",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/ed9d8afcd724c5d297bd.png",
+          "remark": null
+        },
+        {
+          "name": "USB-C to USB-C Data Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/46d0ced13e0044075066.png",
+          "remark": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-avata-360-motion-fly-more-combo?set_region=GB&vid=215181",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Avata 360 Motion Fly More Combo",
+      "variantId": 215181,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-avata-360-motion-fly-more-combo?set_region=GB&vid=215181",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-avata-360-motion-fly-more-combo?set_region=GB&vid=215181",
+      "descriptionOriginal": "Includes DJI Goggles N3, DJI RC Motion 3, Charging Hub, Sling Bag, three Intelligent Flight Batteries, and more.",
+      "features": [
+        {
+          "image": "assets/official/a8f4f47976f2378eb73d.jpg",
+          "original": "1-Inch Flagship Imaging  [1] , 8K/60fps HDR Video  [2]   1-inch-equivalent sensors  [1] , large 2.4 μm pixels, and high dynamic range deliver exquisite clarity. 8K/60fps HDR 360° video provides sufficient resolution for sharp cropped shots.",
+          "title": "8K/60fps HDR 360° бичлэг",
+          "text": "Бүх өнцгийг нэг нислэгээр бичээд, дараа нь кадраа сонгож өөр өөр дүрслэл бүтээнэ."
+        },
+        {
+          "image": "assets/official/646d3fe11a88e9c98a4e.jpg",
+          "original": "Powerful Video Transmission, Immersive Flight  DJI O4+ video transmission system features strong anti-interference capabilities, delivers high-definition, high-frame-rate transmission at 1080p/60fps, and supports a range of up to 20 km  [5] .",
+          "title": "DJI O4+ дүрс дамжуулалт",
+          "text": "Дэмжигдэх төхөөрөмжтэй 1080p/60fps дүрс дамжуулна. Дамжуулалтын чанар, зай нь орчны нөхцөлөөс хамаарна."
+        }
+      ],
+      "gallery": [
+        "assets/official/2b04649f4bbf430cfad4.jpg",
+        "assets/official/f916e767b9b0a810e8f6.jpg",
+        "assets/official/a807a930fbc413349cb2.jpg",
+        "assets/official/feb6a24e8b4c40bf2f71.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Бүх өнцгийг нэг нислэгээр бичээд, дараа нь кадраа сонгож өөр өөр дүрслэл бүтээнэ."
+    }
+  },
+  {
+    "id": 26,
+    "family": "mini-5-pro",
+    "name": "DJI Mini 5 Pro",
+    "combo": "Fly More Combo Plus · DJI RC 2",
+    "price": 4380000,
+    "category": "drone",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Mini 5 Pro",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/5886aacc44c4fb83a330.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI RC 2",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/a03a471fd2473fece30e.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mini 5 Pro ND Filter Set (ND8/32/128)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/5a5d60bcd91a0add0f22.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mini 5 Pro Intelligent Flight Battery Plus",
+          "quantity": 3,
+          "unit": "ш",
+          "image": "assets/official/757bf3e34426c70c3864.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mini 5 Pro Two-Way Charging Hub",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/f2b9fe9f836dfc01c276.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mini 5 Pro Storage Cover",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/447d4671bffe1168a7d6.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mini 5 Pro Spare Propeller (Pair)",
+          "quantity": 3,
+          "unit": "ш",
+          "image": "assets/official/7abab4e43ac171ec3d4d.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mini 5 Pro Shoulder Bag",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/5161b8f5d45528969558.png",
+          "remark": ""
+        },
+        {
+          "name": "USB-C to USB-C Data Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/4c5d0e86f316c20d8163.png",
+          "remark": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-mini-5-pro-fly-more-combo-plus-dji-rc2?set_region=GB&vid=199701",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Mini 5 Pro Fly More Combo Plus (DJI RC 2)",
+      "variantId": 199701,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-mini-5-pro-fly-more-combo-plus-dji-rc2?set_region=GB&vid=199701",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-mini-5-pro-fly-more-combo-plus-dji-rc2?set_region=GB&vid=199701",
+      "descriptionOriginal": "Includes DJI RC 2, three Intelligent Flight Battery Plus, each providing a 52-min max flight time, a charging hub, a shoulder bag, and other accessories.",
+      "features": [
+        {
+          "image": "assets/official/ee86158134937d323ad3.jpg",
+          "original": "1-Inch Large CMOS Camera  With a 50MP 1-inch CMOS sensor and f/1.8 aperture, Mini 5 Pro captures rich details and clean low-light shots. Compact in size, it delivers pro-level imaging.",
+          "title": "1 инчийн CMOS камер",
+          "text": "50MP мэдрэгч, f/1.8 өрц нь авсаархан биед өндөр нарийвчлалтай зураг, гэрэл багатай бичлэгийн боломжийг нэгтгэнэ."
+        },
+        {
+          "image": "assets/official/d6b9805704fb78342830.jpg",
+          "original": "Go Big with Mini  Mini 5 Pro features an ultra-light, palm-sized foldable design that slips easily into a backpack. It is C0-certified  [1] , enabling hassle-free flights across EU countries.",
+          "title": "Аялалд авч явахад авсаархан",
+          "text": "Эвхэгддэг хийц нь үүргэвчиндээ багтаан авч явахад тохиромжтой. Жин нь суурилуулсан батарей болон дагалдах зүйлсээс хамаарна."
+        }
+      ],
+      "gallery": [
+        "assets/official/7c81127cf201c4d0e360.jpg",
+        "assets/official/ce5acf5341977488bb53.jpg",
+        "assets/official/7d1e0bfe24be9a044479.jpg",
+        "assets/official/340831b71e79f7f65ba1.jpg"
+      ],
+      "compatibility": "",
+      "intro": "50MP мэдрэгч, f/1.8 өрц нь авсаархан биед өндөр нарийвчлалтай зураг, гэрэл багатай бичлэгийн боломжийг нэгтгэнэ."
+    }
+  },
+  {
+    "id": 27,
+    "family": "neo-2",
+    "name": "DJI Neo 2",
+    "combo": "Motion Fly More Combo",
+    "price": 2180000,
+    "category": "drone",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Neo 2 Aircraft",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/5d08d3b0d257e9036f82.png",
+          "remark": null
+        },
+        {
+          "name": "DJI RC Motion 3",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/81ca2e4d3a64da2d83a3.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Goggles N3",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/6af73b48fb95e355ecbb.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Neo 2 Intelligent Flight Battery",
+          "quantity": 3,
+          "unit": "ш",
+          "image": "assets/official/77e9d112b0cf3990ef21.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Neo 2 Two-Way Charging Hub",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/5394c2de16b99d8866c2.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Neo 2 Spare Propellers (Pair)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/59735bb72cbba3ea8a40.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Neo 2 Spare Propeller Screw",
+          "quantity": 4,
+          "unit": "ш",
+          "image": "assets/official/7638fe06bfe26fd8c606.png",
+          "remark": null
+        },
+        {
+          "name": "Screwdriver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/9a98ec4be8f4d5f809a8.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Neo 2 Propeller Guard (Pair)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/939d14fa78dcc367621d.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Neo 2 Digital Transceiver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/92c682bfcb7b213b59b5.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Neo 2 Gimbal Protector",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/2a3b6b7619e84278043d.png",
+          "remark": null
+        },
+        {
+          "name": "USB-C to USB-C Data Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/47efae6692276cfae299.png",
+          "remark": null
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-neo-2-motion-fly-more-combo?set_region=GB&vid=205521",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Neo 2 Motion Fly More Combo",
+      "variantId": 205521,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-neo-2-motion-fly-more-combo?set_region=GB&vid=205521",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-neo-2-motion-fly-more-combo?set_region=GB&vid=205521",
+      "descriptionOriginal": "Includes the drone, RC Motion 3, Goggles N3, Digital Transceiver, 3 batteries, a charging hub, and propeller guards for easy FPV flying.",
+      "features": [
+        {
+          "image": "assets/official/edbeb7e44e248dd6966e.jpg",
+          "original": "Master Flight With Ease  With Neo 2 pointed at you, press the side button for palm takeoff  [1] . Return-to-Palm  [2]  brings the drone safely to your palm.",
+          "title": "Алган дээрээс хөөргөх",
+          "text": "Тохирох горимд хажуугийн товчоор алган дээрээс хөөргөж, Return-to-Palm функцийг ашиглан буцаан буулгана."
+        },
+        {
+          "image": "assets/official/01d0a35717d0a050c798.jpg",
+          "original": "Faster, Smoother Tracking With ActiveTrack  [3]   Neo 2 ensures steadier tracking for runs and rides, along with beeping alerts for low battery and tracking issues. You can even pair with an Apple Watch for live view  [7]  and voice control  [8] .",
+          "title": "ActiveTrack дагалт",
+          "text": "Гүйлт, дугуйн аяллын хөдөлгөөнийг дагуулан бичих боломжтой. Батарей болон дагалтын асуудлыг дуут дохиогоор мэдээлнэ."
+        }
+      ],
+      "gallery": [
+        "assets/official/51303960fa2c50bfd1f9.jpg",
+        "assets/official/eacc9633497d6f52c9b0.jpg",
+        "assets/official/37849126faf2ad552c74.jpg",
+        "assets/official/56999f33cf2af01b4396.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Тохирох горимд хажуугийн товчоор алган дээрээс хөөргөж, Return-to-Palm функцийг ашиглан буцаан буулгана."
+    }
+  },
+  {
+    "id": 28,
+    "family": "neo-2",
+    "name": "DJI Neo 2",
+    "combo": "Fly More Combo",
+    "price": 1450000,
+    "category": "drone",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Neo 2 Aircraft",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/00622cacc45cf7edcda5.png",
+          "remark": null
+        },
+        {
+          "name": "DJI RC-N3 Remote Controller",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/889b40f8c5f715329124.png",
+          "remark": null
+        },
+        {
+          "name": "DJI RC-N Series RC Cable (USB-C Connector)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/482d5fc44e8fdc026459.png",
+          "remark": null
+        },
+        {
+          "name": "DJI RC-N Series RC Cable (Lightning Connector)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/0ca6d4316dd16dc3c7b4.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Neo 2 Intelligent Flight Battery",
+          "quantity": 3,
+          "unit": "ш",
+          "image": "assets/official/49f9cda047d9ae674eb0.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Neo 2 Two-Way Charging Hub",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/c3945ecfd238133b0025.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Neo 2 Spare Propellers (Pair)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/ca5e4e4dafe51ae76704.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Neo 2 Spare Propeller Screw",
+          "quantity": 4,
+          "unit": "ш",
+          "image": "assets/official/0461ebe1958e1d57fa69.png",
+          "remark": null
+        },
+        {
+          "name": "Screwdriver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/ee6fb79fdf2f8819f452.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Neo 2 Propeller Guard (Pair)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/f6c88f5b2f5a41b4bfcd.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Neo 2 Digital Transceiver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/043b5185ba688ba7beb9.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Neo 2 Gimbal Protector",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/3b1b920e219f41ba2ff2.png",
+          "remark": null
+        },
+        {
+          "name": "USB-C to USB-C Data Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/79bb64c6660460127257.png",
+          "remark": null
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-neo-2-fly-more-combo?set_region=GB&vid=205221",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Neo 2 Fly More Combo",
+      "variantId": 205221,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-neo-2-fly-more-combo?set_region=GB&vid=205221",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-neo-2-fly-more-combo?set_region=GB&vid=205221",
+      "descriptionOriginal": "Includes the drone, RC-N3, Digital Transceiver, 3 batteries, a charging hub, and propeller guards for live video and responsive control.",
+      "features": [
+        {
+          "image": "assets/official/edbeb7e44e248dd6966e.jpg",
+          "original": "Master Flight With Ease  With Neo 2 pointed at you, press the side button for palm takeoff  [1] . Return-to-Palm  [2]  brings the drone safely to your palm.",
+          "title": "Алган дээрээс хөөргөх",
+          "text": "Тохирох горимд хажуугийн товчоор алган дээрээс хөөргөж, Return-to-Palm функцийг ашиглан буцаан буулгана."
+        },
+        {
+          "image": "assets/official/01d0a35717d0a050c798.jpg",
+          "original": "Faster, Smoother Tracking With ActiveTrack  [3]   Neo 2 ensures steadier tracking for runs and rides, along with beeping alerts for low battery and tracking issues. You can even pair with an Apple Watch for live view  [7]  and voice control  [8] .",
+          "title": "ActiveTrack дагалт",
+          "text": "Гүйлт, дугуйн аяллын хөдөлгөөнийг дагуулан бичих боломжтой. Батарей болон дагалтын асуудлыг дуут дохиогоор мэдээлнэ."
+        }
+      ],
+      "gallery": [
+        "assets/official/2f2c4f83bc5c3ffc0bcb.jpg",
+        "assets/official/d726b341a12fc779eedb.jpg",
+        "assets/official/26082ba91f026aa0aedd.jpg",
+        "assets/official/f0593ed8e6d8f382308d.jpg"
+      ],
+      "compatibility": "",
+      "intro": "Тохирох горимд хажуугийн товчоор алган дээрээс хөөргөж, Return-to-Palm функцийг ашиглан буцаан буулгана."
+    }
+  },
+  {
+    "id": 29,
+    "family": "lito-x1",
+    "name": "DJI Lito X1",
+    "combo": "Fly More Combo · DJI RC 2",
+    "price": 2400000,
+    "category": "drone",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Lito X1",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/46921758f7bdde061f9b.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI RC 2",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/10ccd329f80cae395f11.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Lito X1 Gimbal Protector",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/9ab386410d6c90eb6fb0.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Lito X1 Shoulder Bag",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/f191e7eb1324e3540766.png",
+          "remark": ""
+        },
+        {
+          "name": "Screwdriver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/48c9c9bce264e77ec342.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Mini 3/Lito Series Spare Propellers (Pair)",
+          "quantity": 3,
+          "unit": "ш",
+          "image": "assets/official/8648d842b798bfbeb565.png",
+          "remark": null
+        },
+        {
+          "name": "DJI Lito X1 Charging Hub",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/5042f35e8aeb3479d4ee.png",
+          "remark": ""
+        },
+        {
+          "name": "DJI Lito X1 Intelligent Flight Battery",
+          "quantity": 3,
+          "unit": "ш",
+          "image": "assets/official/19aca6e35f49105649b2.png",
+          "remark": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-lito-x1-fly-more-combo-dji-rc-2?set_region=GB&vid=221302",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Lito X1 Fly More Combo (DJI RC 2)",
+      "variantId": 221302,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-lito-x1-fly-more-combo-dji-rc-2?set_region=GB&vid=221302",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-lito-x1-fly-more-combo-dji-rc-2?set_region=GB&vid=221302",
+      "descriptionOriginal": "Includes DJI RC 2 with a built-in screen, 3 Intelligent Flight Batteries, a charging hub, a shoulder bag, and more.",
+      "features": [
+        {
+          "image": "assets/official/c362f892fa5962d762e9.jpg",
+          "original": "Stunning Visuals in Every Frame  With a 1/1.3-inch CMOS sensor and f/1.7 aperture, Lito X1 captures rich daytime details and clean nightscapes.",
+          "title": "1/1.3 инчийн мэдрэгч",
+          "text": "f/1.7 өрцтэй камераар өдрийн деталиуд болон шөнийн орчныг буулгана."
+        },
+        {
+          "image": "assets/official/469948854a80618bf99e.jpg",
+          "original": "Pack Light and Fly With Ease  Folding to palm size, Lito X1 easily fits in your backpack. At under 249 g, it requires no training or exams in most countries and regions  [3] .",
+          "title": "Эвхээд авч яваарай",
+          "text": "Алганд багтах эвхэгддэг хийц нь аяллын цүнхэнд авч явахад хялбар."
+        }
+      ],
+      "gallery": [
+        "assets/official/d9724bd09d3248c2e334.jpg",
+        "assets/official/9b024db1446e6ca532fc.jpg",
+        "assets/official/b8152fa694924e80fd1a.jpg",
+        "assets/official/00e4ca91562781bec4ba.jpg"
+      ],
+      "compatibility": "",
+      "intro": "f/1.7 өрцтэй камераар өдрийн деталиуд болон шөнийн орчныг буулгана."
+    }
+  },
+  {
+    "id": 30,
+    "family": "fpv-remote-controller-3",
+    "name": "DJI FPV Remote Controller 3",
+    "combo": "Удирдлага",
+    "price": 603000,
+    "category": "accessory",
+    "box": {
+      "items": [
+        {
+          "name": "DJI FPV Remote Controller 3",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/c2efaaccbd56d9e94f9f.png"
+        },
+        {
+          "name": "DJI FPV Remote Controller 3 Control Sticks (Pair)",
+          "quantity": 1,
+          "unit": "хос",
+          "image": ""
+        },
+        {
+          "name": "L-shaped Screwdriver",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-fpv-remote-controller-3?set_region=GB&vid=164841",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI FPV Remote Controller 3",
+      "variantId": 164841,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-fpv-remote-controller-3?set_region=GB&vid=164841",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-fpv-remote-controller-3?set_region=GB&vid=164841",
+      "descriptionOriginal": "Supports Manual mode, suited for advanced users to practice and master more sophisticated skills.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "DJI Avata 360     DJI Neo 2  DJI Avata 2  DJI Neo  DJI O4 Wide Air Unit   DJI O4 Air Unit Pro  DJI O4 Air Unit  DJI O3 Air Unit",
+      "intro": "Normal, Sport болон туршлагатай хэрэглэгчдэд зориулсан Manual горимтой FPV удирдлага. Төхөөрөмжийн нийцлийг доорх албан ёсны жагсаалтаас шалгаарай."
+    }
+  },
+  {
+    "id": 31,
+    "family": "goggles-3",
+    "name": "DJI Goggles 3",
+    "combo": "FPV нүдний шил",
+    "price": 2080000,
+    "category": "accessory",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Goggles 3",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/8a9f0745484ed18978e0.png"
+        },
+        {
+          "name": "DJI Goggles 3 -2.0D Corrective Lenses (Pair)",
+          "quantity": 1,
+          "unit": "хос",
+          "image": "assets/official/6dab5736afd3607f1eb1.png"
+        },
+        {
+          "name": "USB-C OTG Cable",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/72147666eee8c97c7893.png"
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-goggles-3?set_region=GB&vid=164811",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Goggles 3",
+      "variantId": 164811,
+      "note": ""
+    },
+    "officialUrl": "https://store.dji.com/uk/product/dji-goggles-3?set_region=GB&vid=164811",
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-goggles-3?set_region=GB&vid=164811",
+      "descriptionOriginal": "Experience immersive motion control with DJI RC Motion 3,‌ or pair with the RC-N2 or RC 2 controllers to enjoy FPV flying.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "DJI Avata 360  DJI Neo 2  DJI Avata 2  DJI Mini 4 Pro  DJI Air 3  DJI Neo  DJI O4 Wide Air Unit  DJI O4 Air Unit Pro  DJI O4 Air Unit  DJI O3 Air Unit",
+      "intro": "Тохирох DJI дрон, удирдлагатай хослуулан нислэгийн дүрсийг нүдний шилээр харах боломжтой. Real View PiP нь шилийг тайлалгүй орчноо харахад тусална."
+    }
+  },
+  {
+    "id": 32,
+    "family": "osmo-hanging-neck-mount-max",
+    "name": "Osmo Hanging Neck Mount Max",
+    "combo": "Хүзүүний бэхэлгээ",
+    "price": 83000,
+    "category": "accessory",
+    "image": "assets/accessory-1.png",
+    "officialUrl": "https://store.dji.com/uk/product/osmo-hanging-neck-mount-max?set_region=GB&vid=194391",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Hanging Neck Mount Max",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/38a3e2e2544a996d26aa.png"
+        },
+        {
+          "name": "Chest Strap",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "Osmo Locking Screw",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/431d87d25c688d116faf.png"
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-hanging-neck-mount-max?set_region=GB&vid=194391",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Hanging Neck Mount Max",
+      "variantId": 194391,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-hanging-neck-mount-max?set_region=GB&vid=194391",
+      "descriptionOriginal": "Made of unique silica gel, this larger, strap-secured design offers comfort, free reshaping, and stable FPV shooting.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "Osmo 360 II*  Osmo Nano*  Osmo 360**  Osmo Action 6  Osmo Action 5 Pro  Osmo Action 4  Osmo Action 3  Osmo Action 2  Osmo Action   * Requires Osmo Dual-Direction Quick-Release Adapter Mount, which is sold separately.  ** Requires Osmo Action Quick-Release Adapter Mount, which is sold separately.",
+      "intro": "Хүзүүндээ зүүн, өөрийн харах өнцгөөс бичлэг хийх бэхэлгээ. Уян хийц, нэмэлт оосор нь байрлалыг тогтвортой байлгахад тусална."
+    }
+  },
+  {
+    "id": 33,
+    "family": "osmo-helmet-chin-mount-clip",
+    "name": "Osmo Helmet Chin Mount Clip",
+    "combo": "Дуулганы эрүүний бэхэлгээ",
+    "price": 78000,
+    "category": "accessory",
+    "image": "assets/accessory-2.png",
+    "officialUrl": "https://store.dji.com/uk/product/osmo-helmet-chin-mount-clip?set_region=GB&vid=170421",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Helmet Chin Mount Clip",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/49776238b656d8531de8.png"
+        },
+        {
+          "name": "Osmo Locking Screw",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/431d87d25c688d116faf.png"
+        },
+        {
+          "name": "DJI Wrist Strap",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/6d37cb27bc1988cda060.png"
+        },
+        {
+          "name": "Osmo Action Anti-Scratch Pad",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-helmet-chin-mount-clip?set_region=GB&vid=170421",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Helmet Chin Mount Clip",
+      "variantId": 170421,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-helmet-chin-mount-clip?set_region=GB&vid=170421",
+      "descriptionOriginal": "Mounts your camera to the chin of your helmet with adjustable tilt angles.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "Osmo 360 II*  Osmo Nano*  Osmo 360**  Osmo Action 6  Osmo Action 5 Pro  Osmo Action 4  Osmo Action 3  Osmo Action 2  Osmo Action   * Requires Osmo Dual-Direction Quick-Release Adapter Mount, which is sold separately.  ** Requires Osmo Action Quick-Release Adapter Mount, which is sold separately.",
+      "intro": "Бүтэн нүүртэй дуулганы эрүүний хэсэгт камер бэхэлнэ. Налалтын өнцгийг тохируулж болно; суурилуулахын өмнө дуулгандаа тохирох эсэхийг шалгаарай."
+    }
+  },
+  {
+    "id": 34,
+    "family": "osmo-action-chest-strap-mount",
+    "name": "Osmo Action Chest Strap Mount",
+    "combo": "Цээжний бэхэлгээ",
+    "price": 138000,
+    "category": "accessory",
+    "image": "assets/accessory-3.png",
+    "officialUrl": "https://store.dji.com/uk/product/osmo-action-chest-strap-mount?set_region=GB&vid=120741",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Action Chest Strap Mount",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/0c1badbcc76ab0eb3b78.png"
+        },
+        {
+          "name": "Osmo Locking Screw",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/431d87d25c688d116faf.png"
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-action-chest-strap-mount?set_region=GB&vid=120741",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Action Chest Strap Mount",
+      "variantId": 120741,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-action-chest-strap-mount?set_region=GB&vid=120741",
+      "descriptionOriginal": "Creates an intensely immersive first-person view. Comfortable to wear, with an adjustable camera tilt angle.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "Osmo Nano  Osmo 360*  Osmo Action 6  Osmo Action 5 Pro   Osmo Action 4   Osmo Action 3   Osmo Action 2  Osmo Action   * Osmo Action Quick-Release Adapter Mount (sold separately) is required.",
+      "intro": "Цээжиндээ зүүж, гар чөлөөтэйгээр өөрийн харах өнцгөөс бичлэг хийнэ. Камерын налалтыг тохируулж болно."
+    }
+  },
+  {
+    "id": 35,
+    "family": "osmo-action-suction-cup-mount",
+    "name": "Osmo Action Suction Cup Mount",
+    "combo": "Соруултай бэхэлгээ",
+    "price": 137000,
+    "category": "accessory",
+    "image": "assets/accessory-4.png",
+    "officialUrl": "https://store.dji.com/uk/product/osmo-action-suction-cup-mount?set_region=GB&vid=120831",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Action Suction Cup Mount",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/5e8d82d215699e062180.png"
+        },
+        {
+          "name": "Osmo Locking Screw",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/431d87d25c688d116faf.png"
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-action-suction-cup-mount?set_region=GB&vid=120831",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Action Suction Cup Mount",
+      "variantId": 120831,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-action-suction-cup-mount?set_region=GB&vid=120831",
+      "descriptionOriginal": "Adopts the adjustable double ball-joint design and supports 360° sideways rotation. It features robust suction force that supports cycling scenarios, and does not damage or affect the attached surface.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "Osmo 360 II*  Osmo Nano*  Osmo 360**  Osmo Action 6  Osmo Action 5 Pro  Osmo Action 4  Osmo Action 3  Osmo Action 2  Osmo Action   * Requires Osmo Dual-Direction Quick-Release Adapter Mount, which is sold separately.  ** Requires Osmo Action Quick-Release Adapter Mount, which is sold separately.",
+      "intro": "Гөлгөр, тэгш, нүх сүвгүй гадаргууд тогтоох соруултай бэхэлгээ. Хос бөмбөлгөн холбоосоор өнцгийг тохируулна. Ашиглалтын нөхцөлийг DJI-ийн заавраас шалгаарай."
+    }
+  },
+  {
+    "id": 36,
+    "family": "osmo-motorcycle-heavy-duty-mount",
+    "name": "Osmo Motorcycle Heavy-Duty Mount",
+    "combo": "Мотоциклийн бэхэлгээ",
+    "price": 165000,
+    "category": "accessory",
+    "image": "assets/accessory-5.png",
+    "officialUrl": "https://store.dji.com/uk/product/osmo-motorcycle-heavy-duty-mount?set_region=GB&vid=194481",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Motorcycle Heavy-Duty Mount",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/a388edbf59b5dfb90c1b.png"
+        },
+        {
+          "name": "Rubber Spacers",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "Hex Key",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-motorcycle-heavy-duty-mount?set_region=GB&vid=194481",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Motorcycle Heavy-Duty Mount",
+      "variantId": 194481,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-motorcycle-heavy-duty-mount?set_region=GB&vid=194481",
+      "descriptionOriginal": "Full-metal mount ensures a secure hold even in intense vibrations, with quick angle adjustments for flexible, dynamic shooting.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "Osmo 360 II   Osmo Nano (requires Osmo Nano Dual-Direction Magnetic Ball-Joint Adapter Mount, which is sold separately)  Osmo 360",
+      "intro": "Бүтэн металл хийцтэй, өнцгийг хурдан тохируулах мотоциклийн бэхэлгээ. Гуравдагч өнцгийн бичлэгт DJI-ийн заасан нэмэлт хавчаар, савааг хамт ашиглана."
+    }
+  },
+  {
+    "id": 37,
+    "family": "osmo-backpack-strap-mount",
+    "name": "Osmo Backpack Strap Mount",
+    "combo": "Үүргэвчний оосрын бэхэлгээ",
+    "price": 59000,
+    "category": "accessory",
+    "image": "assets/accessory-6.png",
+    "officialUrl": "https://store.dji.com/uk/product/osmo-backpack-strap-mount?set_region=GB&vid=138081",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Backpack Strap Mount",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/3ac5398cc0a52e9c8786.png"
+        },
+        {
+          "name": "Osmo Locking Screw",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/431d87d25c688d116faf.png"
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-backpack-strap-mount?set_region=GB&vid=138081",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Backpack Strap Mount",
+      "variantId": 138081,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-backpack-strap-mount?set_region=GB&vid=138081",
+      "descriptionOriginal": "Easily attach to your backpack for recreational activities like hiking, making POV shooting effortless.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "Osmo 360 II*  Osmo Nano*  Osmo 360**  Osmo Action 6  Osmo Action 5 Pro  Osmo Action 4  Osmo Action 3  Osmo Action 2  Osmo Action   * Requires Osmo Dual-Direction Quick-Release Adapter Mount, which is sold separately.  ** Requires Osmo Action Quick-Release Adapter Mount, which is sold separately.",
+      "intro": "Үүргэвчний оосорт бэхэлж, алхалт болон аяллаа гар чөлөөтэй бичихэд тохиромжтой."
+    }
+  },
+  {
+    "id": 38,
+    "family": "osmo-dual-direction-quick-release-adapter-mount",
+    "name": "Osmo Dual-Direction Quick-Release Adapter Mount",
+    "combo": "Хоёр чиглэлийн хурдан салдаг адаптер",
+    "price": 65000,
+    "category": "accessory",
+    "image": "assets/accessory-7.png",
+    "officialUrl": "https://store.dji.com/uk/product/osmo-dual-direction-quick-release-adapter-mount?set_region=GB&vid=203391",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Dual-Direction Quick-Release Adapter Mount",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/73068bbf6476103aca7c.png"
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-dual-direction-quick-release-adapter-mount?set_region=GB&vid=203391",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Dual-Direction Quick-Release Adapter Mount",
+      "variantId": 203391,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-dual-direction-quick-release-adapter-mount?set_region=GB&vid=203391",
+      "descriptionOriginal": "Dual-direction quick-release design lets you mount the camera quickly and securely.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "Osmo 360 II  Osmo Action 6  Osmo Nano",
+      "intro": "Хоёр чиглэлд хурдан холбож, салгах хийцтэй адаптер. Камераа тохирох бэхэлгээнд хурдан тогтооно."
+    }
+  },
+  {
+    "id": 39,
+    "family": "osmo-action-dual-direction-mini-handlebar-mount",
+    "name": "Osmo Action Dual-Direction Mini Handlebar Mount",
+    "combo": "Жолооны бариулын жижиг бэхэлгээ",
+    "price": 90000,
+    "category": "accessory",
+    "image": "assets/accessory-8.png",
+    "officialUrl": "https://store.dji.com/uk/product/osmo-action-dual-direction-mini-handlebar-mount?set_region=GB&vid=203481",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Action Dual-Direction Mini Handlebar Mount",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/cba97891eae9cd1d9200.png"
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-action-dual-direction-mini-handlebar-mount?set_region=GB&vid=203481",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Action Dual-Direction Mini Handlebar Mount",
+      "variantId": 203481,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-action-dual-direction-mini-handlebar-mount?set_region=GB&vid=203481",
+      "descriptionOriginal": "Attach the camera to a handlebar with the ball-joint and Dual-Direction Quick-Release Adapter for easy mounting and angle adjustment.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "Osmo 360 II  Osmo Action 6  Osmo Nano",
+      "intro": "Жолооны бариулд камер бэхлэх зориулалттай. Бөмбөлгөн холбоос болон хурдан салдаг адаптераар кадрын өнцгийг тохируулна."
+    }
+  },
+  {
+    "id": 40,
+    "family": "osmo-action-bike-seat-rail-mount",
+    "name": "Osmo Action Bike Seat Rail Mount",
+    "combo": "Дугуйн суудлын бэхэлгээ",
+    "price": 58000,
+    "category": "accessory",
+    "image": "assets/accessory-9.png",
+    "officialUrl": "https://store.dji.com/uk/product/osmo-action-bike-seat-rail-mount?set_region=GB&vid=138171",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Action Bike Seat Rail Mount",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/960ff3c270a810f3e3b4.png"
+        },
+        {
+          "name": "Osmo Locking Screw",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/431d87d25c688d116faf.png"
+        },
+        {
+          "name": "Hex Key",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-action-bike-seat-rail-mount?set_region=GB&vid=138171",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Action Bike Seat Rail Mount",
+      "variantId": 138171,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-action-bike-seat-rail-mount?set_region=GB&vid=138171",
+      "descriptionOriginal": "Mounts easily to the bottom of the bike seat. Record your cycling trips easily.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "Osmo 360 II*  Osmo Nano*  Osmo 360**  Osmo Action 6  Osmo Action 5 Pro  Osmo Action 4  Osmo Action 3  Osmo Action 2  Osmo Action   * Requires Osmo Dual-Direction Quick-Release Adapter Mount, which is sold separately.  ** Requires Osmo Action Quick-Release Adapter Mount, which is sold separately.",
+      "intro": "Дугуйн суудлын доод төмөрт суурилуулах хөнгөн цагаан бэхэлгээ. Арын орчны дүрс болон хамт яваа хүмүүсээ бичихэд ашиглана."
+    }
+  },
+  {
+    "id": 41,
+    "family": "osmo-third-person-helmet-mount-kit",
+    "name": "Osmo Third-Person Helmet Mount Kit",
+    "combo": "Дуулганы бэхэлгээний багц",
+    "price": 122000,
+    "category": "accessory",
+    "image": "assets/accessory-10.png",
+    "officialUrl": "https://store.dji.com/uk/product/osmo-third-person-helmet-mount-kit?set_region=GB&vid=194361",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Curved Adhesive Base Max",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "28 cm Carbon Fiber Straight Rod",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "1/4\" Thread to Dual Prong Adapter",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "Osmo Action Quick-Release Adapter Mount",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "Osmo Locking Screw",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/431d87d25c688d116faf.png"
+        },
+        {
+          "name": "Screw Locking Wrench",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "Hex Key",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-third-person-helmet-mount-kit?set_region=GB&vid=194361",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Third-Person Helmet Mount Kit",
+      "variantId": 194361,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-third-person-helmet-mount-kit?set_region=GB&vid=194361",
+      "descriptionOriginal": "Curved base fits helmets securely and sticks firmly. Paired with a carbon fiber rod, it enables unique third-person tracking shots.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "Osmo 360",
+      "intro": "Дуулганы муруй гадаргууд тогтоох суурь, карбон саваагаар өөрийгөө гаднаас дагуулан харуулах өнцөг үүсгэнэ. Наалт тогтоох хугацаа, гадаргуугийн зааврыг мөрдөөрэй."
+    }
+  },
+  {
+    "id": 42,
+    "family": "osmo-action-3-adhesive-base-kit",
+    "name": "Osmo Action Adhesive Base Kit",
+    "combo": "Наадаг суурийн багц",
+    "price": 47000,
+    "category": "accessory",
+    "image": "assets/accessory-11.png",
+    "officialUrl": "https://store.dji.com/uk/product/osmo-action-3-adhesive-base-kit?set_region=GB&vid=120591",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Action Quick-Release Adapter Mount",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "Osmo Locking Screw",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/431d87d25c688d116faf.png"
+        },
+        {
+          "name": "Osmo Flat Adhesive Base",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-action-3-adhesive-base-kit?set_region=GB&vid=120591",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Action Adhesive Base Kit",
+      "variantId": 120591,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-action-3-adhesive-base-kit?set_region=GB&vid=120591",
+      "descriptionOriginal": "Features effectively enhanced impact resistance and stronger connective force, making it suitable for a wide range of high-intensity scenarios.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "Osmo Nano (requires Osmo Dual-Direction Quick-Release Adapter Mount, which is sold separately)  Osmo 360  Osmo Action 5 Pro  Osmo Action 4  Osmo Action 3",
+      "intro": "Хурдан салдаг адаптер, түгжих эрэг, хавтгай наадаг суурийн багц. Тэгш, цэвэр гадаргуутай спортын хэрэгсэлд суурилуулахад зориулагдсан."
+    }
+  },
+  {
+    "id": 43,
+    "family": "osmo-mini-tripod",
+    "name": "Osmo Mini Tripod",
+    "combo": "Жижиг хөл",
+    "price": 80000,
+    "category": "accessory",
+    "image": "assets/accessory-12.png",
+    "officialUrl": "https://store.dji.com/uk/product/osmo-mini-tripod?set_region=GB&vid=153411",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Mini Tripod",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/5849f6ad76aa705db259.png"
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-mini-tripod?set_region=GB&vid=153411",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Mini Tripod",
+      "variantId": 153411,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-mini-tripod?set_region=GB&vid=153411",
+      "descriptionOriginal": "The Mini Tripod is equipped with a 1/4″-20 screw for expansion. It is compact, portable, and convenient to fold back.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "Osmo Pocket 4P  Osmo Pocket 4  Osmo Pocket 3",
+      "intro": "1/4″-20 эрэгтэй, эвхэгддэг жижиг хөл. Авсаархан хийц, гулсахаас хамгаалсан гадаргуутай."
+    }
+  },
+  {
+    "id": 44,
+    "family": "osmo-1m-high-strength-carbon-fiber-invisible-selfie-stick",
+    "name": "Osmo 1m High-Strength Carbon Fiber Invisible Selfie Stick",
+    "combo": "1 м карбон селфи саваа",
+    "price": 190000,
+    "category": "accessory",
+    "image": "assets/accessory-13.png",
+    "officialUrl": "https://store.dji.com/uk/product/osmo-1m-high-strength-carbon-fiber-invisible-selfie-stick?set_region=GB&vid=194301",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo 1m High-Strength Carbon Fiber Invisible Selfie Stick",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/a2971eedbe597ae0c361.png"
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-1m-high-strength-carbon-fiber-invisible-selfie-stick?set_region=GB&vid=194301",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo 1m High-Strength Carbon Fiber Invisible Selfie Stick",
+      "variantId": 194301,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-1m-high-strength-carbon-fiber-invisible-selfie-stick?set_region=GB&vid=194301",
+      "descriptionOriginal": "With Osmo 360 series cameras, the selfie stick vanishes for dramatic third-person shots. High-strength carbon fiber makes it lightweight, durable, and action-ready.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "Osmo 360 II  Osmo 360  Osmo Nano*  Osmo Action 6*   * Osmo Nano Dual-Direction Magnetic Ball-Joint Adapter Mount (sold separately) is required.",
+      "intro": "1 метр хүртэл сунгах карбон селфи саваа. Osmo 360 цувралтай ашиглахад савааг дүрснээс арилгах боломжтой."
+    }
+  },
+  {
+    "id": 45,
+    "family": "osmo-action-gps-bluetooth-remote-controller",
+    "name": "Osmo Action GPS Bluetooth Remote Controller",
+    "combo": "GPS Bluetooth удирдлага",
+    "price": 250000,
+    "category": "accessory",
+    "image": "assets/accessory-14.png",
+    "officialUrl": "https://store.dji.com/uk/product/osmo-action-gps-bluetooth-remote-controller?set_region=GB&vid=144561",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Action GPS Bluetooth Remote Controller",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/a759df6f80e79a3c81c9.png"
+        },
+        {
+          "name": "Osmo Action GPS Bluetooth Remote Controller Wrist Strap (Long)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "Osmo Action GPS Bluetooth Remote Controller Wrist Strap (Short)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-action-gps-bluetooth-remote-controller?set_region=GB&vid=144561",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Action GPS Bluetooth Remote Controller",
+      "variantId": 144561,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-action-gps-bluetooth-remote-controller?set_region=GB&vid=144561",
+      "descriptionOriginal": "Wear it on your wrist or mount it to the handlebar to remotely  start recording. Record data with the built-in GPS and integrate the data into your video in the DJI Mimo app to make your videos pop.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "Osmo 360  Osmo Action 6  Osmo Action 5 Pro  Osmo Action 4",
+      "intro": "Бугуйндаа зүүх эсвэл бариулд тогтоох Bluetooth удирдлага. GPS өгөгдлийг DJI Mimo ашиглан бичлэг дээрээ харуулж болно."
+    }
+  },
+  {
+    "id": 46,
+    "family": "osmo-pocket-4-battery-handle",
+    "name": "Osmo Pocket 4 Battery Handle",
+    "combo": "Батарейтай бариул",
+    "price": 280000,
+    "category": "accessory",
+    "image": "assets/accessory-15.png",
+    "officialUrl": "https://store.dji.com/uk/product/osmo-pocket-4-battery-handle?set_region=GB&vid=218511",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Pocket 4 Battery Handle",
+          "quantity": 1,
+          "unit": "ш",
+          "image": "assets/official/11e54bc07c98fdb5b799.png"
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-pocket-4-battery-handle?set_region=GB&vid=218511",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Pocket 4 Battery Handle",
+      "variantId": 218511,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-pocket-4-battery-handle?set_region=GB&vid=218511",
+      "descriptionOriginal": "A fully charged Battery Handle provides an additional 150 minutes* of operating time.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "Osmo Pocket 4P  Osmo Pocket 4  Osmo Pocket 3",
+      "intro": "1080mAh батарейтай бариул нь Pocket 4/4P-ийн ажиллах хугацааг нэмэгдүүлнэ. USB-C порт болон доод талын 1/4″ эрэгтэй холболттой."
+    }
+  },
+  {
+    "id": 47,
+    "family": "osmo-pocket-4p-nd-filter-set",
+    "name": "Osmo Pocket 4P ND Filter Set",
+    "combo": "ND фильтрийн багц",
+    "price": 174000,
+    "category": "accessory",
+    "image": "assets/accessory-16.png",
+    "officialUrl": "https://store.dji.com/uk/product/osmo-pocket-4p-nd-filter-set?set_region=GB&vid=240771",
+    "box": {
+      "items": [
+        {
+          "name": "Osmo Pocket 4P ND16 Filter",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "Osmo Pocket 4P ND64 Filter",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "Osmo Pocket 4P ND256 Filter",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "Osmo Pocket 4P ND Filter Case",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-pocket-4p-nd-filter-set?set_region=GB&vid=240771",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Pocket 4P ND Filter Set (Black)",
+      "variantId": 240771,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-pocket-4p-nd-filter-set?set_region=GB&vid=240771",
+      "descriptionOriginal": "The ND Filter Set includes ND16, ND64, and ND256 filters to adapt to different lighting conditions.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "Osmo Pocket 4P",
+      "intro": "Pocket 4P-ийн хос линзэнд зориулсан ND16, ND64, ND256 фильтр болон хадгалах гэрийн багц. Гэрлийн хэмжээг нөхцөлдөө тааруулж бууруулна."
+    }
+  },
+  {
+    "id": 48,
+    "family": "osmo-action-6-nd-filter-set",
+    "name": "Osmo Action 6 ND Filter Set",
+    "combo": "ND фильтрийн багц",
+    "price": 140000,
+    "category": "accessory",
+    "image": "assets/accessory-17.png",
+    "officialUrl": "https://store.dji.com/uk/product/osmo-action-6-nd-filter-set?set_region=GB&vid=207831",
+    "box": {
+      "items": [
+        {
+          "name": "ND8 Filter",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "ND16 Filter",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "ND32 Filter",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "Osmo Action 6 ND Filter Case",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/osmo-action-6-nd-filter-set?set_region=GB&vid=207831",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "Osmo Action 6 ND Filter Set",
+      "variantId": 207831,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/uk/product/osmo-action-6-nd-filter-set?set_region=GB&vid=207831",
+      "descriptionOriginal": "Ideal for sports photography in bright environments such as snowy slopes.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "Osmo Action 6",
+      "intro": "Гэрэл ихтэй, цастай орчинд ашиглах ND8, ND16, ND32 фильтр болон гэрийн багц. Osmo Action 6-д зориулсан."
+    }
+  },
+  {
+    "id": 49,
+    "family": "dji-mic-mini-2s-multi-color-magnetic-front-cover-set",
+    "name": "DJI Mic Mini 2S Multi-Color Magnetic Front Cover Set",
+    "combo": "Олон өнгийн соронзон нүүрэвчийн багц",
+    "price": 58000,
+    "category": "accessory",
+    "image": "assets/accessory-18.png",
+    "officialUrl": "https://store.dji.com/uk/product/dji-mic-mini-2s-multi-color-magnetic-front-cover-set?set_region=GB&vid=241851",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Mic Mini 2S Magnetic Front Cover (Iris Purple)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2S Magnetic Front Cover (Starry Blue)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2S Magnetic Front Cover (Azure Blue)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2S Magnetic Front Cover (Misty Teal)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2S Magnetic Front Cover (Pine Green)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2S Magnetic Front Cover (Golden Yellow)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2S Magnetic Front Cover (Sunrise Orange)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2S Magnetic Front Cover (Blush Red)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2S Magnetic Front Cover Storage Case",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-mic-mini-2s-multi-color-magnetic-front-cover-set?set_region=GB&vid=241851",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Mic Mini 2S Multi-Color Magnetic Front Cover Set",
+      "variantId": 241851,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-mic-mini-2s-multi-color-magnetic-front-cover-set?set_region=GB&vid=241851",
+      "descriptionOriginal": "Available in eight colors. Snap one on to change up your style.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "DJI Mic Mini 2S",
+      "intro": "Mic Mini 2S дамжуулагчид зориулсан найман өнгийн соронзон нүүрэвч, хадгалах гэрийн багц."
+    }
+  },
+  {
+    "id": 50,
+    "family": "dji-mic-mini-2s-time-series-magnetic-front-cover-set",
+    "name": "DJI Mic Mini 2S Time Series Magnetic Front Cover Set",
+    "combo": "Time Series соронзон нүүрэвчийн багц",
+    "price": 100000,
+    "category": "accessory",
+    "image": "assets/accessory-19.png",
+    "officialUrl": "https://store.dji.com/uk/product/dji-mic-mini-2s-time-series-magnetic-front-cover-set?set_region=GB&vid=241911",
+    "box": {
+      "items": [
+        {
+          "name": "DJI Mic Mini 2S Time Series Magnetic Front Cover (Dawn)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2S Time Series Magnetic Front Cover (Surge)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2S Time Series Magnetic Front Cover (Blaze)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2S Time Series Magnetic Front Cover (Glimmer)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2S Time Series Magnetic Front Cover Storage Case",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        }
+      ],
+      "source": "https://store.dji.com/uk/product/dji-mic-mini-2s-time-series-magnetic-front-cover-set?set_region=GB&vid=241911",
+      "status": "verified",
+      "checkedAt": "2026-11-11",
+      "sourceTitle": "DJI Mic Mini 2S Time Series Magnetic Front Cover Set",
+      "variantId": 241911,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/uk/product/dji-mic-mini-2s-time-series-magnetic-front-cover-set?set_region=GB&vid=241911",
+      "descriptionOriginal": "Four illustrations capture different stages of life, inspiring unique creativity on your audio journey.",
+      "features": [],
+      "gallery": [],
+      "compatibility": "DJI Mic Mini 2S",
+      "intro": "Зураач Victo Ngai-ийн Dawn, Surge, Blaze, Glimmer дөрвөн зурагтай соронзон нүүрэвчийн багц. Зөвхөн Mic Mini 2S дамжуулагчид тохирно."
+    }
+  },
+  {
+    "id": 54,
+    "family": "dji-mic-mini-2-multi-color-magnetic-front-cover",
+    "name": "DJI Mic Mini 2 Multi-Color Magnetic Front Cover",
+    "combo": "Олон өнгийн соронзон нүүрэвчийн багц",
+    "price": 58000,
+    "category": "accessory",
+    "image": "assets/catalog-20261130/mic-mini-2-front-cover-cover.png",
+    "officialUrl": "https://store.dji.com/sg/product/dji-mic-mini-2-multi-color-magnetic-front-cover?set_region=SG&vid=218841",
+    "specs": [
+      "8 өнгийн соронзон нүүрэвч",
+      "Хадгалах гэр дагалдана",
+      "DJI Mic Mini 2-т зориулсан"
+    ],
+    "box": {
+      "items": [
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Iris Purple)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Starry Blue)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Azure Blue)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Misty Teal)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Pine Green)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Golden Yellow)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Sunrise Orange)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover (Blush Red)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2 Magnetic Front Cover Storage Case",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        }
+      ],
+      "source": "https://store.dji.com/sg/product/dji-mic-mini-2-multi-color-magnetic-front-cover?set_region=SG&vid=218841",
+      "status": "verified",
+      "checkedAt": "2026-11-30",
+      "sourceTitle": "DJI Mic Mini 2 Multi-Color Magnetic Front Cover",
+      "variantId": 218841,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/sg/product/dji-mic-mini-2-multi-color-magnetic-front-cover?set_region=SG&vid=218841",
+      "features": [],
+      "gallery": [
+        "assets/catalog-20261130/mic-mini-2-front-cover-cover.png",
+        "assets/catalog-20261130/mic-mini-2-front-cover-gallery-1.jpg",
+        "assets/catalog-20261130/mic-mini-2-front-cover-gallery-2.jpg"
+      ],
+      "compatibility": "Зөвхөн DJI Mic Mini 2 дамжуулагчид тохирно.",
+      "intro": "Mic Mini 2-т зориулсан найман өнгийн соронзон нүүрэвч, хадгалах гэртэй. Хувцас болон зураг авалтын өнгөндөө тохируулж солиорой."
+    }
+  },
+  {
+    "id": 55,
+    "family": "dji-mic-mini-2-multi-color-windscreens",
+    "name": "DJI Mic Mini 2 Multi-Color Windscreens",
+    "combo": "Олон өнгийн салхины хамгаалалтын багц",
+    "price": 57000,
+    "category": "accessory",
+    "image": "assets/catalog-20261130/mic-mini-2-windscreens-cover.png",
+    "officialUrl": "https://store.dji.com/sg/product/dji-mic-mini-2-multi-color-windscreens?set_region=SG&vid=218811",
+    "specs": [
+      "5 өнгийн салхины хамгаалалт",
+      "Mic Mini 2, Mic Mini 2S-т тохирно"
+    ],
+    "box": {
+      "items": [
+        {
+          "name": "DJI Mic Mini 2 Windscreen (Beige)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2 Windscreen (White)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2 Windscreen (Golden Brown)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2 Windscreen (Light Pink)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        },
+        {
+          "name": "DJI Mic Mini 2 Windscreen (Dark Green)",
+          "quantity": 1,
+          "unit": "ш",
+          "image": ""
+        }
+      ],
+      "source": "https://store.dji.com/sg/product/dji-mic-mini-2-multi-color-windscreens?set_region=SG&vid=218811",
+      "status": "verified",
+      "checkedAt": "2026-11-30",
+      "sourceTitle": "DJI Mic Mini 2 Multi-Color Windscreens Set",
+      "variantId": 218811,
+      "note": ""
+    },
+    "detail": {
+      "source": "https://store.dji.com/sg/product/dji-mic-mini-2-multi-color-windscreens?set_region=SG&vid=218811",
+      "features": [],
+      "gallery": [
+        "assets/catalog-20261130/mic-mini-2-windscreens-cover.png",
+        "assets/catalog-20261130/mic-mini-2-windscreens-gallery-1.jpg",
+        "assets/catalog-20261130/mic-mini-2-windscreens-gallery-2.jpg"
+      ],
+      "compatibility": "DJI Mic Mini 2 болон DJI Mic Mini 2S дамжуулагч.",
+      "intro": "Таван өнгийн салхины хамгаалалтыг хувцас, зураг авалтын орчиндоо тохируулан сонгоорой. Mic Mini 2 болон Mic Mini 2S-т ашиглана."
+    }
+  }
+]

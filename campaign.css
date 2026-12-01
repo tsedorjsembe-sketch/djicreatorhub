@@ -1,0 +1,68 @@
+/* November 25–27 campaign. Everything is scoped so the winter design returns intact. */
+.hub-v2 .hero[hidden],#bf-sale[hidden]{display:none!important}
+.hub-v2 .bf-sale{display:grid;grid-template-columns:.94fr 1.06fr;gap:48px;padding:142px max(5%,calc((100% - 1280px)/2)) 64px;background:radial-gradient(ellipse at 87% 27%,#174bdb77,transparent 58%),linear-gradient(130deg,#03060d,#07132d 70%,#0a2260);color:#fff;overflow:hidden}
+.bf-sale *{box-sizing:border-box}
+.bf-sale-copy{min-width:0;align-self:center}
+.bf-sale .bf-eyebrow{font-size:11px;font-weight:700;letter-spacing:2px;color:#a8c5ff;margin:0 0 24px}
+.bf-sale .bf-return{color:#c3d0e7;font-size:15px;line-height:1.7;margin:0 0 12px}
+.hub-v2 .bf-sale h1{font-size:clamp(55px,6.3vw,88px);line-height:.95;letter-spacing:-3px;margin:0 0 26px;font-weight:800}
+.bf-sale h1 span{color:#73a7ff}
+.bf-sale .bf-end{display:flex;flex-direction:column;align-items:flex-start;gap:6px;border-left:4px solid #8db6ff;padding:8px 0 8px 18px;margin:0 0 28px}
+.bf-end strong{font-size:clamp(24px,2.8vw,36px);line-height:1.15;color:#fff;letter-spacing:-.5px}
+.bf-end span{color:#b9cae8;font-size:12px;line-height:1.6}
+.bf-benefit{padding:24px;border:1px solid #4e79ce;border-radius:24px;background:linear-gradient(125deg,#244e9c70,#0f235159)}
+.bf-benefit .bf-benefit-label{color:#ccdfff;font-size:14px;margin:0 0 7px}
+.bf-benefit .bf-total{color:#fff;font-size:clamp(34px,3.5vw,48px);font-weight:800;line-height:1.12;letter-spacing:-1.2px;margin:0 0 18px}
+.bf-total small{display:block;font-size:17px;font-weight:500;letter-spacing:0;margin-top:8px;color:#e2ecff}
+.bf-breakdown{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid #90adce4d;padding-top:18px}
+.bf-breakdown>div{display:flex;flex-direction:column;gap:4px}
+.bf-breakdown strong{font-size:23px;line-height:1.2}
+.bf-breakdown span{font-size:12px;color:#c0d3f3}
+.bf-plus{font-size:25px;color:#8fb6ff;font-weight:400}
+.bf-gifts{margin:18px 0 0;font-size:15px;line-height:1.65;color:#f1f6ff}
+.bf-gifts b{display:block;font-weight:600}
+.bf-sale .bf-restore{font-size:13px;color:#bdd0ed;margin:20px 0 0;line-height:1.7}
+.bf-sale .bf-restore strong{color:#fff}
+.bf-sale-products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;min-width:0;align-self:center}
+.bf-sale-card{display:flex;flex-direction:column;min-width:0;padding:14px 18px 18px;border-radius:24px;background:#f4f7fc;color:#152c44;border:1px solid #c8dcff;transition:transform .2s,background .2s}
+.bf-sale-card:hover{transform:translateY(-3px);background:#fff}
+.bf-sale-card:focus-visible{outline:3px solid #fff;outline-offset:5px}
+.bf-card-top{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:700;color:#2856a7;gap:6px;line-height:1.5}
+.bf-card-top>span:first-child{padding:4px 7px;border-radius:8px;background:#e1ebfc}
+.bf-sale-card img{display:block;width:100%;height:150px;object-fit:contain;margin:8px 0 12px;mix-blend-mode:multiply}
+.bf-sale-card h2{font-size:18px;line-height:1.3;letter-spacing:-.35px;margin:0 0 5px}
+.bf-sale-card .bf-card-combo{font-size:12px;line-height:1.5;color:#54677d;margin:0;min-height:36px}
+.bf-card-prices{display:flex;flex-direction:column;gap:1px;margin:13px 0 11px}
+.bf-card-prices del{font-size:13px;line-height:1.4;color:#6b7789}
+.bf-card-prices strong{font-size:26px;line-height:1.3;letter-spacing:-.7px;color:#102f5b}
+.bf-card-gift{font-size:11px;color:#385477;line-height:1.5;margin:0 0 13px}
+.bf-card-link{display:flex;justify-content:space-between;align-items:center;border-radius:12px;background:#174ca6;color:#fff;font-size:12px;font-weight:600;min-height:44px;padding:11px 13px;margin-top:auto}
+.bf-card-link svg{width:16px;height:16px;flex-shrink:0;margin-left:6px}
+.bf-sale-active .hub-v2 header{background:#07152aef;border-color:#5784c871}
+.price.bf-price{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.bf-price del{color:#718090;font-size:.6em;line-height:1.5;font-weight:400}
+.bf-price>strong{color:#194c91;font-weight:750;line-height:1.3}
+.bf-price .bf-price-deadline{font-size:11px;font-weight:600;line-height:1.5;color:#315d91;margin-top:5px}
+.bf-product-gift{display:block;margin:8px 10px 0;padding:10px 11px;border:1px solid #d0e0f6;border-radius:12px;background:#edf4ff;color:#244e7d;font-size:11px;line-height:1.6;font-weight:500}
+.bf-product-gift strong{display:block;font-weight:700}
+.detail-buy>.bf-product-gift{margin:0 0 18px;font-size:13px;padding:14px 16px}
+.bf-bank-expiry{background:#edf4ff;border:1px solid #d0e0f6;padding:14px 16px;border-radius:14px;color:#244e7d;font-size:13px;line-height:1.7;margin:16px 0}
+@media(max-width:1000px){.hub-v2 .bf-sale{gap:28px;padding:130px 4% 48px}.bf-sale-card{padding:12px 14px 16px}.bf-sale-card img{height:130px}.bf-card-prices strong{font-size:23px}.bf-benefit{padding:20px}.bf-breakdown{gap:12px}.bf-breakdown strong{font-size:21px}}
+@media(max-width:750px){.hub-v2 .bf-sale{grid-template-columns:1fr;gap:28px;padding:110px 5% 40px}.bf-sale-copy{max-width:560px}.hub-v2 .bf-sale h1{font-size:clamp(54px,13vw,84px)}.bf-sale .bf-eyebrow{margin-bottom:18px}.bf-sale .bf-return{font-size:13px}.bf-sale .bf-end{margin-bottom:22px}.bf-end strong{font-size:30px}.bf-sale-products{gap:12px}.bf-benefit .bf-total{color:#fff;font-size:40px}.bf-sale-card img{height:150px}.bf-sale-card h2{font-size:17px}.bf-card-prices strong{font-size:24px}}
+@media(max-width:420px){.hub-v2 .bf-sale{padding:106px 16px 32px}.bf-sale-products{gap:10px}.bf-sale-card{padding:10px 11px 13px;border-radius:18px}.bf-card-top{font-size:9px}.bf-sale-card img{height:125px;margin:8px 0 10px}.bf-sale-card h2{font-size:15px}.bf-sale-card .bf-card-combo{font-size:11px;min-height:34px}.bf-card-prices strong{font-size:21px}.bf-card-prices del{font-size:12px}.bf-card-gift{font-size:10px}.bf-card-link{font-size:11px;padding:10px}.bf-gifts{font-size:14px}.bf-product-gift{font-size:10px;margin-left:6px;margin-right:6px;padding:8px}.bf-price .bf-price-deadline{font-size:9px}}
+@media(max-width:350px){.bf-card-prices strong{font-size:19px}.bf-sale-card h2{font-size:14px}.bf-benefit{padding:17px}.bf-breakdown{gap:10px}.bf-breakdown strong{font-size:19px}.bf-end strong{font-size:27px}}
+@media(prefers-reduced-motion:reduce){.bf-sale-card{transition:none}}
+
+/* Make the final two days unmistakable without flashing or moving content. */
+.hub-v2 .bf-sale{row-gap:28px}
+.bf-deadline-alert{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:20px;padding:22px 28px;border:1px solid #a2c8ff;border-radius:22px;background:linear-gradient(110deg,#235fd8,#153d9e);color:#fff;box-shadow:0 12px 40px #1263f233;min-width:0}
+.bf-deadline-clock{font-size:2.25rem;line-height:1}
+.bf-alert-copy{display:flex;flex-direction:column;gap:6px;min-width:0}
+.bf-alert-label{font-size:.875rem;font-weight:700;letter-spacing:.12em;color:#d7e8ff}
+.bf-alert-copy>strong{font-size:clamp(1.375rem,2.5vw,2rem);line-height:1.25;font-weight:800;letter-spacing:-.4px}
+.bf-deadline-alert time{display:flex;flex-direction:column;gap:5px;padding:12px 18px;border-radius:14px;background:#fff0b0;color:#152a44;white-space:nowrap}
+.bf-deadline-alert time b{font-size:1.5rem;line-height:1.2;font-weight:800;letter-spacing:.03em}
+.bf-deadline-alert time span{font-size:.875rem;line-height:1.4}
+.bf-end>span{font-size:.875rem}
+@media(max-width:750px){.bf-deadline-alert{grid-template-columns:auto 1fr;gap:14px;padding:20px;border-radius:20px}.bf-deadline-clock{font-size:1.875rem}.bf-deadline-alert time{grid-column:1/-1;white-space:normal;padding:12px 16px}.bf-alert-copy>strong{font-size:1.375rem}}
+@media(max-width:360px){.bf-deadline-alert{padding:17px 15px;gap:12px}.bf-deadline-clock{font-size:1.5rem}.bf-alert-copy>strong{font-size:1.25rem}}

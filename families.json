@@ -1,0 +1,528 @@
+{
+  "osmo-pocket-3": {
+    "slug": "osmo-pocket-3",
+    "url": "https://www.dji.com/osmo-pocket-3",
+    "title": "Osmo Pocket 3 - For Moving Moments - DJI United Kingdom",
+    "description": "DJI Osmo Pocket 3 is a flagship gimbal camera and a powerful vlogging camera. Capture beautiful moments with a 1-inch CMOS sensor, a 2-inch rotatable touchscreen that supports quick switching between horizontal and vertical shooting, and full-pixel fast focusing. With 4K/120fps ultra-high shooting specifications and three-axis gimbal mechanical stabilization, get it all steadily and smoothly. Additionally, a host of intelligent features help to make every clip a masterpiece.",
+    "image_url": "https://www-cdn.djiits.com/cms/uploads/8c6ec9b0dc4e170120dfd4ebf9f0ffd6@374*374.png",
+    "image": "assets/osmo-pocket-3.png",
+    "specs": [
+      "1 инчийн CMOS мэдрэгч",
+      "4K/120fps бичлэг",
+      "3 тэнхлэгийн механик тогтворжуулалт"
+    ],
+    "usage": {
+      "title": "Өдөр тутмын мөчөө өөрийн түүх болгоё",
+      "ideas": [
+        "Өдөр тутмын влог",
+        "Аяллын тэмдэглэл",
+        "Бүтээгдэхүүн танилцуулах",
+        "Гэр бүлийн дурсамж"
+      ],
+      "highlight": "Өөрийгөө ярьж бичих, алхаж зураг авахдаа тогтворжуулалттай жижиг камер авч явахыг хүсвэл."
+    }
+  },
+  "osmo-pocket-4": {
+    "slug": "osmo-pocket-4",
+    "url": "https://www.dji.com/osmo-pocket-4",
+    "title": "Osmo Pocket 4 - The World In My Pocket - DJI United Kingdom",
+    "description": "Powered by a 1-inch CMOS sensor, Osmo Pocket 4 captures stunning 4K/240fps footage and clear low-light shots. It delivers cinematic depth via 14 stops of dynamic range and 10-bit D-Log. Its 2× lossless zoom and 3-axis stabilization bring distant beauty within reach. Just rotate the screen to record!",
+    "image_url": "https://www-cdn.djiits.com/cms/uploads/45985ce4b270f08ca58ae7c682dd65d5@374*374.png",
+    "image": "assets/osmo-pocket-4.png",
+    "specs": [
+      "1 инчийн CMOS мэдрэгч",
+      "4K/240fps бичлэг",
+      "3 тэнхлэгийн тогтворжуулалт"
+    ],
+    "usage": {
+      "title": "Өдөр тутмын мөчөө өөрийн түүх болгоё",
+      "ideas": [
+        "Өдөр тутмын влог",
+        "Аяллын тэмдэглэл",
+        "Бүтээгдэхүүн танилцуулах",
+        "Гэр бүлийн дурсамж"
+      ],
+      "highlight": "Өөрийгөө ярьж бичих, алхаж зураг авахдаа тогтворжуулалттай жижиг камер авч явахыг хүсвэл."
+    }
+  },
+  "osmo-pocket-4p": {
+    "slug": "osmo-pocket-4p",
+    "url": "https://www.dji.com/osmo-pocket-4p",
+    "title": "Osmo Pocket 4P - See More. Tell More. - DJI United Kingdom",
+    "description": "Osmo Pocket 4P features a 1-inch wide-angle camera with 17-stop dynamic range and D-Log 2 for stunning light and shadow, plus a 60mm lens with an f/1.8 aperture for natural portraits. With 3-axis stabilization, ActiveTrack 8.0, and up to 10× ultra-HD slow motion, cinematic 4K footage is always within reach.",
+    "image_url": "https://www-cdn.djiits.com/cms/uploads/1f2282e350c2e270bb641937d4b6052a@374*374.png",
+    "image": "assets/osmo-pocket-4p.png",
+    "specs": [
+      "Өргөн өнцөг болон 60 мм-ийн хос камер",
+      "3 тэнхлэгийн тогтворжуулалт",
+      "ActiveTrack 8.0 дагалт"
+    ],
+    "whiteImage": "assets/pocket4p-pearl-product.png",
+    "whiteImageSource": "https://www.donews.com/news/detail/5/6712935.html",
+    "usage": {
+      "title": "Өдөр тутмын мөчөө өөрийн түүх болгоё",
+      "ideas": [
+        "Өдөр тутмын влог",
+        "Аяллын тэмдэглэл",
+        "Бүтээгдэхүүн танилцуулах",
+        "Гэр бүлийн дурсамж"
+      ],
+      "highlight": "Өөрийгөө ярьж бичих, алхаж зураг авахдаа тогтворжуулалттай жижиг камер авч явахыг хүсвэл."
+    }
+  },
+  "osmo-action-6": {
+    "slug": "osmo-action-6",
+    "url": "https://www.dji.com/osmo-action-6",
+    "title": "Osmo Action 6 - Square Up, Nail the Move - DJI United Kingdom",
+    "description": "Osmo Action 6 unites an innovative variable aperture with an all-new 1/1.1-inch square sensor to redefine DJI flagship imaging and unlock more possibilities for creative shooting.",
+    "image_url": "https://www-cdn.djiits.com/cms/uploads/ae781cd30b6dc794eb49ad3d44e26845@374*374.png",
+    "image": "assets/osmo-action-6.png",
+    "specs": [
+      "1/1.1 инчийн дөрвөлжин мэдрэгч",
+      "f/2.0–f/4.0 хувьсах өрц",
+      "4K/120fps бичлэг"
+    ],
+    "usage": {
+      "title": "Өдөр тутмаас адал явдал хүртэл",
+      "ideas": [
+        "Өдөр тутмын влог",
+        "Гэр бүлийн дурсамж",
+        "Аялал, хотын алхалт",
+        "Спорт, хөдөлгөөнтэй мөч"
+      ],
+      "highlight": "Энгийн влог ч бичиж болно. Харин спортоор хичээллэх, гадаа хөдөлгөөнтэй зураг авах үед action камерын хэрэглээ илүү тод мэдрэгдэнэ."
+    }
+  },
+  "osmo-360-2": {
+    "slug": "osmo-360-2",
+    "url": "https://store.dji.com/ca/product/osmo-360-2?from=store_homepage",
+    "title": "Achetez la caméra 8K 360° Osmo 360 II – Boutique DJI",
+    "description": "La caméra 8K 360° Osmo 360 II capture chaque facette de votre histoire. Grâce à une imagerie 360° de 1″ et à une puce haute performance, elle offre des vidéos 8K/60 ips natives d’une netteté exceptionnelle. Une plage dynamique de 14,5 stops et l'IA SuperNight 2.0 capturent des détails saisissants dans les hautes lumières et les zones d’ombre. Enregistrez l’esprit tranquille grâce aux objectifs ultra résistants et remplaçables et aux 105 Go de stockage intégré. Avec Suivi Spotlight, la connexion NFC et le montage intelligent, créer votre prochaine œuvre maîtresse est un jeu d’enfant.",
+    "image_url": "https://se-cdn.djiits.com/tpc/uploads/spu/cover/40815a35d07e5aa0af3806afe9f1f8f0@ultra.png?format=webp",
+    "image": "assets/osmo-360-2.png",
+    "specs": [
+      "8K/60fps 360° бичлэг",
+      "105GB дотоод санах ой",
+      "AI SuperNight 2.0"
+    ],
+    "usage": {
+      "title": "Нэг мөчийг олон өнцгөөс",
+      "ideas": [
+        "Өдөр тутмын влог",
+        "Аяллын орчин",
+        "Найзуудтайгаа өнгөрөөх мөч",
+        "Спортын бичлэг"
+      ],
+      "highlight": "Өөрийгөө болон эргэн тойрноо хамтад нь бичиж, 360° бичлэгээс харуулах өнцгөө дараа нь сонгохыг хүсвэл."
+    }
+  },
+  "osmo-nano": {
+    "slug": "osmo-nano",
+    "url": "https://store.dji.com/ch/product/osmo-nano",
+    "title": "Osmo Nano - Mini Caméra Action - DJI Store",
+    "description": "Découvrez le Osmo Nano - mini caméra d'action avec captures 4K avec stabilisation et commandes vlog faciles. Disponible sur le DJI Store officiel.",
+    "image_url": "https://se-cdn.djiits.com/tpc/uploads/spu/cover/b1928694c545425a2ff219d8e267df0d@ultra.png?format=webp",
+    "image": "assets/osmo-nano.png",
+    "specs": [
+      "1/1.3 инчийн мэдрэгч",
+      "4K/60fps бичлэг",
+      "Хоёр талдаа соронзон бэхэлгээтэй"
+    ],
+    "usage": {
+      "title": "Чиний харж буй өнцгөөс",
+      "ideas": [
+        "Өдөр тутмын влог",
+        "Кофе, хоол бэлтгэх",
+        "Ажил, бүтээлийн явц",
+        "Аяллын тэмдэглэл"
+      ],
+      "highlight": "Камераа тохирох бэхэлгээнд байрлуулаад гараа чөлөөтэй байлгаж, хийж буй зүйлээ өөрийн өнцгөөс бичихэд."
+    }
+  },
+  "osmo-mobile-8p": {
+    "slug": "osmo-mobile-8p",
+    "url": "https://www.dji.com/osmo-mobile-8p",
+    "title": "Osmo Mobile 8P - Wonders in Your Palm - DJI United Kingdom",
+    "description": "Unlock pro framing with the detachable Osmo FrameTap remote. Tracking is more robust than ever: navigate complex crowds with ActiveTrack 8.0, or lock onto any object via Module 2. With Apple DockKit, extend tracking to your favorite apps. Osmo Mobile 8P follows your passion with flagship precision.",
+    "image_url": "https://www-cdn.djiits.com/cms/uploads/67a4e32d5118234583df678e7ac385fb@374*374.png",
+    "image": "assets/osmo-mobile-8p.png",
+    "specs": [
+      "Osmo FrameTap салдаг удирдлага",
+      "ActiveTrack 8.0 дагалт",
+      "Apple DockKit дэмжлэг"
+    ],
+    "usage": {
+      "title": "Утсаараа бүтээх шинэ санаа",
+      "ideas": [
+        "Өдөр тутмын влог",
+        "Бүтээгдэхүүний reel",
+        "Аяллын бичлэг",
+        "Гэр бүлийн дурсамж"
+      ],
+      "highlight": "Утсаараа алхаж бичих, өөрийгөө дагуулан авах зэрэг зураг авалтад тогтворжуулагч ашиглахыг хүсвэл."
+    }
+  },
+  "mic-3": {
+    "slug": "mic-3",
+    "url": "https://www.dji.com/mic-3",
+    "title": "DJI Mic 3 - 4TX + 8RX Wireless Microphone - DJI United Kingdom",
+    "description": "Capture pro audio with this wireless microphone. Record 32-bit float audio and sync timecode across multi-camera shoots. Built for creators. Upgrade today.",
+    "image_url": "https://www-cdn.djiits.com/cms/uploads/95795cf7512b37f2f9eb7bdec42a4404@374*374.png",
+    "image": "assets/mic-3.png",
+    "specs": [
+      "32-bit float дотоод бичлэг",
+      "Timecode синхрончлол",
+      "Хоёр түвшний дуу чимээ бууруулалт"
+    ],
+    "usage": {
+      "title": "Ярих зүйлээ тод хүргээрэй",
+      "ideas": [
+        "Өдөр тутмын влог",
+        "Ярилцлага",
+        "Бүтээгдэхүүн танилцуулах",
+        "Сургалтын бичлэг"
+      ],
+      "highlight": "Ярианы дууг тусад нь авах, ярилцлага эсвэл хэд хэдэн камертай зураг авалтын дууг зохион байгуулахад."
+    }
+  },
+  "mic-mini-2s": {
+    "slug": "mic-mini-2s",
+    "url": "https://www.dji.com/mic-mini-2s",
+    "title": "DJI Mic Mini 2S - Internal Recording Mini Mic - DJI United Kingdom",
+    "description": "Never miss a take. DJI Mic Mini 2S combines 32-bit float internal recording, AI noise canceling, and works as a phone microphone or on-camera lavalier. Buy now.",
+    "image_url": "https://www-cdn.djiits.com/cms/uploads/410803b77c823b460de9281014b99795@374*374.png",
+    "image": "assets/mic-mini-2s.png",
+    "specs": [
+      "32-bit float дотоод бичлэг",
+      "AI дуу чимээ бууруулалт",
+      "Утас, камертай ашиглах боломж"
+    ],
+    "usage": {
+      "title": "Яриагаараа түүхээ баяжуулаарай",
+      "ideas": [
+        "Өдөр тутмын влог",
+        "Ярилцлага",
+        "Бүтээгдэхүүн танилцуулах",
+        "Сургалтын бичлэг"
+      ],
+      "highlight": "Утас, камертайгаа авсаархан микрофон ашиглаж, ярьж буй хүний дууг ойроос авахад."
+    }
+  },
+  "mic-mini-2": {
+    "slug": "mic-mini-2",
+    "url": "https://www.dji.com/mic-mini-2",
+    "title": "DJI Mic Mini 2 - More Than Sound - DJI United Kingdom",
+    "description": "Stand out on camera with a multi-color mini wireless mic. With mixed device connection, use it as a phone microphone or with cameras for vlogging. Buy now.",
+    "image_url": "https://www-cdn.djiits.com/cms/uploads/460f8b88fc95689a8ddacc416580396a@374*374.png",
+    "image": "assets/mic-mini-2.png",
+    "specs": [
+      "Авсаархан утасгүй микрофон",
+      "Утас, камертай ашиглах боломж"
+    ],
+    "usage": {
+      "title": "Яриагаараа түүхээ баяжуулаарай",
+      "ideas": [
+        "Өдөр тутмын влог",
+        "Ярилцлага",
+        "Бүтээгдэхүүн танилцуулах",
+        "Сургалтын бичлэг"
+      ],
+      "highlight": "Утас, камертайгаа авсаархан микрофон ашиглаж, ярьж буй хүний дууг ойроос авахад."
+    }
+  },
+  "mavic-4-pro": {
+    "slug": "mavic-4-pro",
+    "url": "https://www.dji.com/mavic-4-pro",
+    "title": "DJI Mavic 4 Pro - Spin Your World - DJI United Kingdom",
+    "description": "100MP Hasselblad main camera, large CMOS dual tele cameras, Infinity Gimbal with 360° rotation, 0.1-Lux Nightscape Omnidirectional Obstacle Sensing, O4+ Video Transmission... DJI Mavic 4 Pro is a game-changer, boasting cutting-edge features that redefine our technology and take DJI drone imaging and flight performance to unprecedented levels. This triple-camera flagship drone is set to transform how you create and explore new horizons in aerial photography.",
+    "image_url": "https://www-cdn.djiits.com/cms/uploads/979ab68fd602bd3440fc4fb12f3ea38e@374*374.png",
+    "image": "assets/mavic-4-pro.png",
+    "specs": [
+      "100MP Hasselblad үндсэн камер",
+      "Гурван камертай систем",
+      "360° эргэдэг Infinity Gimbal"
+    ],
+    "usage": {
+      "title": "Түүхэндээ агаарын өнцөг нэмээрэй",
+      "ideas": [
+        "Аяллын тэмдэглэл",
+        "Байгалийн дүр зураг",
+        "Байршил танилцуулах",
+        "Брэндийн контент"
+      ],
+      "highlight": "Өргөн орчин болон алсын деталиар өөр өөр зохиомж гаргаж, агаарын зураг авалтаа төлөвлөхөд."
+    }
+  },
+  "air-3s": {
+    "slug": "air-3s",
+    "url": "https://www.dji.com/air-3s",
+    "title": "DJI Air 3S - Chase the View - DJI United Kingdom",
+    "description": "DJI Air 3S boasts a 1-inch CMOS primary camera and a 70mm medium tele camera, both delivering exceptional image quality with up to 14 stops of dynamic range. Both cameras support the new Free Panorama feature that allows flexible selection of a shooting range. Additionally, Air 3S' enhanced obstacle sensing and Smart RTH support safer nightscape photography.",
+    "image_url": "https://www-cdn.djiits.com/cms/uploads/ef97699c719414c2138ae8cca2806760@374*374.png",
+    "image": "assets/air-3s.png",
+    "specs": [
+      "1 инчийн үндсэн мэдрэгч",
+      "70 мм-ийн дунд телефото камер",
+      "4K/60fps HDR бичлэг"
+    ],
+    "usage": {
+      "title": "Түүхэндээ агаарын өнцөг нэмээрэй",
+      "ideas": [
+        "Аяллын тэмдэглэл",
+        "Байгалийн дүр зураг",
+        "Байршил танилцуулах",
+        "Брэндийн контент"
+      ],
+      "highlight": "Нэг байршлыг өргөн болон ойртуулсан өнцгөөр авч, аялал эсвэл танилцуулгын бичлэгээ баяжуулахад."
+    }
+  },
+  "avata-2": {
+    "slug": "avata-2",
+    "url": "https://www.dji.com/avata-2",
+    "title": "DJI Avata 2 - FPV Drone - DJI United Kingdom",
+    "description": "DJI Avata 2 offers an exhilarating, immersive flying experience. Comes it with greater safety, capturing 4K ultra-wide footage for stunning content creation.",
+    "image_url": "https://www-cdn.djiits.com/cms/uploads/ac5a1e8f3668952185dbaba1c36ae2e3@374*374.png",
+    "image": "assets/avata-2.png",
+    "specs": [
+      "FPV нислэгийн туршлага",
+      "4K өргөн өнцгийн бичлэг"
+    ],
+    "usage": {
+      "title": "Хөдөлгөөнөөр түүхээ өгүүлээрэй",
+      "ideas": [
+        "Аяллын тэмдэглэл",
+        "Байршил танилцуулах",
+        "Бүтээлч богино бичлэг",
+        "Хөдөлгөөнтэй кадр"
+      ],
+      "highlight": "Нисэж буй мэт мэдрэмжтэй кадр бүтээж, орон зайг хөдөлгөөнөөр харуулах зураг авалтад."
+    }
+  },
+  "avata-360": {
+    "slug": "avata-360",
+    "url": "https://www.dji.com/avata-360",
+    "title": "DJI Avata 360 - Above It All, See It All - DJI United Kingdom",
+    "description": "Reimagine the flight experience with 8K flagship 360° imaging. Introducing Avata 360, capturing every epic moment in all its glory. Take to the skies, embrace the infinite, and unlock a new dimension of 360° creativity.",
+    "image_url": "https://www-cdn.djiits.com/cms/uploads/19c15ba39f4574808ca6b0380b7d44dc@374*374.png",
+    "image": "assets/avata-360.png",
+    "specs": [
+      "8K 360° дүрслэл",
+      "Бүх өнцгийг нэг дор бичих боломж"
+    ],
+    "usage": {
+      "title": "Нислэгийн мөчөө олон өнцгөөс",
+      "ideas": [
+        "Аяллын тэмдэглэл",
+        "Байршил танилцуулах",
+        "Бүтээлч богино бичлэг",
+        "Хөдөлгөөнтэй кадр"
+      ],
+      "highlight": "Агаарын орчныг 360°-аар бичиж, нэг нислэгийн бичлэгээс харуулах өнцгөө сонгохыг хүсвэл."
+    }
+  },
+  "mini-5-pro": {
+    "slug": "mini-5-pro",
+    "url": "https://www.dji.com/mini-5-pro",
+    "title": "DJI Mini 5 Pro - Pro in Mini - DJI United Kingdom",
+    "description": "DJI Mini 5 Pro features a 1-inch CMOS camera, nightscape omnidirectional obstacle sensing, a gimbal with 225° of flexible rotation, and upgraded ActiveTrack 360°, all packed into its signature lightweight body. With performance on par with flagship drones, it captures life’s beautiful moments and preserves your treasured memories in stunning detail.",
+    "image_url": "https://www-cdn.djiits.com/cms/uploads/3462d29fa23cf5d29fce9171fb2b6b9d@374*374.png",
+    "image": "assets/mini-5-pro.png",
+    "specs": [
+      "1 инчийн CMOS камер",
+      "225° эргэдэг тогтворжуулагч",
+      "ActiveTrack 360° дагалт"
+    ],
+    "usage": {
+      "title": "Аяллын дурсамжаа дээрээс нь",
+      "ideas": [
+        "Аяллын тэмдэглэл",
+        "Байгалийн дүр зураг",
+        "Байршил танилцуулах",
+        "Брэндийн контент"
+      ],
+      "highlight": "Аялалдаа авсаархан дрон авч явж, газрын зураг авалтдаа агаарын кадр нэмэхийг хүсвэл."
+    }
+  },
+  "neo-2": {
+    "slug": "neo-2",
+    "url": "https://www.dji.com/neo-2",
+    "title": "DJI Neo 2 - Fly Your Way - DJI United Kingdom",
+    "description": "DJI Neo 2 is DJI’s most compact drone equipped with omnidirectional obstacle sensing and features such as gesture control, SelfieShot, and ActiveTrack for more creative ways to fly. Even beginners can get started effortlessly. Think of it as your personal follow-me camera drone, always ready to capture your most exciting moments.",
+    "image_url": "https://www-cdn.djiits.com/cms/uploads/c108f7561fdb680e96523c11e959c1cf@374*374.png",
+    "image": "assets/neo-2.png",
+    "specs": [
+      "Гар дохиогоор удирдах боломж",
+      "ActiveTrack дагалт",
+      "Бүх чиглэлийн саад мэдрэх систем"
+    ],
+    "usage": {
+      "title": "Өөрийгөө ч түүхэндээ багтаагаарай",
+      "ideas": [
+        "Аяллын тэмдэглэл",
+        "Найзуудтайгаа дурсамж",
+        "Алхалтын бичлэг",
+        "Өөрийгөө дагуулан авах"
+      ],
+      "highlight": "Өөрөө зураг авалтынхаа гол дүр болж, алхалт болон аяллын мөчөө агаарын өнцгөөс авахыг хүсвэл."
+    }
+  },
+  "lito-x1": {
+    "slug": "lito-x1",
+    "url": "https://www.dji.com/lito-x1",
+    "title": "DJI Lito X1 - Instant Wow. Just Fly. - DJI United Kingdom",
+    "description": "DJI Lito X1, the pro choice for beginners. With a 1/1.3-inch sensor, you can capture spectacular moments rich in detail. Powered by forward-facing LiDAR and omnidirectional obstacle sensing, it helps you fly confidently in complex spaces. Let ActiveTrack and smart camera movements handle the framing, keeping your subject locked in. Skip the steep learning curve, and create like a filmmaker from day one.",
+    "image_url": "https://www-cdn.djiits.com/cms/uploads/9e110344ffce2fb6fe7c4a181f148892@374*374.png",
+    "image": "assets/lito-x1.png",
+    "specs": [
+      "1/1.3 инчийн мэдрэгч",
+      "Урд чиглэлийн LiDAR",
+      "ActiveTrack дагалт"
+    ],
+    "usage": {
+      "title": "Агаарын өнцгөөр бүтээж эхлээрэй",
+      "ideas": [
+        "Аяллын тэмдэглэл",
+        "Байгалийн дүр зураг",
+        "Байршил танилцуулах",
+        "Брэндийн контент"
+      ],
+      "highlight": "Агаарын зураг авалтын зохиомж сурч, аялал болон өдөр тутмын контентдоо шинэ өнцөг нэмэхэд."
+    }
+  },
+  "goggles-3": {
+    "slug": "goggles-3",
+    "url": "https://www.dji.com/goggles-3",
+    "title": "DJI Goggles 3 - Immersive FPV Experience- DJI United Kingdom",
+    "description": "With DJI Avata 2 and DJI RC Motion 3, DJI Goggles 3 delivers an immersive motion control experience. It features an integrated forehead pad design for comfortable wear, with an operating time extending up to 3 hours. It also supports the new Real View PiP and O4 low-latency video transmission to provide flight safety and stability.",
+    "image_url": "https://www-cdn.djiits.com/cms/uploads/6a595e9b9e26e4a0a48af6fc1ee557a6@374*374.png",
+    "image": "assets/goggles-3.png",
+    "specs": [
+      "Real View PiP",
+      "O4 дүрс дамжуулалт"
+    ],
+    "usage": {
+      "title": "Нислэгийн өнцгийг ойроос мэдрээрэй",
+      "ideas": [
+        "FPV нислэг",
+        "Нислэгийн дадлага",
+        "Аяллын зураг авалт",
+        "Бүтээлч кадр төлөвлөх"
+      ],
+      "highlight": "Нийцэх дроныхоо камерын дүрсийг нүдний шилээр харж нислэгээ удирдахыг хүсвэл. Дрон, удирдлагын нийцлийг сонгохдоо лавлаарай."
+    }
+  },
+  "fpv-remote-controller-3": {
+    "slug": "fpv-remote-controller-3",
+    "url": "https://store.dji.com/product/dji-fpv-remote-controller-3",
+    "title": "Acheter Radiocommande 3 DJI FPV - DJI Store",
+    "description": "Découvrez le DJI FPV (Remote Controller 3) - drone FPV avec protections d'hélices intégrées. Disponible sur le DJI Store officiel.",
+    "image_url": "https://se-cdn.djiits.com/tpc/uploads/spu/cover/cfa5ef3df022f7e9a6cf3afa71217c7b@ultra.png",
+    "image": "assets/fpv-remote-controller-3.png",
+    "specs": [],
+    "usage": {
+      "title": "Хөдөлгөөнөө өөрийн гараар удирдаарай",
+      "ideas": [
+        "FPV нислэг",
+        "Удирдлагын дадлага",
+        "Аяллын зураг авалт",
+        "Бүтээлч кадр төлөвлөх"
+      ],
+      "highlight": "Нийцэх FPV дроноо хоёр хөшүүрэгтэй удирдлагаар жолоодож, нислэгийн хөдөлгөөнөө дадлагажуулахад. Төхөөрөмжийн нийцлийг лавлаарай."
+    }
+  },
+  "osmo-hanging-neck-mount-max": {
+    "slug": "osmo-hanging-neck-mount-max",
+    "url": "https://store.dji.com/product/osmo-hanging-neck-mount-max",
+    "image": "assets/accessory-1.png"
+  },
+  "osmo-helmet-chin-mount-clip": {
+    "slug": "osmo-helmet-chin-mount-clip",
+    "url": "https://store.dji.com/product/osmo-helmet-chin-mount-clip",
+    "image": "assets/accessory-2.png"
+  },
+  "osmo-action-chest-strap-mount": {
+    "slug": "osmo-action-chest-strap-mount",
+    "url": "https://store.dji.com/product/osmo-action-chest-strap-mount",
+    "image": "assets/accessory-3.png"
+  },
+  "osmo-action-suction-cup-mount": {
+    "slug": "osmo-action-suction-cup-mount",
+    "url": "https://store.dji.com/product/osmo-action-suction-cup-mount",
+    "image": "assets/accessory-4.png"
+  },
+  "osmo-motorcycle-heavy-duty-mount": {
+    "slug": "osmo-motorcycle-heavy-duty-mount",
+    "url": "https://store.dji.com/product/osmo-motorcycle-heavy-duty-mount",
+    "image": "assets/accessory-5.png"
+  },
+  "osmo-backpack-strap-mount": {
+    "slug": "osmo-backpack-strap-mount",
+    "url": "https://store.dji.com/product/osmo-backpack-strap-mount",
+    "image": "assets/accessory-6.png"
+  },
+  "osmo-dual-direction-quick-release-adapter-mount": {
+    "slug": "osmo-dual-direction-quick-release-adapter-mount",
+    "url": "https://store.dji.com/product/osmo-dual-direction-quick-release-adapter-mount",
+    "image": "assets/accessory-7.png"
+  },
+  "osmo-action-dual-direction-mini-handlebar-mount": {
+    "slug": "osmo-action-dual-direction-mini-handlebar-mount",
+    "url": "https://store.dji.com/product/osmo-action-dual-direction-mini-handlebar-mount",
+    "image": "assets/accessory-8.png"
+  },
+  "osmo-action-bike-seat-rail-mount": {
+    "slug": "osmo-action-bike-seat-rail-mount",
+    "url": "https://store.dji.com/product/osmo-action-bike-seat-rail-mount",
+    "image": "assets/accessory-9.png"
+  },
+  "osmo-third-person-helmet-mount-kit": {
+    "slug": "osmo-third-person-helmet-mount-kit",
+    "url": "https://store.dji.com/product/osmo-third-person-helmet-mount-kit",
+    "image": "assets/accessory-10.png"
+  },
+  "osmo-action-3-adhesive-base-kit": {
+    "slug": "osmo-action-3-adhesive-base-kit",
+    "url": "https://store.dji.com/product/osmo-action-3-adhesive-base-kit",
+    "image": "assets/accessory-11.png"
+  },
+  "osmo-mini-tripod": {
+    "slug": "osmo-mini-tripod",
+    "url": "https://store.dji.com/product/osmo-mini-tripod",
+    "image": "assets/accessory-12.png"
+  },
+  "osmo-1m-high-strength-carbon-fiber-invisible-selfie-stick": {
+    "slug": "osmo-1m-high-strength-carbon-fiber-invisible-selfie-stick",
+    "url": "https://store.dji.com/product/osmo-1m-high-strength-carbon-fiber-invisible-selfie-stick",
+    "image": "assets/accessory-13.png"
+  },
+  "osmo-action-gps-bluetooth-remote-controller": {
+    "slug": "osmo-action-gps-bluetooth-remote-controller",
+    "url": "https://store.dji.com/product/osmo-action-gps-bluetooth-remote-controller",
+    "image": "assets/accessory-14.png"
+  },
+  "osmo-pocket-4-battery-handle": {
+    "slug": "osmo-pocket-4-battery-handle",
+    "url": "https://store.dji.com/product/osmo-pocket-4-battery-handle",
+    "image": "assets/accessory-15.png"
+  },
+  "osmo-pocket-4p-nd-filter-set": {
+    "slug": "osmo-pocket-4p-nd-filter-set",
+    "url": "https://store.dji.com/product/osmo-pocket-4p-nd-filter-set",
+    "image": "assets/accessory-16.png"
+  },
+  "osmo-action-6-nd-filter-set": {
+    "slug": "osmo-action-6-nd-filter-set",
+    "url": "https://store.dji.com/product/osmo-action-6-nd-filter-set",
+    "image": "assets/accessory-17.png"
+  },
+  "dji-mic-mini-2s-multi-color-magnetic-front-cover-set": {
+    "slug": "dji-mic-mini-2s-multi-color-magnetic-front-cover-set",
+    "url": "https://store.dji.com/product/dji-mic-mini-2s-multi-color-magnetic-front-cover-set",
+    "image": "assets/accessory-18.png"
+  },
+  "dji-mic-mini-2s-time-series-magnetic-front-cover-set": {
+    "slug": "dji-mic-mini-2s-time-series-magnetic-front-cover-set",
+    "url": "https://store.dji.com/product/dji-mic-mini-2s-time-series-magnetic-front-cover-set",
+    "image": "assets/accessory-19.png"
+  }
+}
