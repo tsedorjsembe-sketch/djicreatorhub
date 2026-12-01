@@ -33,7 +33,7 @@ body.ny .holiday-hero::after{content:"";position:absolute;left:0;right:0;bottom:
 body.ny .holiday-kicker{display:inline-flex;align-items:center;gap:9px;padding:8px 15px;border-radius:999px;background:var(--ny-glass);border:1px solid var(--ny-glass-line);box-shadow:inset 0 1px 0 rgba(255,255,255,.25);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
 body.ny .holiday-kicker>span{color:var(--ny-blue-2);text-shadow:0 0 10px rgba(120,185,255,.9)}
 body.ny #holiday-title span{background:linear-gradient(100deg,#e3f0ff 0%,var(--ny-blue-2) 45%,var(--ny-blue) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-body.ny .holiday-offer{background:var(--ny-glass)!important;border:1px solid var(--ny-glass-line)!important;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+body.ny .holiday-offer{border-radius:18px!important;background:var(--ny-glass)!important;border:1px solid var(--ny-glass-line)!important;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
 body.ny .holiday-gift-icon{color:var(--ny-blue)}
 
 /* Нүүрний шилэн статистик (Tidewell загварын доод мөр) */
